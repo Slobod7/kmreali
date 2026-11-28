@@ -17,16 +17,19 @@ export default defineConfig({
   // GitHub reports http:// until HTTPS is enforced; the site is always served over https.
   site: (process.env.SITE_URL || 'https://kmreali.ro').replace(/^http:/, 'https:'),
   base: process.env.BASE_PATH || '/',
-  // The Superb review was first published at the root; old links and search results land on its new address.
-  redirects: {
-    '/skoda-superb-2020-pareri-proprietar/': '/recenzii/skoda-superb-2020-pareri-proprietar/',
-  },
   integrations: [
     sitemap({
       // The contact page stays out of Google until it has an address.
       // The fuel chart for other sites' iframes is not a page of its own.
-      filter: (page) =>
-        (site.contactEmail !== '' || !page.endsWith('/contact/')) && !page.endsWith('/preturi-carburanti-europa/embed/'),
+      // The Superb review's old address only redirects (src/pages/skoda-superb-2020-pareri-proprietar.astro).
+      filter: (page) => {
+        const path = new URL(page).pathname.slice((process.env.BASE_PATH ?? '').length);
+        return (
+          (site.contactEmail !== '' || path !== '/contact/') &&
+          path !== '/preturi-carburanti-europa/embed/' &&
+          path !== '/skoda-superb-2020-pareri-proprietar/'
+        );
+      },
       // Dates come from the articles' frontmatter and the fuel edition (see src/sitemap-lastmod.ts), never the build date.
       serialize: (item) => {
         const lastmod = lastmodFor(new URL(item.url).pathname);

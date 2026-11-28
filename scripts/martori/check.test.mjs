@@ -60,40 +60,53 @@ test('the Superb advice preserves stopping exceptions and explicitly unverified 
   assert.match(light('motor').states[0].text, /Nu extrapola/);
 });
 
-test('the production finder contains explanation templates and resolves every dashboard anchor', () => {
-  const html = read('dist/martori-bord/index.html');
-  const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]);
-  assert.equal(ids.length, new Set(ids).size, 'duplicate HTML IDs');
+test('each car has its own page with its templates, anchors, sources and coverage', () => {
   for (const vehicle of vehicles.filter(vehicle => vehicle.verified)) {
+    const html = read(`dist/martori-bord/${vehicle.id}/index.html`);
+    const ids = [...html.matchAll(/\bid="([^"]+)"/g)].map(match => match[1]);
+    assert.equal(ids.length, new Set(ids).size, `${vehicle.id}: duplicate HTML IDs`);
+    assert.ok(html.includes(`data-current="${vehicle.id}"`));
+    for (const other of vehicles.filter(other => other.id !== vehicle.id)) {
+      assert.ok(!html.includes(`data-vehicle="${other.id}"`), `${vehicle.id}: also renders ${other.id}`);
+    }
     for (const light of vehicle.lights) {
       const anchor = `martor-${vehicle.id}-${light.id}`;
       assert.ok(ids.includes(anchor), `missing ${anchor}`);
-      assert.ok(html.includes(`#${anchor}"`));
+      assert.ok(html.includes(`href="#${anchor}"`));
       assert.ok(html.includes(light.meaning));
       assert.ok(html.includes(light.action));
       const sourceLink = light.sourceUrl ?? (vehicle.source.format === "web" ? vehicle.source.url : `${vehicle.source.url}#page=${light.pages[0] + vehicle.source.pdfPageOffset}`);
       assert.ok(html.includes(sourceLink), `missing source ${vehicle.id}/${light.id}`);
     }
-  }
-  for (const [, asset] of html.matchAll(/\b(?:src|href)="([^"#?]+\.(?:svg|js|css))(?:[?#][^"]*)?"/g)) {
-    if (/^https?:/.test(asset)) continue;
-    // Also works when built with BASE_PATH=/some-prefix.
-    const relative = asset.slice(asset.indexOf('/_astro/') + 1);
-    if (!relative.startsWith('_astro/')) continue;
-    assert.ok(existsSync(new URL(`dist/${relative}`, root)), `broken built asset: ${asset}`);
-  }
-  assert.ok(html.includes('<noscript>'));
-  assert.match(html, /Panou ilustrativ/);
-  assert.match(html, /Mai întâi, oprește în siguranță/);
-  assert.ok(!html.includes('class="warning-list"'));
-  assert.ok(!html.includes('data-entry='));
-  assert.ok(!html.includes('data-more'));
-  const footers = [...html.matchAll(/<footer[^>]*class="finder-sources"[^>]*>[\s\S]*?<\/footer>/g)].map(match => match[0]);
-  for (const vehicle of vehicles.filter(vehicle => vehicle.verified)) {
-    const footer = footers.find(content => content.includes(`id="sources-${vehicle.id}"`));
-    assert.ok(footer && footer.includes(vehicle.scope), `${vehicle.id}: coverage must be in the page footer`);
+    for (const [, asset] of html.matchAll(/\b(?:src|href)="([^"#?]+\.(?:svg|js|css))(?:[?#][^"]*)?"/g)) {
+      if (/^https?:/.test(asset)) continue;
+      // Also works when built with BASE_PATH=/some-prefix.
+      const relative = asset.slice(asset.indexOf('/_astro/') + 1);
+      if (!relative.startsWith('_astro/')) continue;
+      assert.ok(existsSync(new URL(`dist/${relative}`, root)), `broken built asset: ${asset}`);
+    }
+    assert.ok(html.includes('<noscript>'));
+    assert.match(html, /Panou ilustrativ/);
+    assert.match(html, /Mai întâi, oprește în siguranță/);
+    assert.match(html, /<h1[^>]*>Martori de bord/);
+    assert.ok(!html.includes('class="warning-list"'));
+    assert.ok(!html.includes('data-entry='));
+    assert.ok(!html.includes('data-more'));
+    const footer = html.match(/<footer[^>]*class="finder-sources"[^>]*>[\s\S]*?<\/footer>/)?.[0];
+    assert.ok(footer && footer.includes(`id="sources-${vehicle.id}"`) && footer.includes(vehicle.scope), `${vehicle.id}: coverage must be in the page footer`);
     assert.ok(footer.includes(vehicle.source.url));
   }
+});
+
+test('the hub links to every car, stays light, and forwards the old ?vehicul= links', () => {
+  const html = read('dist/martori-bord/index.html');
+  assert.ok(html.length < 100_000, `the hub is ${html.length} bytes`);
+  assert.ok(!html.includes('data-vehicle='));
+  for (const vehicle of vehicles.filter(vehicle => vehicle.verified)) {
+    assert.ok(html.includes(`data-vehicle-link="${vehicle.id}"`), `hub: no link to ${vehicle.id}`);
+  }
+  assert.match(html, /<h1[^>]*>Martori de bord/);
+  assert.match(html, /vehicul/);
 });
 
 test('new models retain their independently verified differences', () => {
@@ -119,7 +132,9 @@ test('discovery and draft links respect production visibility', () => {
   const guide = read('src/content/articole/martori-bord-skoda/index.md');
   if (/^draft: true$/m.test(guide)) assert.ok(!html.includes('/ghiduri/martori-bord-skoda/'));
   assert.ok(read('dist/ghiduri/index.html').includes('/martori-bord/'));
-  assert.ok(read('dist/sitemap-0.xml').includes('/martori-bord/'));
+  const sitemap = read('dist/sitemap-0.xml');
+  assert.ok(sitemap.includes('/martori-bord/'));
+  for (const vehicle of vehicles.filter(vehicle => vehicle.verified)) assert.ok(sitemap.includes(`/martori-bord/${vehicle.id}/`), `sitemap: no ${vehicle.id}`);
 });
 
 

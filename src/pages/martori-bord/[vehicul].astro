@@ -1,0 +1,43 @@
+---
+// One page per car in the warning-light finder, so that a search like „martori bord audi a4” lands on that car's
+// symbols. The hub (./index.astro) lists them all.
+import Base from '../../layouts/Base.astro';
+import MartoriFinder from '../../components/MartoriFinder.astro';
+import MartoriLinks from '../../components/MartoriLinks.astro';
+import { vehicles, vehicleName, vehiclePath, type Vehicle } from '../../data/martori';
+import { numar, site, url } from '../../site';
+
+export function getStaticPaths() {
+  return vehicles.map(vehicle => ({ params: { vehicul: vehicle.id }, props: { vehicle } }));
+}
+
+const { vehicle } = Astro.props as { vehicle: Vehicle };
+const name = vehicleName(vehicle);
+const model = vehicle.model.startsWith(vehicle.brand) ? vehicle.model : `${vehicle.brand} ${vehicle.model}`;
+const symbols = numar(vehicle.lights.length, 'simboluri');
+const cited = vehicle.source.format === 'web' ? 'cu sursa oficială citată' : 'cu pagina din manual citată';
+
+const jsonLd = [
+  {
+    '@context': 'https://schema.org',
+    '@type': 'BreadcrumbList',
+    itemListElement: [
+      { '@type': 'ListItem', position: 1, name: site.name, item: new URL(url(), Astro.site).href },
+      { '@type': 'ListItem', position: 2, name: 'Martori de bord', item: new URL(url('martori-bord/'), Astro.site).href },
+      { '@type': 'ListItem', position: 3, name },
+    ],
+  },
+];
+---
+
+<Base title={`Martori bord ${name}: ce înseamnă și ce faci`} description={`Ce înseamnă martorii de bord la ${name} și ce faci când se aprind: ${symbols} din documentația constructorului, ${cited}.`} jsonLd={jsonLd}>
+  <div class="container warning-page">
+    <header class="warning-hero">
+      <a class="categorie" href={url('martori-bord/')}>MARTORI DE BORD / TOATE MAȘINILE</a>
+      <h1>Martori de bord<br /><span>{name}</span></h1>
+      <p>{symbols} pentru {model} ({vehicle.generation}). Alege-l pe cel aprins: afli ce înseamnă, ce contează în mesajul de pe bord și care este următorul pas.</p>
+    </header>
+    <MartoriFinder vehicle={vehicle} />
+    <MartoriLinks />
+  </div>
+</Base>

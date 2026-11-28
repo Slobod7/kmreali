@@ -1,0 +1,60 @@
+---
+// The warning-light hub: every car the finder covers, each linking to its own page (./[vehicul].astro).
+// A light page that works without JavaScript; the finder itself is on the cars' pages.
+import Base from '../../layouts/Base.astro';
+import MartoriLinks from '../../components/MartoriLinks.astro';
+import { vehicles, vehiclePath } from '../../data/martori';
+import { numar, url } from '../../site';
+import '../../styles/martori.css';
+
+const brands = Map.groupBy(vehicles, vehicle => vehicle.brand);
+---
+
+<Base title="Martori de bord pe marcă și model" seoTitle="Martori de bord pe marcă și model: găsește simbolul" description={`Alege mașina și găsește martorul aprins: ${numar(vehicles.length, 'modele')} de la ${numar(brands.size, 'mărci')}, fiecare cu explicațiile din documentația constructorului și sursa citată.`}>
+  <div class="container warning-page">
+    <header class="warning-hero">
+      <a class="categorie" href={url('ghiduri/')}>GHIDURI / INSTRUMENTE UTILE</a>
+      <h1>Martori de bord.<br /><span>Ce ai de făcut?</span></h1>
+      <p>Alege mașina, apoi simbolul aprins. Afli ce înseamnă, ce contează în mesajul de pe bord și care este următorul pas, după manualul acelei mașini.</p>
+    </header>
+    <p class="finder-safety"><strong>Mai întâi, oprește în siguranță.</strong> Folosește acest instrument numai cu mașina staționată, într-un loc sigur.</p>
+
+    <section class="vehicle-index" aria-labelledby="alege-masina">
+      <h2 id="alege-masina" class="finder-step">01 <span>Alege mașina</span></h2>
+      <ul class="brands">
+        {[...brands].map(([brand, cars]) => (
+          <li>
+            <h3>{brand}</h3>
+            <ul>
+              {cars.map(car => (
+                <li><a href={url(vehiclePath(car))} data-vehicle-link={car.id}><strong>{car.model}</strong> <span>{car.generation}</span></a></li>
+              ))}
+            </ul>
+          </li>
+        ))}
+      </ul>
+      <p class="finder-note">{numar(vehicles.length, 'configurații')} de la {numar(brands.size, 'mărci')}, fiecare cu sursa citată. Fiecare catalog acoperă doar simbolurile din documentul lui. Nu găsești mașina ta? Consultă manualul livrat cu mașina, inclusiv mesajul de pe bord, și nu transfera explicațiile de la alt model.</p>
+    </section>
+
+    <MartoriLinks />
+  </div>
+</Base>
+
+<script>
+  // Links shared before each car had its own page: /martori-bord/?vehicul=<car>#martor-<car>-<symbol>.
+  const requested = new URLSearchParams(location.search).get('vehicul');
+  const link = requested && document.querySelector<HTMLAnchorElement>(`a[data-vehicle-link="${CSS.escape(requested)}"]`);
+  if (link) location.replace(link.href + location.hash);
+</script>
+
+<style>
+  .vehicle-index { margin-block: 2rem 3rem; }
+  .brands { list-style: none; padding: 0; margin: 1rem 0 0; display: grid; grid-template-columns: repeat(auto-fill, minmax(15rem, 1fr)); gap: 1rem; }
+  .brands > li { padding: 1rem 1.25rem; background: var(--alb); border: 1px solid var(--nisip); border-radius: 8px; }
+  .brands h3 { font-size: 1.35rem; }
+  .brands ul { list-style: none; padding: 0; margin: .35rem 0 0; display: grid; }
+  .brands a { display: block; padding-block: .45rem; line-height: 1.35; text-decoration: none; }
+  .brands a strong { text-decoration: underline; text-decoration-color: var(--rosu); text-decoration-thickness: 2px; text-underline-offset: .2em; }
+  .brands a span { display: block; font-size: .875rem; color: var(--gri); }
+  .brands a:hover strong { color: var(--rosu); }
+</style>

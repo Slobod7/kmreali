@@ -63,3 +63,9 @@ export function formatDate(date: Date) {
 export function formatKm(km: number) {
   return new Intl.NumberFormat('ro-RO').format(km);
 }
+
+/** "8 simboluri", "24 de simboluri": Romanian puts „de” before the noun from 20 up, and after round hundreds. */
+export function numar(count: number, noun: string) {
+  const rest = count % 100;
+  return `${count} ${rest >= 20 || (count >= 100 && rest === 0) ? 'de ' : ''}${noun}`;
+}

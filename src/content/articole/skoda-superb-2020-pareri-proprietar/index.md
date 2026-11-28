@@ -92,7 +92,7 @@ Consumul oficial WLTP pentru această versiune este 8,0–9,3 l/100 km în regim
 | Oraș | 12–13 | București |
 | Drum lung | 9–10 | București–Chișinău |
 
-Consumul e punctul ei slab, așa că aici îi dau 6 din 10. Cu stilul meu de condus, un plin de 66 de litri ține cam 500 km.
+Consumul e punctul ei slab, așa că aici îi dau 6 din 10. Cu stilul meu de condus, un plin de 66 de litri ține cam 500 km. Câți kilometri faci cu 100 de lei în fiecare țară din UE, la consumul tău, poți calcula în [100 de lei prin Europa](/preturi-carburanti-europa/).
 
 ![Alimentarea Skodei Superb 2.0 TSI cu benzină la o benzinărie OMV](./skoda-superb-2020-alimentare.webp)
 
@@ -171,7 +171,7 @@ Ce am făcut la mașină aproape de 120.000 km:
 - **Frânele:** am schimbat discurile și plăcuțele din față cu unele Textar și plăcuțele din spate cu Brembo. Cele din față sunt excelente. Mecanicul m-a avertizat că plăcuțele Brembo din spate pot scârțâi puțin, dar eu n-am auzit niciun sunet.
 - **Uleiul la Haldex (urmează):** cuplajul Haldex, care decide cât cuplu ajunge la roțile din spate, are și el uleiul lui. Schimbul e programat la dealer și costă în jur de 3.500 MDL.
 
-Anvelopele de 19" sunt cheltuiala care te surprinde: un set Bridgestone 235/40 R19 m-a costat în jur de 1.000 $. Uleiul de motor trebuie să aibă omologarea VW 504 00 sau 502 00; verifică în carnetul mașinii.
+Anvelopele de 19" sunt cheltuiala care te surprinde: un set Bridgestone 235/40 R19 m-a costat în jur de 1.000 $. Pentru iarnă mai intră un set; când sunt obligatorii și ce marcaje cauți am scris în [ghidul anvelopelor de iarnă](/ghiduri/anvelope-de-iarna/). Uleiul de motor trebuie să aibă omologarea VW 504 00 sau 502 00; verifică în carnetul mașinii.
 
 Sfatul meu: dacă ai un mecanic de încredere, fă întreținerea la el, nu la dealer. Eu schimb uleiul la fiecare 10.000 km, nu la 20.000. La 150 € pe schimb, două schimburi la mecanic mă costă cât unul la dealer, iar motorul are mereu ulei proaspăt. La costuri îi dau 8 din 10 cu mecanicul meu și 6 din 10 la dealer.
 

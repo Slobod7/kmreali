@@ -240,7 +240,8 @@ Peste buget, noi: Skoda Karoq (30.813 €), Superb Combi (37.756 €) și Kodiaq
 4. **Cutia automată:** la Skoda și VW pe benzină, află ce DSG are mașina și ce s-a făcut la ea în service.
 5. **Bateria de 12 V la hibride:** cere un test, mai ales la Toyota.
 6. **Campaniile de service:** un dealer autorizat poate verifica după VIN dacă mașina are rechemări nerezolvate.
-7. **Inspecția:** du mașina la un mecanic ales de tine, nu de vânzător. Pentru o listă completă, folosește [checklistul de cumpărare SH](/verificare-masina-sh/).
+7. **Martorii de bord:** la contact se aprind câteva secunde, apoi se sting. Întreabă de cei care rămân aprinși și de cei care nu se aprind deloc, cum e airbagul. Cum citești testul de la contact am scris în [ghidul martorilor de bord](/ghiduri/semnificatie-martori-bord/#ce-se-aprinde-când-pui-contactul).
+8. **Inspecția:** du mașina la un mecanic ales de tine, nu de vânzător. Pentru o listă completă, folosește [checklistul de cumpărare SH](/verificare-masina-sh/).
 
 ## Întrebări frecvente
 
