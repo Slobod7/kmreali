@@ -7,9 +7,9 @@ import { faqPlugin } from './src/faq-plugin.ts';
 import { peScurtPlugin } from './src/pe-scurt-plugin.ts';
 import { widgetsPlugin } from './src/widgets-plugin.ts';
 import { externalLinksPlugin } from './src/external-links.ts';
-import { articleLastmods } from './src/sitemap-lastmod.ts';
+import { sitemapLastmods } from './src/sitemap-lastmod.ts';
 
-const lastmods = articleLastmods(process.env.BASE_PATH);
+const lastmodFor = sitemapLastmods(process.env.BASE_PATH);
 
 // SITE_URL and BASE_PATH are set by the GitHub Pages workflow. While the site is
 // tested at <user>.github.io/<repo>, BASE_PATH is "/<repo>"; on kmreali.ro it is empty.
@@ -27,9 +27,9 @@ export default defineConfig({
       // The fuel chart for other sites' iframes is not a page of its own.
       filter: (page) =>
         (site.contactEmail !== '' || !page.endsWith('/contact/')) && !page.endsWith('/preturi-carburanti-europa/embed/'),
-      // Articles get the date from their frontmatter, never the build date. Other pages get none.
+      // Dates come from the articles' frontmatter and the fuel edition (see src/sitemap-lastmod.ts), never the build date.
       serialize: (item) => {
-        const lastmod = lastmods.get(new URL(item.url).pathname);
+        const lastmod = lastmodFor(new URL(item.url).pathname);
         return lastmod ? { ...item, lastmod } : item;
       },
     }),
