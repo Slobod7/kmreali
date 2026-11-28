@@ -58,6 +58,10 @@ Then open http://localhost:4321. `npm run build` makes the final site in `dist/`
 
 Every push to the `main` branch on GitHub rebuilds the site and publishes it (see `.github/workflows/deploy.yml`).
 
+After each deploy, the workflow tells Bing and the other [IndexNow](https://www.indexnow.org) search engines (Yandex, Seznam, Naver, Yep) which pages are new, changed or gone, so they fetch them again within hours. Bing's index also feeds DuckDuckGo, Yahoo, Ecosia and Copilot. Google doesn't use IndexNow. Before the deploy, `scripts/indexnow.mjs` compares each page in the new build with the live one. After the deploy, it sends only the pages that differ. The "indexnow" job's log lists what went out. If that job fails, GitHub sends an email, but the site has already been published.
+
+The key is `public/468bcaa1de189cb32700397c7a9c0d7a.txt`, which the search engines read at kmreali.ro to check the list comes from the site. It isn't a secret. To change it, replace that file with a new `<key>.txt` that contains only the key. The next deploy then sends every page once, as the first deploy did. So does the first deploy of each year, because the year in the footer changes.
+
 ## Search Console data
 
 `scripts/gsc.mjs` reads the site's Google Search Console data with a read-only service account (`kmreali-reader@km-reali.iam.gserviceaccount.com`, a Restricted user on the `kmreali.ro` Domain property). Its key lives outside this folder, in `~/.config/google/kmreali-key.json`, and must never be committed. With Node on the PATH (see above), from this folder:

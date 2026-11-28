@@ -1,4 +1,5 @@
-# Builds the site and publishes it to GitHub Pages on every push to main.
+# Builds the site and publishes it to GitHub Pages on every push to main,
+# then tells Bing and the other IndexNow search engines which pages changed (scripts/indexnow.mjs).
 name: Publică site-ul
 
 on:
@@ -18,6 +19,8 @@ concurrency:
 jobs:
   build:
     runs-on: ubuntu-latest
+    outputs:
+      indexnow: ${{ steps.indexnow.outputs.urls }}
     steps:
       - uses: actions/checkout@v4
       - id: pages
@@ -32,6 +35,14 @@ jobs:
           # github.io address while testing, kmreali.ro once the custom domain is set.
           SITE_URL: ${{ steps.pages.outputs.origin }}
           BASE_PATH: ${{ steps.pages.outputs.base_path }}
+      # While the live site still has the previous version: which pages this deploy adds, changes or removes.
+      # A failure here never stops the site from publishing; the indexnow job below reports it.
+      - id: indexnow
+        name: List the pages this deploy changes
+        continue-on-error: true
+        run: |
+          urls=$(node scripts/indexnow.mjs changed dist)
+          echo "urls=$urls" >> "$GITHUB_OUTPUT"
       - uses: actions/upload-pages-artifact@v3
         with:
           path: dist
@@ -45,3 +56,18 @@ jobs:
     steps:
       - id: deployment
         uses: actions/deploy-pages@v4
+
+  # Once the new version is live: tells Bing and the other IndexNow search engines which pages changed.
+  indexnow:
+    needs: [build, deploy]
+    runs-on: ubuntu-latest
+    permissions:
+      contents: read
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: 26
+      - run: node scripts/indexnow.mjs submit
+        env:
+          INDEXNOW_URLS: ${{ needs.build.outputs.indexnow }}
