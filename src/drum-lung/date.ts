@@ -92,6 +92,7 @@ export const countries: Country[] = [
     taxTitle: 'Taxe de drum',
     tax: 'Verifică vinieta și tronsoanele cu taxă separată, ca unele treceri prin Alpi. Vinieta digitală anuală sau de 2 luni cumpărată online e valabilă abia din a 18-a zi după cumpărare. Cea de 1 sau 10 zile și cea luată de la un punct de vânzare sunt valabile imediat.',
     taxLink: { label: 'Guvernul Austriei · vinieta până la 3,5 t', url: 'https://www.oesterreich.gv.at/en/themen/mobilitaet/kfz/10/Vignette-und-Maut/Vignette-fuer-Fahrzeuge-bis-3,5-t.html' },
+    guide: { label: 'Ce vinietă alegi și cât costă în 2027', url: '/ghiduri/vinieta-austria/' },
     gear: 'Trusă de prim ajutor, triunghi de avertizare și vestă reflectorizantă sunt enumerate în ghidul oficial.',
     tip: 'Pentru autoturisme de până la 3,5 t, între 1 noiembrie și 15 aprilie se aplică regulile de echipare de iarnă când drumul are zăpadă, zăpadă topită sau gheață. Anvelopele de iarnă trebuie să aibă cel puțin 4 mm profil.',
     tipLinks: [
