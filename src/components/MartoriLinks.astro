@@ -1,0 +1,13 @@
+---
+// The links from the warning-light pages to the two warning-light guides, left out while a guide is a draft.
+import { getEntry } from 'astro:content';
+import { articleUrl } from '../articles';
+
+const guide = await getEntry('articole', 'martori-bord-skoda');
+const showGuide = guide && (import.meta.env.DEV || !guide.data.draft);
+const colours = await getEntry('articole', 'semnificatie-martori-bord');
+const showColours = colours && (import.meta.env.DEV || !colours.data.draft);
+---
+
+{showColours && <p class="guide-link">Ce înseamnă fiecare culoare și când oprești: <a href={articleUrl(colours)}>martorii de bord pe culori →</a>{colours.data.draft && <span> (ciornă, disponibilă numai local)</span>}</p>}
+{showGuide && <p class="guide-link">Mai mult context: <a href={articleUrl(guide)}>ghidul martorilor de bord Škoda →</a>{guide.data.draft && <span> (ciornă, disponibilă numai local)</span>}</p>}

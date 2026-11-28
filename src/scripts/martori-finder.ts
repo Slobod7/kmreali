@@ -1,4 +1,6 @@
-interface Configuration { id: string; brand: string; model: string; generation: string }
+// Each car has its own page. The picker opens another car's page; "Mașina mea nu este în listă" shows the
+// not-covered message on this one. Symbol links are #martor-<car>-<symbol> anchors on the car's page.
+interface Configuration { id: string; brand: string; model: string; generation: string; href: string }
 const normalized = (text: string) => text.normalize('NFD').replace(/\p{M}/gu, '').toLocaleLowerCase('ro').replace(/ș/g, 's').replace(/ț/g, 't');
 
 export function initWarningFinder(root: HTMLElement) {
@@ -6,11 +8,12 @@ export function initWarningFinder(root: HTMLElement) {
   const brand = root.querySelector<HTMLSelectElement>('[data-brand]')!;
   const model = root.querySelector<HTMLSelectElement>('[data-model]')!;
   const generation = root.querySelector<HTMLSelectElement>('[data-generation]')!;
-  const sections = [...root.querySelectorAll<HTMLElement>('[data-vehicle]')];
+  const section = root.querySelector<HTMLElement>('[data-vehicle]')!;
   const unsupported = root.querySelector<HTMLElement>('[data-unsupported]')!;
-  const resetters = new Map<string, () => void>();
-  const openers = new Map<string, (id: string) => boolean>();
-  let current: Configuration | undefined;
+  const current = configurations.find(config => config.id === root.dataset.current)!;
+  // Set up with the panel below.
+  let resetFilters: () => void;
+  let openAnchor: (anchor: string) => boolean;
 
   function options(select: HTMLSelectElement, values: { value: string; label: string }[], selected?: string) {
     select.replaceChildren(...values.map(value => new Option(value.label, value.value)));
@@ -22,28 +25,39 @@ export function initWarningFinder(root: HTMLElement) {
     { value: '', label: 'Mașina mea nu este în listă' },
   ]);
 
-  function syncModels(selected?: Configuration) {
-    options(model, [...new Set(configurations.filter(config => config.brand === brand.value).map(config => config.model))].map(value => ({ value, label: value })), selected?.model);
-    syncGenerations(selected);
+  const models = (value: string) => [...new Set(configurations.filter(config => config.brand === value).map(config => config.model))];
+  const generations = (brandValue: string, modelValue: string) => configurations.filter(config => config.brand === brandValue && config.model === modelValue);
+  const choose = (label: string) => ({ value: '', label });
+
+  /** Shows a car in the three lists. */
+  function select(config: Configuration) {
+    brand.value = config.brand;
+    options(model, models(config.brand).map(value => ({ value, label: value })), config.model);
+    options(generation, generations(config.brand, config.model).map(item => ({ value: item.id, label: item.generation })), config.id);
   }
-  function syncGenerations(selected?: Configuration) {
-    options(generation, configurations.filter(config => config.brand === brand.value && config.model === model.value).map(config => ({ value: config.id, label: config.generation })), selected?.id);
+  /** This page's car, or another car's page. */
+  function open(config: Configuration) {
+    select(config);
+    if (config.id === current.id) showCurrent();
+    else location.assign(config.href);
   }
-  function showVehicle(id: string | undefined) {
-    current = configurations.find(config => config.id === id);
-    sections.forEach(section => { section.hidden = section.dataset.vehicle !== current?.id; });
-    unsupported.hidden = Boolean(current);
-    if (current) resetters.get(current.id)?.();
+  function showCurrent() {
+    section.hidden = false;
+    unsupported.hidden = true;
+    resetFilters();
   }
-  function updateUrl(anchor?: string) {
+  function showUnsupported() {
+    section.hidden = true;
+    unsupported.hidden = false;
+  }
+  function updateUrl(anchor: string) {
     const next = new URL(location.href);
-    if (current) next.searchParams.set('vehicul', current.id);
-    else next.searchParams.set('vehicul', 'neacoperit');
-    next.hash = anchor ?? '';
+    next.hash = anchor;
     history.pushState(null, '', next);
   }
 
-  for (const section of sections) {
+  // The panel: search, colour filters and the explanation.
+  {
     const search = section.querySelector<HTMLInputElement>('[data-search]')!;
     const radios = [...section.querySelectorAll<HTMLInputElement>('input[type="radio"]')];
     const buttons = [...section.querySelectorAll<HTMLButtonElement>('[data-symbol]')];
@@ -116,19 +130,18 @@ export function initWarningFinder(root: HTMLElement) {
       section.querySelector<HTMLElement>('[data-missing]')!.hidden = true;
       announcement.textContent = `${count} simboluri găsite.`;
     }
-    function resetFilters() {
+    resetFilters = () => {
       search.value = '';
       radios[0].checked = true;
       applyFilters();
-    }
-    resetters.set(section.dataset.vehicle!, resetFilters);
-    openers.set(section.dataset.vehicle!, anchor => {
+    };
+    openAnchor = anchor => {
       const button = buttons.find(item => item.id === anchor);
       if (!button) return false;
       resetFilters();
       showInfo(button.dataset.symbol!, true);
       return true;
-    });
+    };
 
     buttons.forEach(button => {
       const id = button.dataset.symbol!;
@@ -166,33 +179,48 @@ export function initWarningFinder(root: HTMLElement) {
   }
 
   function restoreLocation() {
-    const requested = new URL(location.href).searchParams.get('vehicul');
-    const selected = requested === null ? configurations[0] : configurations.find(config => config.id === requested);
-    brand.value = selected?.brand ?? '';
-    syncModels(selected);
-    showVehicle(selected?.id);
-    if (selected && location.hash.startsWith('#martor-')) {
-      const found = openers.get(selected.id)?.(location.hash.slice(1));
-      if (!found) {
-        sections.find(section => section.dataset.vehicle === selected.id)!.querySelector<HTMLElement>('[data-missing]')!.hidden = false;
+    select(current);
+    showCurrent();
+    if (location.hash.startsWith('#martor-')) {
+      if (!openAnchor(location.hash.slice(1))) {
+        section.querySelector<HTMLElement>('[data-missing]')!.hidden = false;
       } else if (matchMedia('(max-width: 46rem)').matches) {
-        requestAnimationFrame(() => sections.find(section => section.dataset.vehicle === selected.id)!.querySelector<HTMLElement>('.light-info')!.scrollIntoView({ block: 'start', behavior: 'instant' }));
+        requestAnimationFrame(() => section.querySelector<HTMLElement>('.light-info')!.scrollIntoView({ block: 'start', behavior: 'instant' }));
       }
     }
   }
-  brand.addEventListener('change', () => { syncModels(); showVehicle(generation.value); updateUrl(); });
-  model.addEventListener('change', () => { syncGenerations(); showVehicle(generation.value); updateUrl(); });
-  generation.addEventListener('change', () => { showVehicle(generation.value); updateUrl(); });
+  // A brand or model with a single car opens it straight away; otherwise the next list asks for a choice.
+  brand.addEventListener('change', () => {
+    if (!brand.value) {
+      options(model, []);
+      options(generation, []);
+      showUnsupported();
+      return;
+    }
+    const names = models(brand.value);
+    if (names.length === 1 && generations(brand.value, names[0]).length === 1) return open(generations(brand.value, names[0])[0]);
+    options(model, [choose('Alege modelul'), ...names.map(value => ({ value, label: value }))], '');
+    options(generation, []);
+  });
+  model.addEventListener('change', () => {
+    const items = generations(brand.value, model.value);
+    if (items.length === 1) return open(items[0]);
+    options(generation, items.length ? [choose('Alege generația'), ...items.map(item => ({ value: item.id, label: item.generation }))] : [], '');
+  });
+  generation.addEventListener('change', () => {
+    const config = configurations.find(item => item.id === generation.value);
+    if (config) open(config);
+  });
   root.querySelector('[data-default]')!.addEventListener('click', () => {
-    const selected = configurations[0];
-    brand.value = selected.brand;
-    syncModels(selected);
-    showVehicle(selected.id);
-    updateUrl();
+    select(current);
+    showCurrent();
     brand.focus();
   });
   window.addEventListener('popstate', restoreLocation);
   window.addEventListener('hashchange', restoreLocation);
+  // Back from another car's page can bring this page back with that car still in the lists: from the cache, or
+  // through the browser refilling the form after the page loads.
+  window.addEventListener('pageshow', event => { if (event.persisted) restoreLocation(); else select(current); });
   root.querySelector<HTMLElement>('[data-controls]')!.hidden = false;
   root.querySelectorAll<HTMLElement>('[data-interactive]').forEach(element => { element.hidden = false; });
   restoreLocation();

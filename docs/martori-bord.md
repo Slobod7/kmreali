@@ -25,23 +25,31 @@ Corecturi mai mici, aplicate tot atunci:
 
 Rămân deschise Ford (sursă inaccesibilă) și cifrele „3–6 secunde” la airbagul Kia, ilizibile în fontul PDF-ului.
 
-Ruta `/martori-bord/` folosește layout-ul, fonturile și navigarea KM Reali. Este accesibilă din Ghiduri. Articolul `martori-bord-skoda` e publicat din 26 noiembrie 2026 la `/ghiduri/martori-bord-skoda/`, iar instrumentul trimite înapoi către el.
+Ruta `/martori-bord/` folosește layout-ul, fonturile și navigarea KM Reali. Este accesibilă din Ghiduri. Din 28 noiembrie 2026, `/martori-bord/` e pagina-hub cu toate mașinile, iar fiecare mașină are pagina ei, `/martori-bord/<configurație>/` (vezi „Interfața actuală”). Articolul `martori-bord-skoda` e publicat din 26 noiembrie 2026 la `/ghiduri/martori-bord-skoda/`, iar instrumentul trimite înapoi către el.
 
 ## Interfața actuală
+
+**O pagină pe mașină (28 noiembrie 2026).** Până atunci toate cele 24 de configurații erau pe aceeași pagină, de 1,5 MB, cu un titlu general. În Search Console, `/martori-bord/` apărea pe pozițiile 60–97 la „martori bord audi a4” sau „martori logan”, unde pe primele locuri sunt forumuri mici. Acum:
+
+- `/martori-bord/` (`src/pages/martori-bord/index.astro`) e hub-ul: lista mașinilor pe mărci, cu link spre pagina fiecăreia, fără JavaScript și fără panou (circa 17 KB). Nota de acoperire spune ce faci dacă mașina ta lipsește.
+- `/martori-bord/<configurație>/` (`src/pages/martori-bord/[vehicul].astro`) are titlul, H1-ul și descrierea mașinii („Martori bord Audi A4 B9: ce înseamnă și ce faci”), panoul ei și subsolul cu sursele. Numele vine din `vehicleName()` în `src/data/martori/index.ts`.
+- Selectoarele de pe pagina unei mașini deschid pagina altei mașini. O marcă sau un model cu o singură configurație se deschide direct; altfel lista următoare cere alegerea. „Mașina mea nu este în listă” arată mesajul de acoperire lipsă pe pagina curentă.
+- Lista separată de simboluri rămâne eliminată, ca înainte.
 
 Selectoare dependente marcă → model → generație/ediție verificată, căutare fără diacritice după nume/formă și filtre de culoare. Hover sau focus cu Tab afișează o explicație; clicul, Enter sau atingerea o fixează. Escape sau Închide revine la simbol. Pe mobil, selecția aduce explicația în ecran.
 
 La cererea utilizatorului, lista separată „Simbolurile, pe îndelete” a fost eliminată. Explicațiile și detaliile suplimentare sunt disponibile în panoul interactiv. Fiecare explicație are „Mai multe detalii”, link direct și referință la manual. Metadatele modelului, limitele, documentul-sursă și creditele sunt grupate în subsolul instrumentului, după panou. Fără JavaScript se afișează un mesaj scurt și rămâne accesibil manualul din subsol, fără o listă duplicată.
 
-Legăturile existente rămân valabile: `?vehicul=<configurație>#martor-<configurație>-<martor>`. Ancora identifică acum butonul din bord; reîncărcarea deschide explicația corectă, inclusiv pe mobil. Un vehicul sau simbol necunoscut primește mesajul de acoperire lipsă.
+Linkul direct la un simbol e `/martori-bord/<configurație>/#martor-<configurație>-<martor>`. Ancora identifică butonul din bord; reîncărcarea deschide explicația corectă, inclusiv pe mobil. Un simbol necunoscut primește mesajul că nu e acoperit. Linkurile vechi, `/martori-bord/?vehicul=<configurație>#martor-…`, sunt trimise de hub la pagina mașinii, cu aceeași ancoră.
 
 ## Date și extindere
 
 - `src/data/martori/symbols.json`: numai identificare vizuală — nume, formă căutabilă, ilustrație. Fără instrucțiuni universale.
 - `superb-3v-2018.json`: 38 de intrări; `octavia-5e-2018.json`: 37; `fabia-nj-2018.json`: 31. Fiecare fișier are domeniu, sursă și variații verificate separat.
 - `src/data/martori/index.ts`: tipuri, registrul configurațiilor și descoperirea automată a fișierelor JSON și conversia paginii tipărite în pagina PDF. Numai înregistrările cu `verified: true` apar în selectoare.
-- `MartoriFinder.astro`: panouri, șabloane de explicații și subsoluri, generate din registru.
-- `src/scripts/martori-finder.ts`: selectoare, căutare, filtre, fixare, focus, linkuri și istoric.
+- `MartoriFinder.astro`: panoul, șabloanele de explicații și subsolul unei singure mașini, plus selectoarele cu toate mașinile.
+- `src/scripts/martori-finder.ts`: selectoare (care deschid pagina altei mașini), căutare, filtre, fixare, focus, linkuri și istoric.
+- `MartoriLinks.astro`: linkurile spre cele două ghiduri de martori, comune hub-ului și paginilor mașinilor.
 
 La un model nou verifică manualul exact, adaugă un fișier propriu, citează paginile fiecărei intrări cu `verified: true`; registrul o descoperă automat. Nu copia automat instrucțiunile pe baza unei pictograme comune. ID-urile sunt stabile pentru partajare. Nu sunt create pagini sau opțiuni pentru mărci neacoperite.
 

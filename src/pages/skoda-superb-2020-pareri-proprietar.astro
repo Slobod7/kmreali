@@ -1,0 +1,25 @@
+---
+// The Superb review was first published at the root. GitHub Pages can't send a 301, so this page redirects at once
+// with a meta refresh, which Google treats as a permanent redirect and uses to pass the old address's ranking on.
+// Astro's own `redirects` page adds `noindex`, and with it Google filed the old address as "Excluded by noindex"
+// instead of as a redirect, so the ranking stayed behind. Kept out of the sitemap in astro.config.mjs.
+import { site, url } from '../site';
+
+const target = url('recenzii/skoda-superb-2020-pareri-proprietar/');
+const canonical = new URL(target, Astro.site);
+const isLiveDomain = Astro.site?.hostname === site.domain;
+---
+
+<!doctype html>
+<html lang="ro">
+  <head>
+    <meta charset="utf-8" />
+    <title>Skoda Superb 2020: păreri de proprietar | {site.name}</title>
+    <meta http-equiv="refresh" content={`0;url=${target}`} />
+    <link rel="canonical" href={canonical} />
+    {!isLiveDomain && <meta name="robots" content="noindex, nofollow" />}
+  </head>
+  <body>
+    <p>Recenzia s-a mutat la <a href={target}>{canonical}</a>.</p>
+  </body>
+</html>

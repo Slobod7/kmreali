@@ -40,3 +40,13 @@ export const lightAnchor = (vehicle: Vehicle, light: Light) => `martor-${vehicle
 export const manualLink = (vehicle: Vehicle, page = 0) => vehicle.source.format === 'web' ? vehicle.source.url : `${vehicle.source.url}#page=${page + vehicle.source.pdfPageOffset}`;
 export const lightName = (light: Light) => light.name ?? symbols[light.symbol].name;
 export const lightLink = (vehicle: Vehicle, light: Light) => light.sourceUrl ?? manualLink(vehicle, light.pages[0]);
+
+// The car's name in page titles and headings: brand, model and the first part of the generation ("Audi A4 B9",
+// "Škoda Superb III (3V)"). Left out when that part is a manual, a model year or a type number instead of a generation.
+export const vehicleName = (vehicle: Vehicle) => {
+  const generation = vehicle.generation.split(' · ')[0];
+  const model = vehicle.model.startsWith(vehicle.brand) ? vehicle.model : `${vehicle.brand} ${vehicle.model}`;
+  return /^(manual|MY|\d{3}$)/.test(generation) ? model : `${model} ${generation}`;
+};
+// Each car has its own page, so a search for one model lands on that model's symbols.
+export const vehiclePath = (vehicle: Pick<Vehicle, 'id'>) => `martori-bord/${vehicle.id}/`;

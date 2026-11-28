@@ -114,3 +114,13 @@
   .light-info { background: white; color: black; border: 0; }
   .info-states, .info-details p, .info-details summary { color: black; }
 }
+
+/* The warning-light pages: the hub (src/pages/martori-bord/index.astro) and each car's page. */
+.warning-page { padding-bottom: 3rem; }
+.warning-hero { display: grid; gap: 1rem; padding-block: clamp(2rem, 5vw, 4rem) 2rem; }
+.warning-hero h1 { font-size: clamp(3rem, 6vw, 5rem); max-width: 16em; }
+.warning-hero h1 span { color: var(--rosu); }
+.warning-hero > p { max-width: 43rem; font-size: var(--text-mare); line-height: 1.5; color: var(--grafit); }
+.guide-link { border-top: 1px solid var(--nisip); padding-top: 1.5rem; font-size: 1rem; }
+.guide-link a { font-weight: 600; text-underline-offset: .2em; }
+.guide-link + .guide-link { border-top: 0; padding-top: 0; }
