@@ -1,13 +1,22 @@
 ---
-// The links from the warning-light pages to the two warning-light guides, left out while a guide is a draft.
-import { getEntry } from 'astro:content';
+// The links from the warning-light pages to the warning-light guides, left out while a guide is a draft.
+// A car's page links to its brand's guide when there is one (Dacia), otherwise to the Škoda guide; the hub links to both.
+import { getEntry, type CollectionEntry } from 'astro:content';
 import { articleUrl } from '../articles';
 
-const guide = await getEntry('articole', 'martori-bord-skoda');
-const showGuide = guide && (import.meta.env.DEV || !guide.data.draft);
+interface Props {
+  brand?: string;
+}
+const { brand } = Astro.props;
+const visible = (entry?: CollectionEntry<'articole'>) => !!entry && (import.meta.env.DEV || !entry.data.draft);
+
 const colours = await getEntry('articole', 'semnificatie-martori-bord');
-const showColours = colours && (import.meta.env.DEV || !colours.data.draft);
+const skoda = await getEntry('articole', 'martori-bord-skoda');
+const dacia = await getEntry('articole', 'martori-bord-dacia');
+const showDacia = visible(dacia) && (!brand || brand === 'Dacia');
+const showSkoda = visible(skoda) && (!brand || !showDacia);
 ---
 
-{showColours && <p class="guide-link">Ce înseamnă fiecare culoare și când oprești: <a href={articleUrl(colours)}>martorii de bord pe culori →</a>{colours.data.draft && <span> (ciornă, disponibilă numai local)</span>}</p>}
-{showGuide && <p class="guide-link">Mai mult context: <a href={articleUrl(guide)}>ghidul martorilor de bord Škoda →</a>{guide.data.draft && <span> (ciornă, disponibilă numai local)</span>}</p>}
+{visible(colours) && <p class="guide-link">Ce înseamnă fiecare culoare și când oprești: <a href={articleUrl(colours!)}>martorii de bord pe culori →</a>{colours!.data.draft && <span> (ciornă, disponibilă numai local)</span>}</p>}
+{showDacia && <p class="guide-link">STOP, cheia portocalie și diferențele dintre Logan, Sandero și Duster: <a href={articleUrl(dacia!)}>ghidul martorilor de bord Dacia →</a>{dacia!.data.draft && <span> (ciornă, disponibilă numai local)</span>}</p>}
+{showSkoda && <p class="guide-link">Mai mult context: <a href={articleUrl(skoda!)}>ghidul martorilor de bord Škoda →</a>{skoda!.data.draft && <span> (ciornă, disponibilă numai local)</span>}</p>}

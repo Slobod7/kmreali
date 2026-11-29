@@ -223,5 +223,20 @@
     "name": "Controlul stabilității OFF",
     "asset": "martor-esc-off.svg",
     "shape": "mașină derapaj urme șerpuite OFF dezactivat ESP DSC ESC"
+  },
+  "cheie-alerta": {
+    "name": "Martorul de alertă (cheia)",
+    "asset": "martor-cheie-alerta.svg",
+    "shape": "cheie fixă oval pastilă portocaliu alertă service defecțiune"
+  },
+  "multifunctional-rosu": {
+    "name": "Martorul multifuncțional",
+    "asset": "martor-multifunctional-rosu.svg",
+    "shape": "dreptunghi zigzag linie frântă puls undă roșu oprire"
+  },
+  "multifunctional-galben": {
+    "name": "Martorul multifuncțional",
+    "asset": "martor-multifunctional-galben.svg",
+    "shape": "dreptunghi zigzag linie frântă puls undă portocaliu alertă"
   }
 }

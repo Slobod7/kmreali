@@ -1,0 +1,254 @@
+{
+  "id": "dacia-logan-2-ro",
+  "brand": "Dacia",
+  "model": "Logan",
+  "generation": "II · manual NU 1232-9 · 07/2020",
+  "verified": true,
+  "scope": "Dacia Logan II, manualul oficial în limba română NU 1232-9 din iulie 2020. Pe copertă: Sandero, Logan și Logan MCV (a doua generație). Catalogul nu confirmă alte ediții, toate motorizările sau toate echipările.",
+  "source": {
+    "title": "Dacia Logan · II · manual NU 1232-9 (07/2020) · România, manualul comun Sandero / Logan / Logan MCV",
+    "url": "https://cdn.group.renault.com/dac/ro/user-manuals/logan-manual-utilizare.pdf",
+    "documentId": "NU 1232-9 · 999109934S",
+    "overviewPages": [
+      65,
+      68
+    ],
+    "verifiedAt": "2026-11-29",
+    "pdfPageOffset": 0,
+    "pageNumbering": "pdf"
+  },
+  "notCovered": "Catalog parțial: sunt acoperite numai simbolurile din panou, în stările descrise. Airbagul, apa în motorină și AdBlue nu sunt incluși, pentru că manualul nu le dă aici culoarea. Pentru orice alt simbol, mesaj sau echipare consultă manualul propriei mașini.",
+  "lights": [
+    {
+      "id": "stop",
+      "symbol": "multifunctional-rosu",
+      "color": "rosu",
+      "pages": [
+        65,
+        66
+      ],
+      "meaning": "Martorul multifuncțional roșu impune oprirea obligatorie și imediată.",
+      "action": "Oprește imediat ce traficul permite, oprește motorul și nu îl mai porni. Cheamă un reprezentant Dacia.",
+      "states": [
+        {
+          "label": "Cu alți martori",
+          "text": "Apare odată cu martorul care arată cauza și cu un semnal sonor. La punerea contactului se aprinde și se stinge când pornește motorul."
+        }
+      ],
+      "detail": "Instrucțiunea rezumă sursa indicată pentru configurația selectată; dacă manualul mașinii tale spune altceva, urmează manualul. Citește și mesajul complet de pe afișaj; echiparea sau o altă culoare poate schimba interpretarea.",
+      "name": "Martorul multifuncțional roșu"
+    },
+    {
+      "id": "alerta",
+      "symbol": "multifunctional-galben",
+      "color": "galben",
+      "pages": [
+        65,
+        66
+      ],
+      "meaning": "O defecțiune cere o vizită cât mai curând la service.",
+      "action": "Mergi cât mai curând la un reprezentant Dacia, conducând cu grijă. Manualul avertizează că altfel mașina se poate deteriora.",
+      "states": [
+        {
+          "label": "Cu alți martori",
+          "text": "Același simbol ca la oprirea obligatorie, dar portocaliu. Poate apărea împreună cu alți martori."
+        }
+      ],
+      "detail": "Instrucțiunea rezumă sursa indicată pentru configurația selectată; dacă manualul mașinii tale spune altceva, urmează manualul. Citește și mesajul complet de pe afișaj; echiparea sau o altă culoare poate schimba interpretarea.",
+      "name": "Martorul multifuncțional portocaliu"
+    },
+    {
+      "id": "frana",
+      "symbol": "frana",
+      "color": "rosu",
+      "pages": [
+        66
+      ],
+      "meaning": "Frâna de mână e trasă sau nivelul lichidului de frână e prea scăzut.",
+      "action": "Dacă apare la frânare sau în mers, cu semnal sonor, oprește: manualul avertizează că mersul mai departe poate fi periculos. Cheamă un reprezentant Dacia.",
+      "states": [
+        {
+          "label": "Un singur martor",
+          "text": "La Logan II, același martor arată și frâna de mână trasă, și o problemă la circuitul de frânare."
+        }
+      ],
+      "detail": "Instrucțiunea rezumă sursa indicată pentru configurația selectată; dacă manualul mașinii tale spune altceva, urmează manualul. Citește și mesajul complet de pe afișaj; echiparea sau o altă culoare poate schimba interpretarea.",
+      "name": "Frâna de mână și circuitul de frânare"
+    },
+    {
+      "id": "racire",
+      "symbol": "racire",
+      "color": "rosu",
+      "pages": [
+        66
+      ],
+      "meaning": "Motorul s-a supraîncălzit.",
+      "action": "Dacă rămâne aprins în mers cu semnal sonor, parchează și lasă motorul la ralanti 1–2 minute. Dacă temperatura nu scade, oprește motorul, lasă-l să se răcească înainte să verifici nivelul lichidului și cheamă un reprezentant Dacia dacă e nevoie.",
+      "states": [
+        {
+          "label": "Stare",
+          "text": "Manualul descrie aici doar avertizarea în mers, cu semnal sonor."
+        }
+      ],
+      "detail": "Instrucțiunea rezumă sursa indicată pentru configurația selectată; dacă manualul mașinii tale spune altceva, urmează manualul. Citește și mesajul complet de pe afișaj; echiparea sau o altă culoare poate schimba interpretarea."
+    },
+    {
+      "id": "motor",
+      "symbol": "motor",
+      "color": "galben",
+      "pages": [
+        66
+      ],
+      "meaning": "Sistemul antipoluare al motorului semnalează o problemă.",
+      "action": "Aprins continuu: mergi cât mai curând la un reprezentant Dacia. Dacă clipește, redu turația motorului până se oprește clipirea și contactează cât mai repede un reprezentant.",
+      "states": [
+        {
+          "label": "Continuu sau clipire",
+          "text": "Manualul tratează separat clipirea, care îți cere să reduci imediat turația."
+        }
+      ],
+      "detail": "Instrucțiunea rezumă sursa indicată pentru configurația selectată; dacă manualul mașinii tale spune altceva, urmează manualul. Citește și mesajul complet de pe afișaj; echiparea sau o altă culoare poate schimba interpretarea."
+    },
+    {
+      "id": "preincalzire",
+      "symbol": "preincalzire",
+      "color": "galben",
+      "pages": [
+        67
+      ],
+      "meaning": "Bujiile încălzitoare lucrează înainte de pornire.",
+      "action": "Așteaptă să se stingă martorul, apoi pornește motorul.",
+      "states": [
+        {
+          "label": "Stare",
+          "text": "Cu contactul pus trebuie să se aprindă. Se stinge când preîncălzirea s-a terminat."
+        }
+      ],
+      "detail": "Instrucțiunea rezumă sursa indicată pentru configurația selectată; dacă manualul mașinii tale spune altceva, urmează manualul. Citește și mesajul complet de pe afișaj; echiparea sau o altă culoare poate schimba interpretarea.",
+      "equipment": "versiunile diesel"
+    },
+    {
+      "id": "incarcare",
+      "symbol": "alternator",
+      "color": "rosu",
+      "pages": [
+        67
+      ],
+      "meaning": "Circuitul electric se descarcă.",
+      "action": "Dacă se aprinde în mers, oprește și consultă rapid un reprezentant Dacia.",
+      "states": [
+        {
+          "label": "La pornire",
+          "text": "Se aprinde câteva secunde la punerea contactului sau la pornire, apoi se stinge."
+        }
+      ],
+      "detail": "Instrucțiunea rezumă sursa indicată pentru configurația selectată; dacă manualul mașinii tale spune altceva, urmează manualul. Citește și mesajul complet de pe afișaj; echiparea sau o altă culoare poate schimba interpretarea."
+    },
+    {
+      "id": "presiune-ulei",
+      "symbol": "presiune-ulei",
+      "color": "rosu",
+      "pages": [
+        67
+      ],
+      "meaning": "Presiunea uleiului este prea mică.",
+      "action": "Dacă se aprinde în mers cu semnal sonor, oprește imediat și ia contactul. Verifică nivelul uleiului; dacă e corect, cauza e alta: cheamă fără întârziere un reprezentant Dacia.",
+      "states": [
+        {
+          "label": "Nivel corect",
+          "text": "Un nivel bun pe jojă nu înseamnă că poți pleca: manualul spune că martorul s-a aprins din altă cauză."
+        }
+      ],
+      "detail": "Instrucțiunea rezumă sursa indicată pentru configurația selectată; dacă manualul mașinii tale spune altceva, urmează manualul. Citește și mesajul complet de pe afișaj; echiparea sau o altă culoare poate schimba interpretarea."
+    },
+    {
+      "id": "abs",
+      "symbol": "abs",
+      "color": "galben",
+      "pages": [
+        67
+      ],
+      "meaning": "ABS-ul are o defecțiune.",
+      "action": "Frânele funcționează în continuare, dar fără ABS. Mergi cât mai curând la un reprezentant Dacia.",
+      "states": [
+        {
+          "label": "La pornire",
+          "text": "Se aprinde câteva secunde la punerea contactului. E o defecțiune dacă nu se stinge sau dacă se aprinde în mers."
+        }
+      ],
+      "detail": "Instrucțiunea rezumă sursa indicată pentru configurația selectată; dacă manualul mașinii tale spune altceva, urmează manualul. Citește și mesajul complet de pe afișaj; echiparea sau o altă culoare poate schimba interpretarea."
+    },
+    {
+      "id": "rezerva",
+      "symbol": "rezerva",
+      "color": "galben",
+      "pages": [
+        67
+      ],
+      "meaning": "Mai ai aproximativ 50 km de autonomie.",
+      "action": "Alimentează cât mai curând.",
+      "states": [
+        {
+          "label": "Stare",
+          "text": "Se aprinde în mers, cu un semnal sonor. Cei 50 km se socotesc de la prima aprindere și sunt o estimare."
+        }
+      ],
+      "detail": "Instrucțiunea rezumă sursa indicată pentru configurația selectată; dacă manualul mașinii tale spune altceva, urmează manualul. Citește și mesajul complet de pe afișaj; echiparea sau o altă culoare poate schimba interpretarea."
+    },
+    {
+      "id": "esc",
+      "symbol": "esc",
+      "color": "galben",
+      "pages": [
+        68,
+        124
+      ],
+      "meaning": "Clipește când ESC sau antipatinarea intervin; aprins continuu, sistemul are o defecțiune.",
+      "action": "Când clipește, adaptează viteza la aderență. Dacă rămâne aprins continuu, ESC-ul și antipatinarea sunt oprite: mergi la un reprezentant Dacia.",
+      "states": [
+        {
+          "label": "Clipire sau continuu",
+          "text": "Clipirea arată că sistemul lucrează; aprinderea continuă arată o defecțiune (p. 124)."
+        }
+      ],
+      "detail": "Instrucțiunea rezumă sursa indicată pentru configurația selectată; dacă manualul mașinii tale spune altceva, urmează manualul. Citește și mesajul complet de pe afișaj; echiparea sau o altă culoare poate schimba interpretarea.",
+      "name": "ESC și antipatinarea"
+    },
+    {
+      "id": "anvelope",
+      "symbol": "anvelope",
+      "color": "galben",
+      "pages": [
+        68,
+        118
+      ],
+      "meaning": "Cel puțin o anvelopă este dezumflată sau are pană.",
+      "action": "Umflă anvelopa dezumflată sau schimbă roata cu pană. Apoi verifică la rece presiunea celor patru anvelope și reinițializează sistemul („SEt tP” sau „=0=” pe bord).",
+      "states": [
+        {
+          "label": "Clipește, apoi rămâne aprins",
+          "text": "Reinițializarea trebuie relansată sau e montată o roată de rezervă de altă dimensiune. Cu martorul multifuncțional portocaliu, e o defecțiune a sistemului: mergi la un reprezentant Dacia (p. 118)."
+        }
+      ],
+      "detail": "Instrucțiunea rezumă sursa indicată pentru configurația selectată; dacă manualul mașinii tale spune altceva, urmează manualul. Citește și mesajul complet de pe afișaj; echiparea sau o altă culoare poate schimba interpretarea.",
+      "equipment": "sistemul A, recunoscut după eticheta de pe cantul ușii șoferului"
+    },
+    {
+      "id": "centura",
+      "symbol": "centura",
+      "color": "rosu",
+      "pages": [
+        68
+      ],
+      "meaning": "Centura șoferului sau, în funcție de versiune, a pasagerului nu este cuplată.",
+      "action": "Cuplează centura.",
+      "states": [
+        {
+          "label": "În mers",
+          "text": "Martorul se aprinde și se aude un semnal sonor circa două minute, cât timp centura rămâne necuplată."
+        }
+      ],
+      "detail": "Instrucțiunea rezumă sursa indicată pentru configurația selectată; dacă manualul mașinii tale spune altceva, urmează manualul. Citește și mesajul complet de pe afișaj; echiparea sau o altă culoare poate schimba interpretarea."
+    }
+  ]
+}

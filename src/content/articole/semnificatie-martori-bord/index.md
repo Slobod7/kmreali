@@ -4,13 +4,14 @@ seoTitle: "Martori bord: semnificație, culori și când oprești"
 # Shown in Google results and on the article card. Aim for 140–160 characters.
 description: "Ce înseamnă martorii de bord roșii, galbeni, verzi și albaștri, la care oprești imediat și la care mergi la service. Cu planșa tuturor simbolurilor."
 date: 2026-11-28
+updated: 2026-11-29
 category: ghiduri
 # Drawn by scripts/coperte.mjs: node scripts/coperte.mjs semnificatie-martori-bord
 cover: ./coperta-semnificatie-martori-bord.webp
 coverAlt: "Ilustrație: martori de bord în trei coloane, sub o bară roșie, una galbenă și una verde: ulei, frână, baterie și temperatură; motor, ABS, anvelope și ESP; semnalizare, faza lungă, motor rece și pilot automat"
 # The overview picture (martori-bord-pe-culori.webp) is drawn by scripts/plansa-martori.mjs.
 # Icons: the martor-*.svg files of the Škoda guide, the same ones the finder uses (credits in that article).
-# Every "x manuale / x mărci" figure comes from the verified catalogues in src/data/martori/ (24 manuals, 22 brands, 28.11.2026).
+# Every "x manuale / x mărci" figure comes from the verified catalogues in src/data/martori/ (28 manuals, 22 brands, 29.11.2026; the four Dacia manuals added that day).
 # The catalogues cover a selection of lights from each manual: "not in the catalogue" does not mean "not in the car".
 # Colours: UN Regulation No. 121, as published in the OJ L 5, 8.1.2016 (01 series). ISO 2575 was not read.
 # Research notes: docs/semnificatie-martori-bord.md
@@ -19,7 +20,7 @@ coverAlt: "Ilustrație: martori de bord în trei coloane, sub o bară roșie, un
 draft: false
 ---
 
-Un martor de bord aprins îți spune trei lucruri: ce sistem are o problemă, cât de grav e și ce ai de făcut. Culoarea îți dă doar a doua informație, și nici pe aceea mereu. Am citit ce scriu despre martorii importanți 24 de manuale oficiale de la 22 de mărci, de la Dacia și Škoda la BMW, Toyota și Tesla, plus regulamentul ONU care stabilește culorile. Mai jos ai ce înseamnă fiecare culoare, care martori te opresc pe loc, ce se schimbă când un martor clipește și unde mărcile nu spun același lucru.
+Un martor de bord aprins îți spune trei lucruri: ce sistem are o problemă, cât de grav e și ce ai de făcut. Culoarea îți dă doar a doua informație, și nici pe aceea mereu. Am citit ce scriu despre martorii importanți 28 de manuale oficiale de la 22 de mărci, de la Dacia și Škoda la BMW, Toyota și Tesla, plus regulamentul ONU care stabilește culorile. Mai jos ai ce înseamnă fiecare culoare, care martori te opresc pe loc, ce se schimbă când un martor clipește și unde mărcile nu spun același lucru.
 
 **[Caută martorul după formă în căutătorul de martori →](/martori-bord/)** Alegi marca și modelul și vezi explicația din manualul acelei mașini, cu pagina citată. Folosește-l cu mașina oprită.
 
@@ -92,9 +93,9 @@ Când se aprinde un martor roșu în mers, oprește cât mai repede într-un loc
 
 ### Ce am găsit în manuale la martorii roșii
 
-- **Presiunea uleiului:** e cel mai clar martor de pe bord. Toate cele 19 manuale care îl descriu îți cer să oprești. Niciunul nu te lasă să mergi până la service. Ford, SEAT și Škoda spun explicit că nu continui nici dacă nivelul uleiului e bun, iar SEAT și Škoda adaugă că nu lași motorul nici la ralanti. Martorul nu e indicator de nivel: nu aștepta să se aprindă ca să completezi ulei.
+- **Presiunea uleiului:** e cel mai clar martor de pe bord. Toate cele 23 de manuale care îl descriu îți cer să oprești. Niciunul nu te lasă să mergi până la service. Ford, SEAT și Škoda spun explicit că nu continui nici dacă nivelul uleiului e bun, iar SEAT și Škoda adaugă că nu lași motorul nici la ralanti. Martorul nu e indicator de nivel: nu aștepta să se aprindă ca să completezi ulei.
 - **Temperatura motorului:** Dacia și Renault îți cer să lași motorul 1–2 minute la ralanti după ce oprești; dacă temperatura nu scade, abia atunci oprești motorul. Celelalte manuale din căutător spun să oprești și să lași motorul să se răcească. La Mercedes-Benz, dacă se aude și un semnal sonor, temperatura poate trece de 120 °C.
-- **Frâna:** la Ford, Fiat, Honda, Hyundai, Kia, Opel, Suzuki și Toyota, același martor se aprinde și când e trasă frâna de parcare. De aceea, primul lucru e să verifici frâna de parcare. Mercedes-Benz (Clasa C W205) spune să nu completezi singur lichidul de frână pentru această avertizare, ci să chemi service-ul.
+- **Frâna:** la Ford, Fiat, Honda, Hyundai, Kia, Opel, Suzuki, Toyota și Dacia Logan II, același martor se aprinde și când e trasă frâna de parcare. De aceea, primul lucru e să verifici frâna de parcare. Mercedes-Benz (Clasa C W205) spune să nu completezi singur lichidul de frână pentru această avertizare, ci să chemi service-ul.
 - **Bateria:** martorul nu înseamnă automat că bateria trebuie schimbată. Hyundai, Kia și Nissan cer verificarea curelei alternatorului, iar Opel avertizează că pot fi afectate și răcirea motorului sau asistarea frânei. Manualele nu sunt de acord nici asupra opririi: vezi mai jos, la diferențele dintre mărci.
 
 ## Martorii galbeni
@@ -157,7 +158,7 @@ Un singur martor de iluminat e galben, nu verde: **proiectorul de ceață spate*
 Ce am găsit în manuale:
 
 - **Motorul care clipește:** 8 din cele 19 mărci (BMW, Citroën, Dacia, Ford, Opel, Peugeot, Renault și Volkswagen) descriu separat clipirea: rateuri ale motorului, cu risc pentru catalizator. Dacia, Renault și Opel îți cer să reduci turația sau accelerația până se oprește clipirea.
-- **ESP:** la toate cele 9 mărci care descriu martorul, clipirea înseamnă că sistemul intervine, iar lumina continuă înseamnă defecțiune.
+- **ESP:** la toate cele 10 mărci care descriu martorul, clipirea înseamnă că sistemul intervine, iar lumina continuă înseamnă defecțiune.
 - **Anvelopele:** BMW, Honda, Mercedes-Benz, Nissan și Toyota îți cer să oprești și să verifici presiunea. Honda, Mercedes-Benz și Toyota descriu și clipirea de circa un minut care arată că sistemul nu mai monitorizează.
 
 ## Combinațiile la care nu mai pleci
@@ -183,7 +184,7 @@ Tabelul culorilor e același pentru toți, dar manualele nu spun peste tot acela
 
 1. **Citește mesajul de pe bord.** La martorii importanți, mașinile noi afișează un text, uneori cu un semnal sonor. El spune mai mult decât simbolul.
 2. **Caută martorul în manualul mașinii.** Manualul e de obicei în torpedo; dacă nu-l ai, îl găsești pe site-ul producătorului, la secțiunea pentru proprietari, după model și an.
-3. **Folosește [căutătorul de martori](/martori-bord/).** Ai 24 de modele de la 22 de mărci, fiecare cu explicația din manualul lui și cu pagina citată.
+3. **Folosește [căutătorul de martori](/martori-bord/).** Ai 28 de modele de la 22 de mărci, fiecare cu explicația din manualul lui și cu pagina citată.
 4. **Pentru Škoda,** ai [ghidul complet al martorilor Škoda](/ghiduri/martori-bord-skoda/), cu toți martorii din manualul în română.
 
 Un martor stins nu înseamnă că problema s-a rezolvat. Unele defecțiuni rămân memorate în calculator și le vede service-ul la diagnoză.
