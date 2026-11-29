@@ -156,3 +156,29 @@ test('the multi-brand catalogue preserves model-specific instructions and source
     }
   }
 });
+
+test('the Dacia catalogues keep what their own manual says', () => {
+  const car = id => vehicles.find(vehicle => vehicle.id === id);
+  const light = (id, lightId) => car(id).lights.find(item => item.id === lightId);
+  const dacia = ['dacia-logan-2-ro', 'dacia-logan-3-ro', 'dacia-sandero-3-ro', 'dacia-duster-2-ro', 'dacia-duster-3-ro'];
+  for (const id of dacia) assert.ok(car(id)?.verified, `missing ${id}`);
+  // Logan II has one multifunction light instead of STOP and the wrench, and one light for the handbrake and the brakes.
+  assert.equal(light('dacia-logan-2-ro', 'stop').symbol, 'multifunctional-rosu');
+  assert.equal(light('dacia-logan-2-ro', 'alerta').symbol, 'multifunctional-galben');
+  assert.match(light('dacia-logan-2-ro', 'frana').meaning, /Frâna de mână/);
+  for (const id of ['dacia-logan-3-ro', 'dacia-duster-2-ro', 'dacia-duster-3-ro']) {
+    assert.equal(light(id, 'alerta').symbol, 'cheie-alerta');
+    assert.match(light(id, 'stop').action, /nu îl mai porni/);
+    assert.match(light(id, 'racire').action, /ralanti 1–2 minute/);
+    assert.match(light(id, 'motor').action, /clipește, redu turația/);
+  }
+  assert.match(light('dacia-duster-3-ro', 'rezerva').action, /8 litri/);
+  assert.match(light('dacia-duster-2-ro', 'esc').states.map(state => state.text).join(' '), /60 km\/h în 4WD Lock/);
+  assert.match(light('dacia-logan-3-ro', 'anvelope').states[0].text, /„Pană”/);
+  assert.match(light('dacia-logan-2-ro', 'incarcare').action, /^Dacă se aprinde în mers, oprește/);
+  // Every Dacia catalogue cites its own document and nothing is shared by accident.
+  assert.equal(new Set(dacia.map(id => car(id).source.url)).size, dacia.length);
+  const page = read('dist/martori-bord/dacia-logan-3-ro/index.html');
+  if (!/^draft: true$/m.test(read('src/content/articole/martori-bord-dacia/index.md'))) assert.ok(page.includes('/ghiduri/martori-bord-dacia/'));
+  assert.ok(!page.includes('/ghiduri/martori-bord-skoda/'));
+});

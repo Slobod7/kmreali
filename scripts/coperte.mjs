@@ -435,6 +435,42 @@ coperte['semnificatie-martori-bord'] = {
   },
 };
 
+// Guide: Dacia's two companion lights, STOP and the orange wrench, each above the lights it usually comes with.
+coperte['martori-bord-dacia'] = {
+  fisier: 'coperta-martori-bord-dacia.webp',
+  html: () => {
+    const dir = join(articole, 'martori-bord-skoda');
+    const icoana = (nume) =>
+      readFileSync(join(dir, `martor-${nume}.svg`), 'utf8')
+        .replace(/^<svg[^>]*>/, '')
+        .replace(/<\/svg>\s*$/, '')
+        .replace(/<rect width="200" height="200" rx="40" fill="#15171a"\/>/, '');
+    const coloane = [
+      { cap: 'stop', martori: ['presiune-ulei', 'frana', 'alternator'] },
+      { cap: 'cheie-alerta', martori: ['motor', 'abs', 'esc'] },
+    ];
+    const size = 190;
+    const gap = 28;
+    const latime = 3 * size + 2 * gap;
+    const intre = 120;
+    const cap = 230;
+    const x0 = (1600 - (2 * latime + intre)) / 2;
+    const y0 = (900 - (cap + gap + size)) / 2;
+    const continut = coloane
+      .map(({ cap: nume, martori }, k) => {
+        const x = x0 + k * (latime + intre);
+        return `<rect x="${x}" y="${y0}" width="${latime}" height="${cap}" rx="32" fill="${c.grafit}"/>
+          <svg x="${x + (latime - cap) / 2}" y="${y0}" width="${cap}" height="${cap}" viewBox="0 0 200 200">${icoana(nume)}</svg>
+          ${martori
+            .map((m, i) => `<g transform="translate(${x + i * (size + gap)} ${y0 + cap + gap})"><rect width="${size}" height="${size}" rx="28" fill="${c.grafit}"/>
+                <svg x="0" y="0" width="${size}" height="${size}" viewBox="0 0 200 200">${icoana(m)}</svg></g>`)
+            .join('')}`;
+      })
+      .join('');
+    return pagina(c.carbune, continut);
+  },
+};
+
 // ---------- Render ----------
 
 const tmp = mkdtempSync(join(tmpdir(), 'coperte-'));

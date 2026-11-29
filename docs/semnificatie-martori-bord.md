@@ -109,5 +109,5 @@ Nesursate din manuale, cunoștințe generale, formulate prudent în articol: sem
 
 ## 6. De făcut
 
-- Când se adaugă un catalog în căutător (Logan III, Duster): refă numărătoarea și cifrele din articol.
+- Când se adaugă un catalog în căutător: refă numărătoarea și cifrele din articol. Ultima dată pe 29.11.2026, după cele patru cataloage Dacia: 28 de manuale, 22 de mărci; uleiul 23 de manuale; ESP 10 mărci; Dacia Logan II adăugată la frâna care arată și frâna de parcare.
 - Opțional: o fotografie reală a unui bord cu contactul pus (testul martorilor), cu licență liberă.

@@ -25,6 +25,8 @@ Corecturi mai mici, aplicate tot atunci:
 
 Rămân deschise Ford (sursă inaccesibilă) și cifrele „3–6 secunde” la airbagul Kia, ilizibile în fontul PDF-ului.
 
+Ghidul `martori-bord-dacia` e publicat din 29 noiembrie 2026 la `/ghiduri/martori-bord-dacia/`; paginile mașinilor Dacia trimit la el în loc de ghidul Škoda (`MartoriLinks.astro`, după `brand`).
+
 Ruta `/martori-bord/` folosește layout-ul, fonturile și navigarea KM Reali. Este accesibilă din Ghiduri. Din 28 noiembrie 2026, `/martori-bord/` e pagina-hub cu toate mașinile, iar fiecare mașină are pagina ei, `/martori-bord/<configurație>/` (vezi „Interfața actuală”). Articolul `martori-bord-skoda` e publicat din 26 noiembrie 2026 la `/ghiduri/martori-bord-skoda/`, iar instrumentul trimite înapoi către el.
 
 ## Interfața actuală
@@ -146,3 +148,11 @@ Pentru extindere: verifică sursa exactă și piața, citește și avertizările
 
 
 Validarea extinderii multi-marcă: build de producție și 8 teste automate. Revizuire în browser la 1440×1100, 390×844 și 320×740; schimbarea tuturor celor 22 de mărci și verificarea sursei, numărului de simboluri și imaginilor; fără depășire orizontală. La 320 px, țintele simbolurilor măsurate sunt de cel puțin 59 px lățime. Au fost verificate tastatura (Tab/Enter/Escape), revenirea focusului, apăsarea pe mobil, reîncărcarea unui link Mercedes, căutarea „potcoava” la BMW, combinarea cu filtrul roșu, zero rezultate, resetarea și selecția neacoperită. Dispozitivele fizice și cititoarele de ecran reale rămân de verificat separat.
+
+## Dacia: Logan II, Logan III, Duster II, Duster III — 29.11.2026
+
+Patru cataloage noi, din manualele oficiale Dacia în limba română: `dacia-logan-3-ro` (NU 1386-7, 03/2023, 14 intrări), `dacia-logan-2-ro` (NU 1232-9, 07/2020, 13), `dacia-duster-2-ro` (NU 1271-6, 12/2019, 14) și `dacia-duster-3-ro` (manualul noului Duster de pe dacia.ro, 14). Acum sunt 22 de mărci, 28 de configurații. Sursele, sumele de control, paginile citite și regula culorilor sunt în `docs/martori-bord-dacia.md`.
+
+Simboluri noi în `symbols.json`: `cheie-alerta` (cheia portocalie Dacia/Renault) și `multifunctional-rosu` / `multifunctional-galben` (martorul multifuncțional Logan II). Un martor primește culoare numai dacă manualul o spune sau dacă Regulamentul ONU nr. 121 o fixează; airbagul, servodirecția și frâna de parcare au rămas afară din cataloagele Dacia din acest motiv.
+
+Diferențe păstrate în date și în teste (`the Dacia catalogues keep what their own manual says`): Logan II are martorul multifuncțional în locul lui STOP și al cheii și un singur martor pentru frâna de mână și circuitul de frânare; încărcarea la Logan II nu e condiționată de STOP; Duster III cere cel puțin 8 litri la rezervă; ESC la Duster II repornește la ~60 km/h în 4WD Lock; Logan III are mesajul „Pană” la presiunea în anvelope. Fiecare catalog Dacia citează alt document.
