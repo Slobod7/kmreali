@@ -98,7 +98,7 @@ Trei lucruri merită reținute:
 
 - **Remorca:** cu 4x4 poți trage 200 kg în plus. Dacă ai rulotă sau remorcă de barcă, e un argument real.
 - **Garda la sol:** 4x4 nu ridică mașina. E chiar cu 3 mm mai jos. Dacă vrei gardă mai mare, ai nevoie de Scout.
-- **Portbagajul și rezervorul:** sunt identice. La Superb, 4x4 nu îți ia din spațiu.
+- **Portbagajul și rezervorul:** sunt identice. La Superb, 4x4 nu îți ia din spațiu. Cum stă Superb Combi față de Kodiaq, Passat Variant sau Octavia Combi la spațiu și fiabilitate am scris în [topul mașinilor de familie](/topuri/masini-de-familie/#skoda-superb-combi-20152023-a-treia-generație).
 
 În plus, același diesel accelerează cu 4x4 de la 0 la 100 km/h în 8,0 secunde în loc de 8,3, pentru că nu patinează la plecare ([manualul Superb 3](https://ownersmanuals.blob.core.windows.net/ownersmanuals/ro/Superb_3V/11-2018/OwnersManual.pdf)).
 

@@ -1,13 +1,15 @@
 ---
 title: "Mașini de familie 2026 – cele mai bune alegeri sub 30.000 €"
+seoTitle: "Mașini de familie 2026: second hand și noi sub 30.000 €"
 # Shown in Google results and on the article card. Aim for 140–160 characters.
 description: "Ce mașină de familie iei în 2026 cu sub 30.000 €: break, SUV sau 7 locuri, cu portbagajul, fiabilitatea la TÜV, ADAC și What Car? și prețuri din România."
 date: 2026-11-18
+updated: 2026-12-02
 category: topuri
 # Drawn by scripts/coperte.mjs: node scripts/coperte.mjs masini-de-familie
 cover: ./coperta-masini-de-familie.webp
 coverAlt: "Ilustrație: o mașină break roșie cu o cutie pe plafon și un cărucior lângă portbagaj, sub textul „sub 30.000 €”"
-# After 30 November 2026: the Kia Sportage price (26.308 €, in the text and date.json) is a promo valid until then; recheck it.
+# After 15 December 2026: the Kia Sportage price (26.308 €, in the text and date.json) is a promo, extended to then (kia.ro, 2 December 2026); recheck it.
 # Can be added any time: the author's own family notes in the Superb section (child seats, luggage, long trips).
 # Research notes, with sources and what is not verified: docs/masini-de-familie.md
 # When TÜV-Report 2027 is out: update the TÜV numbers in the text and in date.json, then set `updated:`.
@@ -144,7 +146,7 @@ Pe Autovit sunt 135 de anunțuri din 2018–2021, cu un median de 19.550 € și
 
 Sportage-ul nou e pe locul 8 la TÜV la 2–3 ani (4,0% defecte) și are 96,5% la What Car? 2025, pe benzină și hibrid. A luat 5 stele la [Euro NCAP](https://www.euroncap.com/assessments/kia/sportage/0951/) în 2022, cu 86% la protecția copiilor. Portbagajul are 591 l la versiunile pe benzină.
 
-Pe Autovit sunt 116 anunțuri din 2022–2024, cu un median de 22.290 € și 103.000 km. Nou, pornește de la 26.308 € cu promoția valabilă până pe 30 noiembrie 2026; prețul de listă e 32.308 €.
+Pe Autovit sunt 116 anunțuri din 2022–2024, cu un median de 22.290 € și 103.000 km. Nou, pornește de la 26.308 € cu promoția prelungită până pe 15 decembrie 2026; prețul de listă e 32.308 €.
 
 **Atenție la:** generație și garanție. Sportage-ul din 2016–2021 are doar 72,9% la What Car? 2025. La unul din 2022 încoace, verifică dacă mai e în garanția Kia de 7 ani sau 150.000 km.
 
@@ -214,7 +216,7 @@ La o mașină nouă nu există încă date de fiabilitate. Ce poți judeca e cum
 | Dacia Jogger, 7 locuri | 20.950 € după reducere | 708 l; 160 l cu 7 locuri | cea mai ieftină cu 7 locuri | o stea la Euro NCAP |
 | Dacia Bigster | 23.350 € după reducere | 667 l | portbagaj mare la preț mic | trei stele la Euro NCAP; model nou, fără date de fiabilitate |
 | Dacia Jogger Hybrid 155, 7 locuri | 26.150 € | – | versiunea hibridă | o stea la Euro NCAP |
-| Kia Sportage | 26.308 € după promoție | 591 l | locul 8 la TÜV la 2–3 ani; garanție 7 ani | promoția e valabilă până pe 30 noiembrie; fără ea, 32.308 € |
+| Kia Sportage | 26.308 € după promoție | 591 l | locul 8 la TÜV la 2–3 ani; garanție 7 ani | promoția e valabilă până pe 15 decembrie; fără ea, 32.308 € |
 | Toyota Corolla Touring Sports | 26.869 € după promoție | 598 l | 96,5% la What Car? 2025; garanție până la 10 ani, cu revizii la Toyota | bateria de 12 V mai mare abia din februarie 2026 |
 | Skoda Octavia Combi | 27.933 € | 640 l | 5 stele la Euro NCAP în 2019; generația nu e la coada niciunei surse | 89,5% la What Car? 2025 |
 
@@ -249,7 +251,7 @@ Peste buget, noi: Skoda Karoq (30.813 €), Superb Combi (37.756 €) și Kodiaq
 
 **Break sau SUV pentru o familie?** Pe aceiași bani, breakul are de obicei portbagaj mai mare: Passat Variant are 650 l, iar Kia Sportage 591 l. SUV-ul te ține mai sus și e mai ușor de urcat în el cu copilul în brațe. Excepția e Kodiaq-ul, care are și portbagaj mare.
 
-**Ce mașină nouă de familie iei cu sub 30.000 €?** Skoda Octavia Combi (de la 27.933 €, 640 l), Toyota Corolla Touring Sports hibrid (de la 26.869 € după promoție) sau Kia Sportage în promoție (26.308 € până pe 30 noiembrie). Cu 7 locuri, Dacia Jogger e cea mai ieftină, de la 20.950 €, dar are o stea la Euro NCAP.
+**Ce mașină nouă de familie iei cu sub 30.000 €?** Skoda Octavia Combi (de la 27.933 €, 640 l), Toyota Corolla Touring Sports hibrid (de la 26.869 € după promoție) sau Kia Sportage în promoție (26.308 € până pe 15 decembrie). Cu 7 locuri, Dacia Jogger e cea mai ieftină, de la 20.950 €, dar are o stea la Euro NCAP.
 
 **Ce mașină cu 7 locuri e cea mai fiabilă?** Dintre cele din buget, Skoda Kodiaq: la What Car? 2025, versiunea diesel are 97,8%, a doua notă dintre mașinile cu 7 locuri, iar la TÜV e pe locul 8 la 6–7 ani. VW Touran iese bine la TÜV și ADAC și costă mai puțin, în jur de 11.900 €.
 

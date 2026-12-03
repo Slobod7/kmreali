@@ -149,7 +149,7 @@ Resetează după fiecare umflare și după ce schimbi o roată. Manualele Logan 
 
 Pentru prima generație de Logan, Sandero și Duster nu am citit manualele. Ce înseamnă culorile în general și ce spun alte 21 de mărci despre aceiași martori ai în [ghidul martorilor de bord pe culori](/ghiduri/semnificatie-martori-bord/). Pentru Škoda am scris un [ghid separat](/ghiduri/martori-bord-skoda/).
 
-Dacă îți cauți mașina de familie și te gândești la un Logan MCV sau la un Jogger, uită-te și la [checklistul pentru mașini de familie](/ghiduri/masini-de-familie/).
+Dacă îți cauți mașina de familie și te gândești la un Logan MCV sau la un Jogger, uită-te și la [topul mașinilor de familie](/topuri/masini-de-familie/), unde Jogger-ul are o secțiune a lui.
 
 *Simbolurile din tabele sunt cele din căutătorul de martori: simboluri ISO 7000 și Chris828 de pe [Wikimedia Commons](https://commons.wikimedia.org/wiki/Category:Dashboard_SVG_icons), în domeniul public, colorate după manuale. STOP, cheia și martorul multifuncțional sunt desenate de noi după manualele Dacia. Manualele noi Dacia tipăresc simbolurile alb-negru; culorile vin din text sau din Regulamentul ONU nr. 121, care le fixează pentru martorii de frână, ulei, încărcare, motor, ABS, ESC și anvelope. Pe bordul tău, forma și culoarea pot fi puțin diferite.*
 
