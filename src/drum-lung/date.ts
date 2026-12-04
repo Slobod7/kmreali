@@ -75,6 +75,7 @@ export const countries: Country[] = [
     taxTitle: 'Taxe de drum',
     tax: 'Verifică e-vinieta pentru rețeaua taxată: numărul de înmatriculare, categoria și perioada.',
     taxLink: { label: 'BG Toll · condiții e-vinietă', url: 'https://web.bgtoll.bg/Content/tc/termsandconditions.html?languageCultureName=en-GB' },
+    guide: { label: 'Ce vinietă alegi și cât costă în 2027', url: '/ghiduri/vinieta-bulgaria/' },
     gear: 'Vestă reflectorizantă, triunghi, trusă de prim ajutor și stingător sunt enumerate în ghidul oficial.',
     tip: 'Luminile sunt obligatorii și ziua. Verifică separat eventualele taxe de pod de la graniță.',
   },

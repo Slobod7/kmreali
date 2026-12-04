@@ -397,6 +397,47 @@ coperte['vinieta-austria'] = {
   },
 };
 
+// Guide: the same road by the Black Sea, the sun rising over the water, an E87 sign and four Bulgarian vignettes; the weekend one on the highlighter.
+coperte['vinieta-bulgaria'] = {
+  fisier: 'coperta-vinieta-bulgaria.webp',
+  html: () => {
+    const sol = 700;
+    const orizont = 520;
+    const etichete = [
+      { x: 60, w: 190, str: '1 zi' },
+      { x: 270, w: 390, str: 'weekend', activ: true },
+      { x: 680, w: 270, str: '7 zile' },
+      { x: 970, w: 200, str: '1 an' },
+    ];
+    // Short wave strokes on the water, in fixed places so the cover is the same on every run.
+    const valuri = [
+      [90, 548], [330, 566], [610, 552], [880, 572], [1170, 556], [1430, 570],
+      [210, 600], [500, 612], [760, 596], [1040, 608], [1300, 598],
+    ]
+      .map(([x, y]) => `<path d="M${x} ${y} q30 -14 60 0 t60 0" fill="none" stroke="${c.hartie}" stroke-width="7" stroke-linecap="round" opacity="0.55"/>`)
+      .join('');
+    return pagina(
+      c.hartie,
+      `
+      <circle cx="1060" cy="${orizont}" r="120" fill="${c.rosu}"/>
+      <rect x="0" y="${orizont}" width="1600" height="120" fill="${c.gri}"/>
+      ${valuri}
+      <rect x="0" y="${orizont + 120}" width="1600" height="${sol - orizont - 120}" fill="${c.nisip}"/>
+      <rect x="0" y="${sol}" width="1600" height="${900 - sol}" fill="${c.carbune}"/>
+      ${[0, 1, 2, 3, 4, 5, 6, 7].map((i) => `<rect x="${40 + i * 200}" y="${sol + 92}" width="110" height="14" fill="${c.hartie}"/>`).join('')}
+      <rect x="1348" y="300" width="24" height="${sol - 300}" fill="${c.carbune}"/>
+      <rect x="1210" y="110" width="300" height="220" rx="22" fill="${c.grafit}"/>
+      <rect x="1226" y="126" width="268" height="188" rx="14" fill="none" stroke="${c.alb}" stroke-width="8"/>
+      ${text(1360, 278, 150, 'E87', { anchor: 'middle', culoare: c.alb })}
+      ${etichete
+        .map(({ x, w, str, activ }) => `<rect x="${x}" y="110" width="${w}" height="130" fill="${activ ? c.evidentiator : c.nisip}"/>${text(x + w / 2, 210, 104, str, { anchor: 'middle', culoare: activ ? c.carbune : c.gri })}`)
+        .join('')}
+      ${masina({ tip: 'suv', x: 130, sol, w: 780, culoare: c.rosu })}
+    `,
+    );
+  },
+};
+
 coperte['semnificatie-martori-bord'] = {
   fisier: 'coperta-semnificatie-martori-bord.webp',
   html: () => {
