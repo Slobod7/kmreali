@@ -46,7 +46,7 @@ Din restul raportului, amânate: graficul Rabla acum (vezi mai jos), cele 21 de 
 | **Martori pe un singur martor** | martor ulei 400 (parent 1.200), martor esp 200, martor epc 150, martor motor galben 150, martor airbag 150, martor baterie 150 | ovoko.ro, autovit.ro, cebia | Acoperite în întrebările frecvente ale ghidului general. |
 | **Martori Dacia** | martori bord logan 700, martori bord duster 250, martori bord dacia duster 200, martori bord dacia logan 200, semnificatie martori bord logan 200, martori bord logan 2 150, martori bord sandero 150, martori logan 150, martori bord dacia 80, martori bord logan 3 70 | autovit, cebia, loganclub.ro, manualul Dacia (PDF) | **Publicat** (secțiunea 6). Logan II are totuși manual oficial online. |
 | **Martori pe alte mărci** | BMW 500, Audi 350, Audi A4 250, Škoda 200, VW Passat 200, Ford Focus 150, Audi A3 100, Škoda Fabia 100, Škoda Octavia 100 | forumuri: bmwclub.ro (DR 10), clubskoda.ro (DR 1) pe locul 1 | Extindem căutătorul treptat. |
-| **Alte viniete** | Bulgaria 12.000, Austria 3.500, Slovenia 1.200, Cehia 1.200 | bgtoll.bg, shop.asfinag.at, evinjeta.dars.si, vintrica.com | **O serie.** Austria **publicat**, Bulgaria până în mai. |
+| **Alte viniete** | Bulgaria 12.000, Austria 3.500, Slovenia 1.200, Cehia 1.200 | bgtoll.bg, shop.asfinag.at, evinjeta.dars.si, vintrica.com | **O serie.** Austria și Bulgaria **publicate**; Slovenia și Cehia urmează. |
 | **Rabla** | rabla 2026 11.000, rabla auto 2026 1.300 | afm.ro, rabla.ro | **Așteptăm** primăvara (sezonalitate mai jos). |
 | **Prețuri carburanți** | pret motorina bulgaria 2.600, pret carburant europa 500, pret benzina ungaria 350, preturi carburanti europa 200, pret benzina austria 150 | cargopedia.ro, pretcarburant.ro, fuelo.net | Avem deja hub-ul; trebuie doar indexat. |
 | **Verificări oficiale** | verificare rovinieta 81.000, verificare itp 18.000, rovinieta pret 5.300, rar auto pass 1.300 | portal.etoll.ro, prog.rarom.ro, rarom.ro; dar și erovinieta.net (DR 13), itp.ro (DR 11) | Mai târziu, o singură pagină de test. Oamenii vor verificatorul oficial, deci clicurile vor fi puține. |
@@ -81,22 +81,22 @@ Piesele de proprietar pot merita scrise pentru cititori, dar nu aduc trafic din 
 | 28.11.2026 | [Vinietă Ungaria 2027 – prețuri, ce tip alegi și cum afli din talon dacă ești D1 sau D2](https://kmreali.ro/ghiduri/vinieta-ungaria/) | Slobod7/kmreali#9 |
 | 28.11.2026 | [Martorii de bord – ce înseamnă fiecare culoare și când trebuie să oprești](https://kmreali.ro/ghiduri/semnificatie-martori-bord/) | Slobod7/kmreali#10 |
 | 28.11.2026 | [Vinietă Austria 2027 – prețuri, ce tip alegi și regula celor 18 zile pentru cea anuală](https://kmreali.ro/ghiduri/vinieta-austria/) | Slobod7/kmreali#12 |
-| 29.11.2026 | [Martori bord Dacia – Logan, Sandero și Duster: ce înseamnă și ce faci când se aprind](https://kmreali.ro/ghiduri/martori-bord-dacia/), plus Logan II, Logan III, Duster II și Duster III în căutător | – |
+| 29.11.2026 | [Martori bord Dacia – Logan, Sandero și Duster: ce înseamnă și ce faci când se aprind](https://kmreali.ro/ghiduri/martori-bord-dacia/), plus Logan II, Logan III, Duster II și Duster III în căutător | Slobod7/kmreali#16 |
+| 04.12.2026 | [Vinietă Bulgaria 2027 – prețuri, ce tip alegi și ce plătești la podurile de pe Dunăre](https://kmreali.ro/ghiduri/vinieta-bulgaria/) | – |
 
-Dosarele de cercetare: `docs/vinieta-ungaria.md`, `docs/semnificatie-martori-bord.md`, `docs/vinieta-austria.md`, `docs/martori-bord-dacia.md`.
+Dosarele de cercetare: `docs/vinieta-ungaria.md`, `docs/semnificatie-martori-bord.md`, `docs/vinieta-austria.md`, `docs/martori-bord-dacia.md`, `docs/vinieta-bulgaria.md`.
 
 Vinieta pentru Austria a fost scrisă înaintea martorilor Dacia, deși era a doua în listă: are vârf de căutări în decembrie, iar martorii Dacia nu au sezon.
 
 ## 7. Ce urmează, în ordine
 
-Martorii Dacia (fostul punct 1) și vinieta Austria (fostul punct 2) sunt publicate (secțiunea 6).
+Martorii Dacia, vinieta Austria și vinieta Bulgaria (fostul punct 1) sunt publicate (secțiunea 6). Prețurile Bulgariei pentru 2027 nu erau anunțate la 4.12.2026: de verificat în ianuarie, apoi din nou în aprilie–mai, înainte de sezon (vezi `docs/vinieta-bulgaria.md`).
 
-1. **Vinietă Bulgaria:** 12.000 pe lună, vârf de peste 50.000 în august. Trebuie live până în mai.
-2. **Slovenia și Cehia:** câte 1.200 pe lună; scurte, după Bulgaria.
-3. **Rabla 2027:** o pagină când se anunță programul (primăvara), cu orele de epuizare din noiembrie 2026 ca secțiune.
-4. **Martori pe mărci:** BMW, Audi (A4 B8, A3), VW Passat, în căutător, cu manuale europene unde se poate. Tot aici: Sandero II în căutător (are același manual ca Logan II) și Duster I (manual pe user-manual.dacia.com, necitit), vezi `docs/martori-bord-dacia.md`.
-5. **Verificări oficiale (ITP, rovinietă):** o singură pagină de test, mai târziu.
-6. **Material de proprietar, fără presiune de trafic:** măsurătorile portbagajului la Superb, factura de revizie, consumul iarna, testul bateriei, jantele.
+1. **Slovenia și Cehia:** câte 1.200 pe lună; scurte, în același format ca Bulgaria.
+2. **Rabla 2027:** o pagină când se anunță programul (primăvara), cu orele de epuizare din noiembrie 2026 ca secțiune.
+3. **Martori pe mărci:** BMW, Audi (A4 B8, A3), VW Passat, în căutător, cu manuale europene unde se poate. Tot aici: Sandero II în căutător (are același manual ca Logan II) și Duster I (manual pe user-manual.dacia.com, necitit), vezi `docs/martori-bord-dacia.md`.
+4. **Verificări oficiale (ITP, rovinietă):** o singură pagină de test, mai târziu.
+5. **Material de proprietar, fără presiune de trafic:** măsurătorile portbagajului la Superb, factura de revizie, consumul iarna, testul bateriei, jantele.
 
 ## 8. De făcut în Search Console (Bogdan)
 
@@ -109,6 +109,7 @@ Contul nostru e doar de citire, așa că astea rămân la tine:
    - `https://kmreali.ro/preturi-carburanti-europa/`
    - `https://kmreali.ro/ghiduri/martori-bord-skoda/`
    - `https://kmreali.ro/ghiduri/martori-bord-dacia/` și paginile `https://kmreali.ro/martori-bord/dacia-logan-2-ro/`, `…/dacia-logan-3-ro/`, `…/dacia-duster-2-ro/`, `…/dacia-duster-3-ro/` (după publicare)
+   - `https://kmreali.ro/ghiduri/vinieta-bulgaria/` (după publicare)
 
 ## 9. Când refacem
 
