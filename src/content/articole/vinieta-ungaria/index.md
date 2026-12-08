@@ -160,7 +160,7 @@ Penalitatea se numește pótdíj și i se cere proprietarului mașinii. Din 1 ia
 
 Ungaria nu cere anvelope de iarnă, dar cere lanțuri acolo unde indicatoarele o spun, cel puțin pe puntea motoare. În România însă anvelopele de iarnă sunt obligatorii pe zăpadă, gheață și polei, iar Austria le cere între 1 noiembrie și 15 aprilie când drumul e acoperit. Detaliile, pe țări, sunt în [ghidul despre anvelopele de iarnă](/ghiduri/anvelope-de-iarna/).
 
-Dacă mergi mai departe, în Austria, vezi [ce vinietă iei pentru Austria și de ce cea anuală cumpărată online e valabilă abia după 18 zile](/ghiduri/vinieta-austria/). Restul regulilor, adică toleranță zero la alcool și luminile aprinse și ziua în afara localităților, plus vinietele din celelalte țări de pe traseu, sunt în [checklistul pentru drum lung](/pregatire-drum-lung/). Cât costă plinul pe drum vezi la [prețurile carburanților din Ungaria](/preturi-carburanti-europa/ungaria/).
+Dacă mergi mai departe, în Austria, vezi [ce vinietă iei pentru Austria și de ce cea anuală cumpărată online e valabilă abia după 18 zile](/ghiduri/vinieta-austria/). Spre Cehia sau Polonia prin Slovacia, vezi și [ce vinietă iei pentru Slovacia și când îți ajunge cea de o zi](/ghiduri/vinieta-slovacia/). Restul regulilor, adică toleranță zero la alcool și luminile aprinse și ziua în afara localităților, plus vinietele din celelalte țări de pe traseu, sunt în [checklistul pentru drum lung](/pregatire-drum-lung/). Cât costă plinul pe drum vezi la [prețurile carburanților din Ungaria](/preturi-carburanti-europa/ungaria/).
 
 ## Întrebări frecvente
 

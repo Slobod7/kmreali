@@ -438,6 +438,59 @@ coperte['vinieta-bulgaria'] = {
   },
 };
 
+// Guide: Bratislava castle on its hill above the Danube, a D2 sign and the four Slovak vignettes; the 10-day one on the highlighter.
+coperte['vinieta-slovacia'] = {
+  fisier: 'coperta-vinieta-slovacia.webp',
+  html: () => {
+    const sol = 700;
+    const mal = 560;
+    const apa = 80;
+    // Four tags in a slightly smaller type than the other vignette covers, so „30 de zile” fits before the sign.
+    const etichete = [
+      { x: 40, w: 180, str: '1 zi' },
+      { x: 236, w: 300, str: '10 zile', activ: true },
+      { x: 552, w: 430, str: '30 de zile' },
+      { x: 998, w: 190, str: '1 an' },
+    ];
+    // The castle seen from the side: a block under a red roof, a taller tower at each end, a row of windows.
+    const cx = 860;
+    const cw = 320;
+    const cy = 380;
+    const turn = 56;
+    const castel = `
+      <path d="M${cx + 20} ${cy} L${cx + 60} ${cy - 50} L${cx + cw - 60} ${cy - 50} L${cx + cw - 20} ${cy} Z" fill="${c.rosu}"/>
+      <rect x="${cx}" y="${cy}" width="${cw}" height="120" fill="${c.grafit}"/>
+      <rect x="${cx - 12}" y="${cy - 70}" width="${turn}" height="190" fill="${c.grafit}"/>
+      <rect x="${cx + cw - turn + 12}" y="${cy - 70}" width="${turn}" height="190" fill="${c.grafit}"/>
+      ${[0, 1, 2, 3, 4].map((i) => `<rect x="${cx + 68 + i * 42}" y="${cy + 34}" width="16" height="34" fill="${c.hartie}"/>`).join('')}
+    `;
+    const deal = `M520 ${mal} Q680 ${mal - 20} 790 510 Q860 480 1020 478 Q1200 480 1290 520 Q1420 ${mal - 4} 1600 ${mal - 10} L1600 ${mal} Z`;
+    const valuri = [[120, 590], [420, 608], [760, 592], [1080, 610], [1420, 596]]
+      .map(([x, y]) => `<path d="M${x} ${y} q30 -14 60 0 t60 0" fill="none" stroke="${c.hartie}" stroke-width="7" stroke-linecap="round" opacity="0.55"/>`)
+      .join('');
+    return pagina(
+      c.hartie,
+      `
+      ${castel}
+      <path d="${deal}" fill="${c.nisip}"/>
+      <rect x="0" y="${mal}" width="1600" height="${apa}" fill="${c.gri}"/>
+      ${valuri}
+      <rect x="0" y="${mal + apa}" width="1600" height="${sol - mal - apa}" fill="${c.nisip}"/>
+      <rect x="0" y="${sol}" width="1600" height="${900 - sol}" fill="${c.carbune}"/>
+      ${[0, 1, 2, 3, 4, 5, 6, 7].map((i) => `<rect x="${40 + i * 200}" y="${sol + 92}" width="110" height="14" fill="${c.hartie}"/>`).join('')}
+      <rect x="1348" y="300" width="24" height="${sol - 300}" fill="${c.carbune}"/>
+      <rect x="1210" y="110" width="300" height="220" rx="22" fill="${c.grafit}"/>
+      <rect x="1226" y="126" width="268" height="188" rx="14" fill="none" stroke="${c.alb}" stroke-width="8"/>
+      ${text(1360, 278, 170, 'D2', { anchor: 'middle', culoare: c.alb })}
+      ${etichete
+        .map(({ x, w, str, activ }) => `<rect x="${x}" y="110" width="${w}" height="130" fill="${activ ? c.evidentiator : c.nisip}"/>${text(x + w / 2, 207, 94, str, { anchor: 'middle', culoare: activ ? c.carbune : c.gri })}`)
+        .join('')}
+      ${masina({ tip: 'hatch', x: 110, sol, w: 760, culoare: c.rosu })}
+    `,
+    );
+  },
+};
+
 coperte['semnificatie-martori-bord'] = {
   fisier: 'coperta-semnificatie-martori-bord.webp',
   html: () => {
