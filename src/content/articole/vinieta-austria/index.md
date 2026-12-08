@@ -1,6 +1,6 @@
 ---
 title: "Vinietă Austria 2027 – prețuri, ce tip alegi și regula celor 18 zile pentru cea anuală"
-seoTitle: "Vinieta Austria 2027: prețuri, tipuri și regula de 18 zile"
+seoTitle: "Vinieta Austria 2027 (vigneta): prețuri și regula de 18 zile"
 # Shown in Google results and on the article card. Aim for 140–160 characters.
 description: "Cât costă vinieta pentru Austria în 2026 și 2027, de ce cea anuală luată online e valabilă abia după 18 zile și ce tuneluri plătești separat."
 date: 2026-11-28
@@ -169,6 +169,8 @@ Pentru drumul până acolo prin Ungaria îți trebuie și vinieta maghiară: vez
 ## Întrebări frecvente
 
 **Cât costă vinieta pentru Austria în 2027?** Pentru o mașină: 9,80 € pe o zi, 13,00 € pe 10 zile, 32,60 € pe două luni și 108,90 € pe un an, adică aproximativ 52, 69, 174 și 582 de lei. Până pe 31 decembrie 2026 prețurile sunt 9,60, 12,80, 32,00 și 106,80 €, iar vinieta anuală 2027 cumpărată până atunci costă tot 106,80 €.
+
+**Vigneta sau rovinieta pentru Austria e același lucru cu vinieta?** Da. Cuvântul se scrie și „vignetă”, iar mulți îi spun „rovinietă”, ca taxei de drum de la noi. ASFINAG o numește „Digitale Vignette”: din 1 decembrie 2026 e doar digitală, legată de numărul de înmatriculare și de țară.
 
 **Mai există vinieta autocolant?** Nu se mai vinde din 1 decembrie 2026. Autocolantele deja lipite rămân valabile cel târziu până pe 31 ianuarie 2027. De atunci, în Austria e valabilă doar vinieta digitală, legată de numărul de înmatriculare.
 
