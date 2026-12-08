@@ -83,8 +83,9 @@ Piesele de proprietar pot merita scrise pentru cititori, dar nu aduc trafic din 
 | 28.11.2026 | [Vinietă Austria 2027 – prețuri, ce tip alegi și regula celor 18 zile pentru cea anuală](https://kmreali.ro/ghiduri/vinieta-austria/) | Slobod7/kmreali#12 |
 | 29.11.2026 | [Martori bord Dacia – Logan, Sandero și Duster: ce înseamnă și ce faci când se aprind](https://kmreali.ro/ghiduri/martori-bord-dacia/), plus Logan II, Logan III, Duster II și Duster III în căutător | Slobod7/kmreali#16 |
 | 04.12.2026 | [Vinietă Bulgaria 2027 – prețuri, ce tip alegi și ce plătești la podurile de pe Dunăre](https://kmreali.ro/ghiduri/vinieta-bulgaria/) | – |
+| 08.12.2026 | [Vinietă Slovacia 2027 – prețuri, ce tip alegi și ce pățești fără ea](https://kmreali.ro/ghiduri/vinieta-slovacia/) | – |
 
-Dosarele de cercetare: `docs/vinieta-ungaria.md`, `docs/semnificatie-martori-bord.md`, `docs/vinieta-austria.md`, `docs/martori-bord-dacia.md`, `docs/vinieta-bulgaria.md`.
+Dosarele de cercetare: `docs/vinieta-ungaria.md`, `docs/semnificatie-martori-bord.md`, `docs/vinieta-austria.md`, `docs/martori-bord-dacia.md`, `docs/vinieta-bulgaria.md`, `docs/vinieta-slovacia.md`.
 
 Vinieta pentru Austria a fost scrisă înaintea martorilor Dacia, deși era a doua în listă: are vârf de căutări în decembrie, iar martorii Dacia nu au sezon.
 
@@ -110,6 +111,7 @@ Contul nostru e doar de citire, așa că astea rămân la tine:
    - `https://kmreali.ro/ghiduri/martori-bord-skoda/`
    - `https://kmreali.ro/ghiduri/martori-bord-dacia/` și paginile `https://kmreali.ro/martori-bord/dacia-logan-2-ro/`, `…/dacia-logan-3-ro/`, `…/dacia-duster-2-ro/`, `…/dacia-duster-3-ro/` (după publicare)
    - `https://kmreali.ro/ghiduri/vinieta-bulgaria/` (după publicare)
+   - `https://kmreali.ro/ghiduri/vinieta-slovacia/` (după publicare)
 
 ## 9. Când refacem
 
@@ -128,4 +130,4 @@ Din cuvintele pentru care se clasează vintrica.com în România (Ahrefs Site Ex
 
 Pe 8 decembrie 2026, ghidurile pentru Ungaria, Austria și Bulgaria au primit „(vigneta)” în titlul pentru Google și o întrebare frecventă despre cele trei denumiri. Ghidurile noi de viniete fac la fel de la început.
 
-Din aceeași listă, două viniete pe care nu le avem încă: **Moldova** („vinieta moldova” 3.300, „vinieta republica moldova” 500) și **Slovacia** („vinieta slovacia” 2.200, „vigneta slovacia” 1.000).
+Din aceeași listă, două viniete pe care nu le aveam: **Moldova** („vinieta moldova” 3.300, „vinieta republica moldova” 500) și **Slovacia** („vinieta slovacia” 2.200, „vigneta slovacia” 1.000). Slovacia a fost scrisă pe 8 decembrie 2026, cu „(vigneta)” în titlul pentru Google și întrebarea despre denumiri de la început (secțiunea 6, `docs/vinieta-slovacia.md`). Moldova urmează.

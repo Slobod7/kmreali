@@ -164,7 +164,7 @@ Dacă nu plătești la timp, ești raportat autorității locale, iar amenda e �
 
 Între 1 noiembrie și 15 aprilie, pe zăpadă, zăpadă topită sau gheață, Austria cere anvelope de iarnă cu cel puțin 4 mm de profil sau lanțuri pe roțile motoare. Amenda pornește de la circa 100 €. Detaliile, pe țări, sunt în [ghidul despre anvelopele de iarnă](/ghiduri/anvelope-de-iarna/).
 
-Pentru drumul până acolo prin Ungaria îți trebuie și vinieta maghiară: vezi [ce vinietă iei pentru Ungaria și cât costă în 2027](/ghiduri/vinieta-ungaria/). Echipamentul obligatoriu și regulile din celelalte țări de pe traseu sunt în [checklistul pentru drum lung](/pregatire-drum-lung/), iar cât costă plinul vezi la [prețurile carburanților din Austria](/preturi-carburanti-europa/austria/).
+Pentru drumul până acolo prin Ungaria îți trebuie și vinieta maghiară: vezi [ce vinietă iei pentru Ungaria și cât costă în 2027](/ghiduri/vinieta-ungaria/). Dacă treci prin Slovacia, pe la Bratislava, vezi și [ce vinietă iei pentru Slovacia](/ghiduri/vinieta-slovacia/). Echipamentul obligatoriu și regulile din celelalte țări de pe traseu sunt în [checklistul pentru drum lung](/pregatire-drum-lung/), iar cât costă plinul vezi la [prețurile carburanților din Austria](/preturi-carburanti-europa/austria/).
 
 ## Întrebări frecvente
 
