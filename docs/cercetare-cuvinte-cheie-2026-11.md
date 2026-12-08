@@ -115,3 +115,17 @@ Contul nostru e doar de citire, așa că astea rămân la tine:
 
 - **Peste 1–2 săptămâni:** verificăm în Search Console (`node scripts/gsc.mjs query` și `inspect`) dacă paginile noi sunt indexate și pe ce căutări apar.
 - **În februarie–martie 2027:** rulăm din nou lista în Ahrefs, înainte de sezonul de vară pentru viniete și Rabla. Lista de pornire e `docs/ahrefs-cuvinte-2026-11-28.txt`, plus cuvintele noi din secțiunea 7.
+
+## 10. Decembrie 2026: „vignetă” și „rovinietă”
+
+Din cuvintele pentru care se clasează vintrica.com în România (Ahrefs Site Explorer, Organic keywords, 8 decembrie 2026), mulți scriu „vigneta”, nu „vinieta”, iar unii îi spun „rovinietă” și vinietei din altă țară:
+
+| Țara | „vinieta …” | „vigneta …” | „rovinieta …” |
+| --- | --- | --- | --- |
+| Ungaria | 8.100 | 11.000 | 700 |
+| Austria | 4.100 | 4.200 | 200 |
+| Bulgaria | 6.600 | 3.200 | 1.800 |
+
+Pe 8 decembrie 2026, ghidurile pentru Ungaria, Austria și Bulgaria au primit „(vigneta)” în titlul pentru Google și o întrebare frecventă despre cele trei denumiri. Ghidurile noi de viniete fac la fel de la început.
+
+Din aceeași listă, două viniete pe care nu le avem încă: **Moldova** („vinieta moldova” 3.300, „vinieta republica moldova” 500) și **Slovacia** („vinieta slovacia” 2.200, „vigneta slovacia” 1.000).

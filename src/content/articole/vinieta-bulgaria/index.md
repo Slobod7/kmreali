@@ -1,6 +1,6 @@
 ---
 title: "Vinietă Bulgaria 2027 – prețuri, ce tip alegi și ce plătești la podurile de pe Dunăre"
-seoTitle: "Vinieta Bulgaria 2027: prețuri, tipuri și amenzi"
+seoTitle: "Vinieta Bulgaria 2027 (vigneta): prețuri, tipuri și amenzi"
 # Shown in Google results and on the article card. Aim for 140–160 characters.
 description: "Cât costă vinieta pentru Bulgaria după scumpirea din august 2026, ce tip alegi pentru mare sau tranzit, cât e amenda și ce plătești la podul de la Ruse."
 date: 2026-12-04
@@ -153,7 +153,7 @@ Echipamentul obligatoriu și regulile din celelalte țări de pe traseu sunt în
 
 **Cu cât s-a scumpit vinieta în Bulgaria?** Cu 30%, de la 1 august 2026. Anuala a urcat de la 49,60 la 64,50 €, iar cea de o săptămână de la 7,67 la 10 €. E prima scumpire de când vinieta e electronică, din 2019.
 
-**Rovinieta pentru Bulgaria e același lucru cu vinieta?** Da. Versiunea în română a site-ului BG TOLL o numește „rovinietă electronică”, dar e aceeași vinietă electronică, legată de numărul de înmatriculare.
+**Rovinieta sau vigneta pentru Bulgaria e același lucru cu vinieta?** Da. Versiunea în română a site-ului BG TOLL o numește „rovinietă electronică”, iar cuvântul se scrie și „vignetă”, dar e aceeași vinietă electronică, legată de numărul de înmatriculare.
 
 **Vinieta de o zi e valabilă 24 de ore?** Da, de la data și ora pe care le alegi la cumpărare. Spre deosebire de Austria, nu se termină la miezul nopții.
 

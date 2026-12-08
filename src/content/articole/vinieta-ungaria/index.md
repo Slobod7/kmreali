@@ -1,6 +1,6 @@
 ---
 title: "Vinietă Ungaria 2027 – prețuri, ce tip alegi și cum afli din talon dacă ești D1 sau D2"
-seoTitle: "Vinieta Ungaria 2027: prețuri, tipuri și categorii"
+seoTitle: "Vinieta Ungaria 2027 (vigneta): prețuri, tipuri și categorii"
 # Shown in Google results and on the article card. Aim for 140–160 characters.
 description: "Cât costă vinieta pentru Ungaria în 2026 și 2027, cum alegi între cea de o zi, de 10 zile, lunară sau de județ și ce categorie îți arată talonul."
 date: 2026-11-28
@@ -165,6 +165,8 @@ Dacă mergi mai departe, în Austria, vezi [ce vinietă iei pentru Austria și d
 ## Întrebări frecvente
 
 **Cât costă vinieta pentru Ungaria în 2027?** Pentru o mașină obișnuită (D1): 5.630 Ft pe o zi, 6.990 Ft pe 10 zile, 11.320 Ft pe o lună și 62.560 Ft pe un an, adică aproximativ 81, 101, 163 și 903 lei. Până pe 31 decembrie 2026, prețurile sunt cu 1,3% mai mici: 5.550, 6.900, 11.170 și 61.760 Ft.
+
+**Vigneta sau rovinieta pentru Ungaria e același lucru cu vinieta?** Da. Cuvântul se scrie și „vignetă”, iar mulți îi spun „rovinietă”, ca taxei de drum de la noi. În Ungaria se numește e-matrica: e o singură vinietă electronică, legată de numărul de înmatriculare și de țară, oricum ai căuta-o.
 
 **Vinieta de o zi e valabilă 24 de ore?** Nu. E valabilă din momentul în care o cumperi până la ora 24 din aceeași zi. Dacă o cumperi dinainte, pentru o anumită dată, e valabilă toată ziua aceea. Dacă treci Ungaria noaptea, ia una de 10 zile.
 
