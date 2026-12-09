@@ -4,12 +4,12 @@ seoTitle: "Mașini de familie 2026: second hand și noi sub 30.000 €"
 # Shown in Google results and on the article card. Aim for 140–160 characters.
 description: "Ce mașină de familie iei în 2026 cu sub 30.000 €: break, SUV sau 7 locuri, cu portbagajul, fiabilitatea la TÜV, ADAC și What Car? și prețuri din România."
 date: 2026-11-18
-updated: 2026-12-02
+updated: 2026-12-09
 category: topuri
 # Drawn by scripts/coperte.mjs: node scripts/coperte.mjs masini-de-familie
 cover: ./coperta-masini-de-familie.webp
 coverAlt: "Ilustrație: o mașină break roșie cu o cutie pe plafon și un cărucior lângă portbagaj, sub textul „sub 30.000 €”"
-# After 15 December 2026: the Kia Sportage price (26.308 €, in the text and date.json) is a promo, extended to then (kia.ro, 2 December 2026); recheck it.
+# After 15 December 2026: the Kia Sportage price (26.308 €, in the text, two FAQ answers and date.json) is a promo, extended to then (kia.ro, 2 December 2026); recheck it.
 # Can be added any time: the author's own family notes in the Superb section (child seats, luggage, long trips).
 # Research notes, with sources and what is not verified: docs/masini-de-familie.md
 # When TÜV-Report 2027 is out: update the TÜV numbers in the text and in date.json, then set `updated:`.
@@ -249,7 +249,15 @@ Peste buget, noi: Skoda Karoq (30.813 €), Superb Combi (37.756 €) și Kodiaq
 
 **Care e cea mai bună mașină de familie second hand sub 20.000 €?** Dacă vrei cât mai mult spațiu, Skoda Kodiaq 2018–2021: 720 l de portbagaj, variantă cu 7 locuri și locul 8 la TÜV la 6–7 ani, în jur de 19.500 € pe Autovit. Dacă îți ajunge un break, VW Passat Variant sau Skoda Octavia Combi din 2021 costă în jur de 15.500 € și au 640–650 l.
 
+**Ce mașină de familie cu 5 locuri să aleg?** Toate mașinile din listă se găsesc cu 5 locuri și au cel puțin 520 l de portbagaj. Cel mai mult loc pentru bagaje au VW Touran (743 l, în jur de 11.900 €) și Skoda Kodiaq (720 l, în jur de 19.500 €), care se vând și cu 7 locuri. Dacă sunteți cel mult cinci, nu căuta neapărat al treilea rând: în mașinile din buget e mai ales pentru copii, iar cu toate locurile ocupate portbagajul aproape dispare. Pe toate le poți filtra după buget și caroserie în [căutarea de mai sus](#caută-după-buget).
+
 **Break sau SUV pentru o familie?** Pe aceiași bani, breakul are de obicei portbagaj mai mare: Passat Variant are 650 l, iar Kia Sportage 591 l. SUV-ul te ține mai sus și e mai ușor de urcat în el cu copilul în brațe. Excepția e Kodiaq-ul, care are și portbagaj mare.
+
+**Ce mașină de familie nu foarte mare iau pentru doi copii și o viață activă?** Cea mai mică mașină din listă, după portbagaj, e Skoda Karoq: 521 l, până la 588 l cu bancheta VarioFlex, în jur de 17.000 € pe Autovit. E și singurul model din listă bine clasat în toate cele patru surse de fiabilitate. Dacă nu-ți ajunge portbagajul, Kia Sportage din 2022 are 591 l, în jur de 22.300 €. Oricare ar fi, ia la vizionare căruciorul sau ce cari des, pentru că litrii din fișa tehnică nu spun ce încape.
+
+**Care e cel mai fiabil SUV de familie cu un buget de 30.000 €?** Second hand, Skoda Karoq e singurul model din listă bine clasat în toate cele patru surse de fiabilitate, în jur de 17.000 €, dar are cel mai mic portbagaj, 521 l. Pentru mai mult loc, Skoda Kodiaq (720 l, locul 8 la TÜV la 6–7 ani, în jur de 19.500 €) și Kia Sportage din 2022 (591 l, locul 8 la TÜV la 2–3 ani, în jur de 22.300 €) ies tot bine; detaliile sunt la [SUV-uri de familie second hand](#suv-uri-de-familie-second-hand). Nou, Sportage intră în buget doar cu promoția valabilă până pe 15 decembrie 2026 (26.308 €), iar Dacia Bigster costă mai puțin, dar e un model nou, fără date de fiabilitate.
+
+**Ce mașină cu portbagaj mare pentru bagajele de vacanță iau cu până la 30.000 €?** Second hand, cele mai mari portbagaje din listă le au VW Touran (743 l, în jur de 11.900 €) și Skoda Kodiaq (720 l, în jur de 19.500 €). Dintre breakuri, Skoda Superb Combi are 660 l, dar iese slab la TÜV, iar VW Passat Variant are 650 l, în jur de 15.500 €. Dintre [mașinile noi](#mașini-noi-sub-30000-), Dacia Jogger are 708 l de la 20.950 €, dar o stea la Euro NCAP, iar Skoda Octavia Combi are 640 l de la 27.933 €. Ia la vizionare o valiză mare sau căruciorul: litrii din fișa tehnică sunt măsurați cu cuburi standard și nu spun ce încape.
 
 **Ce mașină nouă de familie iei cu sub 30.000 €?** Skoda Octavia Combi (de la 27.933 €, 640 l), Toyota Corolla Touring Sports hibrid (de la 26.869 € după promoție) sau Kia Sportage în promoție (26.308 € până pe 15 decembrie). Cu 7 locuri, Dacia Jogger e cea mai ieftină, de la 20.950 €, dar are o stea la Euro NCAP.
 
