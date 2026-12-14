@@ -126,7 +126,7 @@ Mai sunt două lucruri de știut:
 
 În Slovacia, anvelopele de iarnă sunt obligatorii când drumul e acoperit complet cu zăpadă sau gheață. Luminile se țin aprinse și ziua, limita de alcool e zero, iar în mașină trebuie să ai vestă reflectorizantă și triunghi ([Your Europe](https://europa.eu/youreurope/citizens/travel/driving-abroad/road-rules-and-safety/slovakia/index_en.htm)). Regulile din celelalte țări de pe traseu sunt în [ghidul despre anvelopele de iarnă](/ghiduri/anvelope-de-iarna/) și în [checklistul pentru drum lung](/pregatire-drum-lung/).
 
-Cât costă plinul vezi la [prețurile carburanților din Slovacia](/preturi-carburanti-europa/slovacia/). Dacă mergi mai departe, spre Viena, vezi și [ce vinietă iei pentru Austria](/ghiduri/vinieta-austria/).
+Cât costă plinul vezi la [prețurile carburanților din Slovacia](/preturi-carburanti-europa/slovacia/). Dacă mergi mai departe, spre Viena, vezi și [ce vinietă iei pentru Austria](/ghiduri/vinieta-austria/), iar spre Brno sau Praga, [ce vinietă iei pentru Cehia și ce se schimbă din 2027](/ghiduri/vinieta-cehia/).
 
 ## Întrebări frecvente
 
