@@ -491,6 +491,103 @@ coperte['vinieta-slovacia'] = {
   },
 };
 
+// The road, sign and tags shared by the two newest vignette covers; `fundal` is the country's own scenery behind them.
+function copertaVinieta({ fundal, semn, semnMarime = 170, etichete, marime, tip, latime }) {
+  const sol = 700;
+  return pagina(
+    c.hartie,
+    `
+    ${fundal}
+    <rect x="0" y="${sol}" width="1600" height="${900 - sol}" fill="${c.carbune}"/>
+    ${[0, 1, 2, 3, 4, 5, 6, 7].map((i) => `<rect x="${40 + i * 200}" y="${sol + 92}" width="110" height="14" fill="${c.hartie}"/>`).join('')}
+    <rect x="1348" y="300" width="24" height="${sol - 300}" fill="${c.carbune}"/>
+    <rect x="1210" y="110" width="300" height="220" rx="22" fill="${c.grafit}"/>
+    <rect x="1226" y="126" width="268" height="188" rx="14" fill="none" stroke="${c.alb}" stroke-width="8"/>
+    ${text(1360, 278, semnMarime, semn, { anchor: 'middle', culoare: c.alb })}
+    ${etichete
+      .map(({ x, w, str, activ }) => `<rect x="${x}" y="110" width="${w}" height="130" fill="${activ ? c.evidentiator : c.nisip}"/>${text(x + w / 2, 175 + marime * 0.34, marime, str, { anchor: 'middle', culoare: activ ? c.carbune : c.gri })}`)
+      .join('')}
+    ${masina({ tip, x: 110, sol, w: latime, culoare: c.rosu })}
+  `,
+  );
+}
+
+// Guide: rolling hills planted with vines, an MD sign and the three short Moldovan vignettes; the 7-day one on the highlighter.
+coperte['vinieta-moldova'] = {
+  fisier: 'coperta-vinieta-moldova.webp',
+  html: () => {
+    // Vine rows: lines fanning down the near hill, clipped to its shape, with round bushes along them.
+    const deal = 'M0 700 L0 560 Q260 420 620 500 Q980 590 1240 470 Q1430 390 1600 440 L1600 700 Z';
+    const randuri = Array.from({ length: 23 }, (_, i) => {
+      const sus = 330 + i * 44;
+      const jos = -520 + i * 120;
+      return `<path d="M${sus} 380 L${jos} 720" stroke="${c.grafit}" stroke-width="13" stroke-linecap="round" stroke-dasharray="1 25"/>`;
+    }).join('');
+    return copertaVinieta({
+      fundal: `
+        <path d="M0 700 L0 440 Q300 330 640 420 Q900 480 1120 380 Q1380 290 1600 370 L1600 700 Z" fill="${c.nisip}"/>
+        <clipPath id="deal"><path d="${deal}"/></clipPath>
+        <path d="${deal}" fill="${c.gri}"/>
+        <g clip-path="url(#deal)">${randuri}</g>`,
+      semn: 'MD',
+      etichete: [
+        { x: 60, w: 300, str: '7 zile', activ: true },
+        { x: 380, w: 340, str: '15 zile' },
+        { x: 740, w: 430, str: '30 de zile' },
+      ],
+      marime: 100,
+      tip: 'break',
+      latime: 800,
+    });
+  },
+};
+
+// Guide: Charles Bridge over the Vltava with its tower, a D1 sign and the four Czech vignettes of 2027; the 10-day one on the highlighter.
+coperte['vinieta-cehia'] = {
+  fisier: 'coperta-vinieta-cehia.webp',
+  html: () => {
+    const apa = 590;
+    const punte = 470;
+    const arce = Array.from({ length: 9 }, (_, i) => {
+      const x = -60 + i * 190;
+      return `<path d="M${x} ${apa + 6} L${x} 560 A75 62 0 0 1 ${x + 150} 560 L${x + 150} ${apa + 6} Z" fill="${c.hartie}"/>`;
+    }).join('');
+    const statui = [60, 250, 440, 630, 820, 1200, 1390, 1580]
+      .map((x) => `<rect x="${x - 9}" y="${punte - 44}" width="18" height="46" rx="7" fill="${c.grafit}"/>`)
+      .join('');
+    // The bridge tower: a block with a gate, a steep roof and four corner turrets.
+    const tx = 960;
+    const turn = `
+      <path d="M${tx + 6} 330 L${tx + 46} 262 L${tx + 104} 262 L${tx + 144} 330 Z" fill="${c.rosu}"/>
+      ${[0, 122].map((d) => `<path d="M${tx - 8 + d} 330 L${tx + 14 + d} 268 L${tx + 36 + d} 330 Z" fill="${c.grafit}"/>`).join('')}
+      <rect x="${tx}" y="328" width="150" height="262" fill="${c.grafit}"/>
+      <path d="M${tx + 45} ${punte + 4} L${tx + 45} 420 Q${tx + 75} 376 ${tx + 105} 420 L${tx + 105} ${punte + 4} Z" fill="${c.hartie}"/>`;
+    const valuri = [[120, 622], [420, 640], [760, 624], [1080, 642], [1440, 628]]
+      .map(([x, y]) => `<path d="M${x} ${y} q30 -14 60 0 t60 0" fill="none" stroke="${c.hartie}" stroke-width="7" stroke-linecap="round" opacity="0.55"/>`)
+      .join('');
+    return copertaVinieta({
+      fundal: `
+        ${statui}
+        <rect x="0" y="${punte}" width="1600" height="${apa - punte}" fill="${c.nisip}"/>
+        ${arce}
+        ${turn}
+        <rect x="0" y="${apa}" width="1600" height="72" fill="${c.gri}"/>
+        ${valuri}
+        <rect x="0" y="${apa + 72}" width="1600" height="${700 - apa - 72}" fill="${c.nisip}"/>`,
+      semn: 'D1',
+      etichete: [
+        { x: 40, w: 330, str: '24 de ore' },
+        { x: 384, w: 250, str: '10 zile', activ: true },
+        { x: 648, w: 360, str: '30 de zile' },
+        { x: 1022, w: 164, str: '1 an' },
+      ],
+      marime: 80,
+      tip: 'liftback',
+      latime: 760,
+    });
+  },
+};
+
 coperte['semnificatie-martori-bord'] = {
   fisier: 'coperta-semnificatie-martori-bord.webp',
   html: () => {
