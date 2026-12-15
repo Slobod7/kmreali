@@ -18,7 +18,8 @@ interface Props {
   type?: 'website' | 'article';
   published?: Date;
   modified?: Date;
-  noindex?: boolean;
+  /** true: "noindex, nofollow". 'follow': kept out of Google, but its links still count. */
+  noindex?: boolean | 'follow';
   jsonLd?: Record<string, unknown>[];
 }
 
@@ -52,7 +53,8 @@ const analyticsToken = import.meta.env.PROD && isLiveDomain ? site.cloudflareAna
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
-    {(noindex || !isLiveDomain) && <meta name="robots" content="noindex, nofollow" />}
+    {(noindex === true || !isLiveDomain) && <meta name="robots" content="noindex, nofollow" />}
+    {noindex === 'follow' && isLiveDomain && <meta name="robots" content="noindex, follow" />}
 
     <meta property="og:site_name" content={site.name} />
     <meta property="og:locale" content="ro_RO" />
