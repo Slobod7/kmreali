@@ -75,7 +75,7 @@ Pe hârtie, Superb 2.0 TSI 4x4 face 0–100 km/h în 5,6 secunde, iar cuplul max
 
 Cutia DSG nu mi-a dat probleme, dar are un obicei care nu îmi place: uneori urcă prea mult în turație înainte să schimbe treapta. Se simte mai ales în oraș, la trecerile din 1 în 2 și din 2 în 3, și la urcare pe munte, unde prefer să trec pe modul manual. Între timp am schimbat uleiul la cutie, cu un kit ZF (detalii mai jos, la costuri), și revin cu o actualizare dacă se schimbă ceva.
 
-Tracțiunea integrală își face treaba: pe ploaie sau pe zăpadă n-am avut nicio problemă și n-am pierdut niciodată aderența. Cu anvelope bune, tracțiunea e excelentă.
+[Tracțiunea integrală](/recenzii/skoda-superb-4x4/) își face treaba: pe ploaie sau pe zăpadă n-am avut nicio problemă și n-am pierdut niciodată aderența. Cu anvelope bune, tracțiunea e excelentă.
 
 ![Emblema 4x4 de pe hayonul Skodei Superb 2020](./skoda-superb-2020-4x4.webp)
 
