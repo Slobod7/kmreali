@@ -4,6 +4,7 @@ seoTitle: "Vinieta Austria 2027 (vigneta): prețuri și regula de 18 zile"
 # Shown in Google results and on the article card. Aim for 140–160 characters.
 description: "Cât costă vinieta pentru Austria în 2026 și 2027, de ce cea anuală luată online e valabilă abia după 18 zile și ce tuneluri plătești separat."
 date: 2026-11-28
+updated: 2026-12-14
 category: ghiduri
 # Drawn by scripts/coperte.mjs: node scripts/coperte.mjs vinieta-austria
 cover: ./coperta-vinieta-austria.webp
@@ -18,6 +19,7 @@ coverAlt: "Ilustrație: o mașină pe autostradă, sub munți, lângă un indica
 # In January 2027: check that the 2027 prices stayed as announced and add the 2027 section tolls.
 # Can be added any time, from Bogdan:
 #   the confirmation e-mail of a digital vignette he bought, with the plate covered ("De unde o cumperi")
+# Drivers' own accounts and how each was checked: docs/viniete-experiente-soferi.md
 # Set to true to hide the article from the live site.
 draft: false
 ---
@@ -160,6 +162,15 @@ Cum o plătești:
 
 Dacă nu plătești la timp, ești raportat autorității locale, iar amenda e între **300 și 3.000 €** (regulamentul de taxare, punctul 1.9.1). Din 2026, pentru aceeași mașină primești cel mult două cereri de Ersatzmaut în 30 de zile. Plata nu ține loc de vinietă pentru restul drumului: ca să mergi mai departe pe autostradă, cumpără una.
 
+## Ce povestesc șoferii
+
+Două cazuri de pe forumul Softpedia, ambele din [aceeași discuție](https://forum.softpedia.com/topic/1233370-amenda-vigneta-austria/), din decembrie 2023:
+
+- **Opt minute:** două mașini veneau din Ungaria. În ultima benzinărie maghiară li s-a spus că acolo nu se vinde vinieta austriacă, iar prima benzinărie din Austria era închisă, deși pompa mergea. Au cumpărat vinieta la Nickelsdorf, la 11:04. Cumnatul celui care povestește a primit o cerere de 300 €, pentru că o cameră îi înregistrase mașina la 10:56.
+- **Luna greșită:** alt șofer cumpărase online, cu câteva zile înainte, o vinietă de 10 zile pentru un drum din august. A aflat din e-mailul de activare, pe 18 septembrie, că data de început era în septembrie. Traversase deja toată Austria fără vinietă.
+
+De aici, trei reguli simple: ia vinieta înainte de graniță, nu te baza pe prima benzinărie și citește luna din confirmare, nu doar ziua. Cererea era de 120 € în 2023, iar acum e de 200 €. Nu știm de ce cumnatul a primit 300 €.
+
 ## Ce mai trebuie știut iarna în Austria
 
 Între 1 noiembrie și 15 aprilie, pe zăpadă, zăpadă topită sau gheață, Austria cere anvelope de iarnă cu cel puțin 4 mm de profil sau lanțuri pe roțile motoare. Amenda pornește de la circa 100 €. Detaliile, pe țări, sunt în [ghidul despre anvelopele de iarnă](/ghiduri/anvelope-de-iarna/).
@@ -185,5 +196,9 @@ Pentru drumul până acolo prin Ungaria îți trebuie și vinieta maghiară: vez
 **Trebuie să plătesc separat tunelurile?** Da, pe șase tronsoane: tunelurile Bosruck și Gleinalm de pe A9, Tauern și Katschberg de pe A10, Karawanken pe A11, toată autostrada Brenner (A13) și tunelul Arlberg (S16). În 2026, o trecere costă între 7 și 15 €.
 
 **Ce pățesc dacă am mers pe autostradă fără vinietă?** Ți se cere o despăgubire de 200 € pentru o mașină, pe loc sau prin poștă, cu termen de două sau patru săptămâni. Dacă nu o plătești, amenda e între 300 și 3.000 €. Vinieta cumpărată după ce ai mers pe autostradă nu te scapă.
+
+**Îmi trebuie vinietă dacă doar tranzitez Austria?** Da, pentru autostrăzi și drumuri expres, chiar dacă mergi pe ele doar câteva minute. Tunelurile și trecătorile cu taxă separată se plătesc în plus.
+
+**Pot plăti vinieta pentru Austria cash, cu cardul sau în criptomonede?** Pe site-ul ASFINAG plătești cu cardul (Visa, Mastercard, Debit Mastercard, American Express, Diners Club), cu PayPal, Amazon Pay, Apple Pay sau Google Pay. Cash poți plăti la punctele de vânzare, iar la automate, doar cu cardul. Criptomonedele nu apar printre metodele de plată.
 
 **Cum verific dacă vinieta mea e valabilă?** În registrul public ASFINAG, la evidenz.asfinag.at, după numărul de înmatriculare și țară. Verifică imediat după cumpărare, ca să prinzi la timp o greșeală la număr.
