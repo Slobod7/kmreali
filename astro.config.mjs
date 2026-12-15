@@ -8,6 +8,7 @@ import { peScurtPlugin } from './src/pe-scurt-plugin.ts';
 import { widgetsPlugin } from './src/widgets-plugin.ts';
 import { externalLinksPlugin } from './src/external-links.ts';
 import { sitemapLastmods } from './src/sitemap-lastmod.ts';
+import { paginaTaraNeindexata } from './src/carburanti/indexare.ts';
 
 const lastmodFor = sitemapLastmods(process.env.BASE_PATH);
 
@@ -22,12 +23,14 @@ export default defineConfig({
       // The contact page stays out of Google until it has an address.
       // The fuel chart for other sites' iframes is not a page of its own.
       // The Superb review's old address only redirects (src/pages/skoda-superb-2020-pareri-proprietar.astro).
+      // Fuel pages for countries nobody searches for stay out of Google (src/carburanti/indexare.ts).
       filter: (page) => {
         const path = new URL(page).pathname.slice((process.env.BASE_PATH ?? '').length);
         return (
           (site.contactEmail !== '' || path !== '/contact/') &&
           path !== '/preturi-carburanti-europa/embed/' &&
-          path !== '/skoda-superb-2020-pareri-proprietar/'
+          path !== '/skoda-superb-2020-pareri-proprietar/' &&
+          !paginaTaraNeindexata(path)
         );
       },
       // Dates come from the articles' frontmatter and the fuel edition (see src/sitemap-lastmod.ts), never the build date.

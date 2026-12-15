@@ -5,6 +5,7 @@ import Base from '../../layouts/Base.astro';
 import { editie, felie, saptamani, tari } from '../../carburanti/date';
 import { distanta, moneda, provenienta, raspunsPeScurt, randuriPreturi, zi } from '../../carburanti/calcule';
 import { url } from '../../site';
+import { tariIndexate } from '../../carburanti/indexare';
 import '../../styles/carburanti.css';
 
 export function getStaticPaths() {
@@ -24,6 +25,7 @@ const date = felie({ countries: [...new Set([tara.cod, 'RO'])] });
   title={`Preț benzină și motorină în ${tara.name}`}
   description={`Prețul mediu la benzină și motorină în ${tara.name}, în lei: câți km faci cu 100 de lei, cât costă un drum și cât din preț sunt taxe. Date săptămânale de la Comisia Europeană.`}
   type="article"
+  noindex={tariIndexate.includes(tara.slug) ? false : 'follow'}
 >
   <div class="carburanti" data-pagina="tara" data-tara={tara.cod}>
     <header class="container tara-antet">
