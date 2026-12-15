@@ -4,6 +4,7 @@ seoTitle: "Vinieta Slovacia 2027 (vigneta): prețuri, tipuri și amenzi"
 # Shown in Google results and on the article card. Aim for 140–160 characters.
 description: "Cât costă vinieta pentru Slovacia în 2027, când îți ajunge cea de o zi și când îți trebuie cea de 10 zile, de unde o iei fără taxe în plus și cât e amenda."
 date: 2026-12-08
+updated: 2026-12-14
 category: ghiduri
 # Drawn by scripts/coperte.mjs: node scripts/coperte.mjs vinieta-slovacia
 cover: ./coperta-vinieta-slovacia.webp
@@ -18,6 +19,7 @@ coverAlt: "Ilustrație: o mașină pe malul Dunării, sub castelul din Bratislav
 # Any change: update the tables, „Pe scurt”, the FAQ and `updated:`.
 # Can be added any time, from Bogdan:
 #   the confirmation e-mail of a vignette bought on eznamka.sk, with the plate covered („De unde o cumperi”)
+# Drivers' own accounts and how each was checked: docs/viniete-experiente-soferi.md
 # Set to true to hide the article from the live site.
 draft: false
 ---
@@ -122,6 +124,12 @@ Mai sunt două lucruri de știut:
 - **Contestația:** o faci în 15 zile de la primirea ordinului, cu motive și dovezi. Dacă primești totuși amendă, plătești și 30 € cheltuieli (articolul 13).
 - **Ai intrat pe autostradă fără vinietă:** dacă îți dai seama abia la indicator, NDS spune că o poți cumpăra după, la cea mai apropiată benzinărie, pe eznamka.sk sau în aplicație, dar până la miezul nopții din ziua aceea. Până atunci, poliția te poate opri oricând, așa că nu amâna ([NDS](https://eznamka.sk/en/evignettes/faq)).
 
+## Ce povestesc șoferii
+
+- **Doi kilometri, 100 €:** pe 26 iulie 2026, un șofer a intrat dinspre Austria pe D4, spre Bratislava. Camera l-a înregistrat la kilometrul 0,8, fără vinietă. A primit o amendă de 150 € și a plătit 100 €, cu reducerea. Apoi a întrebat operatorul, care i-a confirmat că în direcția aceea nu există un panou care să te avertizeze special despre bucata cu taxă. Centura gratuită începe abia după nodul Jarovce ([blog SME](https://blog.sme.sk/mobile/export/v1/article/5eb45fbd-ca48-40d6-9a64-cdb8d457fb8b)). Dacă vii de la Viena, ia vinieta înainte de graniță.
+- **O literă greșită, 150 €:** o femeie povestea în 2024 că a scris AM în loc de AN la finalul numărului. A observat a doua zi, a cumpărat altă vinietă și a anunțat greșeala pe e-mail. Spune că în mai puțin de o săptămână a venit amenda ([Modrý koník](https://www.modrykonik.sk/forum/financie-a-rodinny-rozpocet/ako-riesit-pokutu-za-dialnicnu-znamku/?page=2&scrollto=)). Verifică numărul cât încă îl poți corecta singur.
+- **Cumpărată în grabă, mai scumpă:** în 2025, cineva trimis din greșeală de navigație pe autostradă a luat vinieta de pe primul site găsit pe Google. Era valabilă, dar site-ul era al unui intermediar. Altcineva spune, în aceeași discuție, că a plătit așa cu vreo 5 € în plus ([Modrý koník](https://www.modrykonik.sk/forum/internetova-vsehochut-zivot-na-socialnych-sietach-showbiz/skusenosti-s-nakupom-dialnicnych-znamok-na-slovensku/)).
+
 ## Ce mai trebuie știut înainte de drum
 
 În Slovacia, anvelopele de iarnă sunt obligatorii când drumul e acoperit complet cu zăpadă sau gheață. Luminile se țin aprinse și ziua, limita de alcool e zero, iar în mașină trebuie să ai vestă reflectorizantă și triunghi ([Your Europe](https://europa.eu/youreurope/citizens/travel/driving-abroad/road-rules-and-safety/slovakia/index_en.htm)). Regulile din celelalte țări de pe traseu sunt în [ghidul despre anvelopele de iarnă](/ghiduri/anvelope-de-iarna/) și în [checklistul pentru drum lung](/pregatire-drum-lung/).
@@ -151,5 +159,7 @@ Cât costă plinul vezi la [prețurile carburanților din Slovacia](/preturi-car
 **Ce pățesc dacă am mers fără vinietă?** Dacă te-au înregistrat camerele, proprietarul primește un ordin de plată de 150 €. Plătit în 15 zile de la primire, costă doar 100 €. La un control pe drum, poliția îți poate da pe loc o amendă între 50 și 200 €.
 
 **Îmi trebuie și vinieta pentru Ungaria?** Da, dacă mergi pe autostrăzile maghiare, cum fac cei mai mulți. Slovacia nu se învecinează cu România, așa că drumul trece prin Ungaria.
+
+**Pot plăti vinieta pentru Slovacia cash, cu cardul sau în criptomonede?** Pe eznamka.sk și în aplicație plătești cu cardul. La punctele de vânzare, cele mai multe în benzinării, poți plăti cu cardul sau cash. Criptomonedele nu apar printre metodele de plată.
 
 **Cum verific dacă vinieta mea e valabilă?** Pe eznamka.sk, la verificarea valabilității, sau în aplicația eZnamka, după numărul de înmatriculare. Verifică imediat după cumpărare și uită-te dacă ai primit confirmarea: fără ea, vinieta nu e valabilă.

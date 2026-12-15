@@ -18,6 +18,7 @@ coverAlt: "Ilustrație: o mașină pe malul Vltavei, lângă Podul Carol din Pra
 # Any change: update the tables, „Pe scurt”, the FAQ and `updated:`.
 # Can be added any time, from Bogdan:
 #   the confirmation e-mail of a vignette bought on edalnice.gov.cz, with the plate and the authorisation code covered („De unde o cumperi”)
+# Drivers' own accounts and how each was checked: docs/viniete-experiente-soferi.md
 # Set to true to hide the article from the live site.
 draft: false
 ---
@@ -165,6 +166,10 @@ Limita de alcool e zero, luminile se țin aprinse și ziua, iar în mașină tre
 **Cu cât timp înainte pot cumpăra vinieta?** Cu cel mult 30 de zile înainte de ziua în care vrei să înceapă. Dacă plătești cu cardul, poate începe și imediat.
 
 **Pot plăti vinieta din Cehia în euro?** Prețul e stabilit în coroane. Dacă plătești cu un card în lei sau în euro, banca face conversia la cursul ei, deci suma finală poate fi puțin diferită de cea din tabel.
+
+**Îmi trebuie vinietă dacă doar tranzitez Cehia?** Da, dacă mergi pe tronsoanele cu taxă. Din 1 ianuarie 2027, pentru un tranzit de cel mult 24 de ore ajunge cea de 24 de ore, cu 230 de coroane.
+
+**Pot plăti vinieta pentru Cehia cash, cu cardul sau în criptomonede?** Online plătești cu cardul, cu Apple Pay, cu Google Pay sau prin transfer bancar. Cash poți plăti la Poșta cehă și la benzinăriile EuroOil și RoBiN OIL, iar la automatele de la graniță, doar cu cardul. Criptomonedele nu apar printre metodele de plată.
 
 **Am nevoie de vinietă pentru remorcă sau rulotă?** Nu. Plătește doar mașina, dacă are cel mult 3,5 t, iar masa remorcii nu se adună.
 

@@ -19,6 +19,7 @@ coverAlt: "Ilustrație: o mașină pe un drum printre dealuri cu vii, lângă un
 # Any change: update the tables, „Pe scurt”, the FAQ and `updated:`.
 # Can be added any time, from Bogdan:
 #   the confirmation of a vignette bought on vinieta.gov.md, with the plate covered, and the currency the card was charged in („De unde o cumperi”)
+# Drivers' own accounts and how each was checked: docs/viniete-experiente-soferi.md
 # Set to true to hide the article from the live site.
 draft: false
 ---
@@ -122,6 +123,12 @@ Amenda e între **2.250 și 9.000 de lei moldovenești**, adică aproximativ **1
 
 Amenda minimă înseamnă cam 28 de viniete de 7 zile. Pentru 4 € nu merită riscul.
 
+## Ce povestesc șoferii
+
+- **La benzinărie, după Albița:** în martie 2025, un călător a luat vinieta de 7 zile de la o benzinărie aflată foarte aproape de graniță. A plătit 4 €, cu cardul ([AmFostAcolo](https://amfostacolo.ro/impresii9.php?d=circuit-moldova-ucraina--europa&iid=116562)).
+- **Vinieta nu a venit pe e-mail:** în iulie 2026, cineva plătise de două ori și avea doar o captură cu factura. Alt călător scrie că a trimis dovada plății pe e-mail și a primit vinieta înapoi. Un al treilea a primit un PDF pe care nu l-a putut deschide pe telefon, iar la graniță a fost doar întrebat dacă are vinietă ([JoinTrip](https://jointrip.io/5483512-esli-moldavskaya-vinyetka-ne-prishla-na-pochtu/), în rusă). Nu te baza pe asta: salvează confirmarea pe telefon și verific-o înainte de graniță.
+- **Transnistria cere separat:** același călător din 2025 a mai plătit 90 de lei moldovenești (≈ 24 de lei) la punctul de control de lângă Tighina, doar cash. MAE recomandă să eviți călătoriile în regiunea transnistreană sau prin ea, pentru că autoritățile de la Chișinău nu te pot ajuta acolo ([MAE](https://www.mae.ro/travel-conditions/3739)).
+
 ## Ce mai trebuie știut înainte de drum
 
 Ca român, intri în Moldova cu buletinul sau cu pașaportul și poți sta cel mult 90 de zile într-o perioadă de 6 luni. Permisul de conducere românesc e recunoscut. MAE spune că mașina trebuie să aibă asigurare și recomandă să ai polița și tipărită. Moldova e în sistemul Carte Verde, iar din 2025 acceptă și certificatul digital ([BNM](https://www.bnm.md/ro/content/de-la-1-ianuarie-2025-certificatul-carte-verde-format-digital)). Întreabă asigurătorul dacă polița ta acoperă Republica Moldova. Carburantul din rezervorul mașinii nu plătește taxe vamale, iar MAE nu recomandă drumurile în sau prin regiunea transnistreană ([MAE](https://www.mae.ro/travel-conditions/3739)).
@@ -151,5 +158,9 @@ Pentru mașină, adică ulei, anvelope, frâne și acte, bifează [checklistul p
 **Cât costă vinieta pentru o autoutilitară?** Pentru camioanele de cel mult 3,5 t, 5 € pe o zi, 20 € pe 7 zile, 40 € pe 30 de zile, 100 € pe 90 de zile și 400 € pe 12 luni. Înainte să plătești, verifică la AND în ce categorie intră autoutilitara ta.
 
 **Ce pățesc dacă am stat în Moldova fără vinietă?** Amenda e de 2.250–9.000 de lei moldovenești (≈ 112–447 €). În plus, plătești vinieta pentru toată perioada, iar Poliția de Frontieră nu lasă mașina să iasă din țară până nu le achiți pe amândouă.
+
+**Îmi trebuie vinietă dacă doar tranzitez Moldova?** Da. Taxa se plătește și pentru tranzit, pe orice drum. Cea mai scurtă vinietă pentru autoturisme e de 7 zile și costă 4 €.
+
+**Pot plăti vinieta pentru Moldova cash, cu cardul sau în criptomonede?** Online plătești cu cardul. La graniță, vinieta se vinde la filialele și terminalele MAIB și la alte terminale de plată, dar pagina oficială nu spune care primesc cash. Criptomonedele nu apar printre metodele de plată.
 
 **Cum verific dacă vinieta mea e valabilă?** Pe vinieta.gov.md, la „Verifică vinieta”, după numărul de înmatriculare, numărul vinietei sau codul VIN.

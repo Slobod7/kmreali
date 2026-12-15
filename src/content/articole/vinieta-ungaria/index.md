@@ -4,6 +4,7 @@ seoTitle: "Vinieta Ungaria 2027 (vigneta): prețuri, tipuri și categorii"
 # Shown in Google results and on the article card. Aim for 140–160 characters.
 description: "Cât costă vinieta pentru Ungaria în 2026 și 2027, cum alegi între cea de o zi, de 10 zile, lunară sau de județ și ce categorie îți arată talonul."
 date: 2026-11-28
+updated: 2026-12-14
 category: ghiduri
 # Drawn by scripts/coperte.mjs: node scripts/coperte.mjs vinieta-ungaria
 cover: ./coperta-vinieta-ungaria.webp
@@ -15,6 +16,7 @@ coverAlt: "Ilustrație: o mașină pe autostradă, lângă un indicator M1 și t
 # Can be added any time, from Bogdan:
 #   a photo of a Romanian talon with fields J, S.1 and F.1 visible and everything else covered ("D1 sau D2")
 #   the confirmation e-mail or screen of a vignette he bought, with the plate covered ("De unde o cumperi")
+# Drivers' own accounts and how each was checked: docs/viniete-experiente-soferi.md
 # Set to true to hide the article from the live site.
 draft: false
 ---
@@ -156,6 +158,20 @@ Vinieta trebuie cumpărată înainte să intri pe autostrada cu taxă. Dacă ai 
 
 Penalitatea se numește pótdíj și i se cere proprietarului mașinii. Din 1 ianuarie 2027 e **28.150 Ft (≈ 407 lei)** dacă plătești în 60 de zile și **96.970 Ft (≈ 1.400 lei)** după aceea. În 2026 e cu 1,3% mai mică ([Magyar Közút](https://nemzetiutdij.hu/hu/hirek/elerhetoek-a-2027-es-e-matrica-arak)). Chiar și cea mică e cât patru viniete de 10 zile.
 
+## Ce povestesc șoferii care au primit scrisoare
+
+Poți plăti vinieta și tot să primești penalitate, dacă ai luat-o prea târziu. Două cazuri din România, dintr-o [discuție de pe forumul Softpedia](https://forum.softpedia.com/topic/1241151-amenda-vinieta-ungaria-uai-inkasso/) din august 2024:
+
+- **O oră și jumătate, 1.355,72 lei:** camera l-a înregistrat pe 2 septembrie 2023, la 14:30. Vinieta o luase de la o benzinărie, cu cardul, la 16:00. Scrisoarea a venit la tatăl lui, pe numele căruia e mașina, după aproape 11 luni. Era de la UAI Inkasso, o firmă de recuperare cu sediul în Oradea. El spune că prima înștiințare nu a ajuns niciodată la ei.
+- **Câteva ore, 590 de lei:** alt șofer plătise tot la benzinărie, probabil la câteva ore după intrarea pe autostradă. Suma din prima lui scrisoare era valabilă dacă plătea în 60 de zile.
+
+Ce înveți din ele:
+
+- **Scrisoarea poate fi reală, chiar dacă vine de la recuperatori:** operatorul maghiar spune că folosește firme partenere pentru mașinile din alte țări și că ele pot adăuga cheltuielile lor la penalitate ([Magyar Közút](https://nemzetiutdij.hu/en/e-vignette/surcharges/surcharge-collection-procedure-applicable-to-vehicles-with-foreign-country-codes)). Pe [lista partenerilor](https://nemzetiutdij.hu/en/e-vignette/additional-information/collection-agencies) apare UAI Solutions GmbH. Dacă ai dubii, întreabă operatorul înainte să plătești, la ugyfel@nemzetiutdij.hu.
+- **După ce dosarul ajunge la partener, rezolvi totul cu el:** și plata, și corectura unui număr greșit. Operatorul nu mai primește banii direct.
+- **Păstrează bonul vinietei, nu doar plata cu cardul:** extrasul arată că ai plătit ceva la benzinărie, nu și ce vinietă ai luat.
+- **O vinietă anuală poate stinge penalitățile neplătite:** trebuie să fie cea națională, pentru anul respectiv, iar cererea se face în 75 de zile de la prima înștiințare ([Magyar Közút](https://nemzetiutdij.hu/en/useful/frequently-asked-questions)). La prețurile din 2027, anuala costă 62.560 Ft, deci iese mai ieftin abia de la a treia penalitate mică, de 28.150 Ft, sau dacă oricum treci des prin Ungaria.
+
 ## Ce mai trebuie știut iarna în Ungaria
 
 Ungaria nu cere anvelope de iarnă, dar cere lanțuri acolo unde indicatoarele o spun, cel puțin pe puntea motoare. În România însă anvelopele de iarnă sunt obligatorii pe zăpadă, gheață și polei, iar Austria le cere între 1 noiembrie și 15 aprilie când drumul e acoperit. Detaliile, pe țări, sunt în [ghidul despre anvelopele de iarnă](/ghiduri/anvelope-de-iarna/).
@@ -181,5 +197,11 @@ Dacă mergi mai departe, în Austria, vezi [ce vinietă iei pentru Austria și d
 **Trebuie să lipesc vinieta pe parbriz?** Nu. Vinieta din Ungaria e doar electronică, legată de numărul de înmatriculare și de țară. Verifică-le înainte să plătești.
 
 **Ce fac dacă am intrat pe autostradă fără vinietă?** Cumpăr-o imediat. Ai 60 de minute de la intrare. După aceea, penalitatea e de 28.150 Ft în 2027 dacă o plătești în 60 de zile.
+
+**Îmi trebuie vinietă dacă doar tranzitez Ungaria?** Da, dacă mergi pe autostrăzile și drumurile cu taxă, chiar și pentru câțiva kilometri. Fără vinietă poți merge doar pe drumurile fără taxă.
+
+**Pot plăti vinieta pentru Ungaria cash, cu cardul sau în criptomonede?** Pe site-ul operatorului plătești cu cardul: Mastercard, Maestro, Visa, Visa Electron, V-PAY sau JCB. American Express nu mai e acceptat din 2022. Criptomonedele nu apar printre metodele de plată. Dacă vrei să plătești cash, întreabă la benzinărie înainte să intri pe autostradă.
+
+**Am primit o scrisoare de la UAI Inkasso pentru Ungaria. E reală?** Poate fi. Operatorul maghiar încasează penalitățile din alte țări prin firme partenere, iar pe lista lui apare UAI Solutions GmbH. Verifică data, ora și numărul mașinii și, dacă ai dubii, scrie-i operatorului înainte să plătești.
 
 **Am nevoie de vinietă separată pentru Budapesta?** Nu. Autostrăzile din jurul Budapestei sunt acoperite de vinieta pentru toată țara sau, dacă ai viniete de județ, de cea pentru Pest ori de M1 regională.

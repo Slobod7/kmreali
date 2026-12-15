@@ -4,6 +4,7 @@ seoTitle: "Vinieta Bulgaria 2027 (vigneta): prețuri, tipuri și amenzi"
 # Shown in Google results and on the article card. Aim for 140–160 characters.
 description: "Cât costă vinieta pentru Bulgaria după scumpirea din august 2026, ce tip alegi pentru mare sau tranzit, cât e amenda și ce plătești la podul de la Ruse."
 date: 2026-12-04
+updated: 2026-12-14
 category: ghiduri
 # Drawn by scripts/coperte.mjs: node scripts/coperte.mjs vinieta-bulgaria
 cover: ./coperta-vinieta-bulgaria.webp
@@ -20,6 +21,7 @@ coverAlt: "Ilustrație: o mașină pe drumul de lângă mare, lângă un indicat
 # Bulgaria dropped the Ruse–Giurgiu toll). Any new decree: update the tables, „Pe scurt”, the FAQ and `updated:`.
 # Can be added any time, from Bogdan:
 #   the confirmation e-mail of a vignette bought on bgtoll.bg, with the plate covered („De unde o cumperi”)
+# Drivers' own accounts and how each was checked: docs/viniete-experiente-soferi.md
 # Set to true to hide the article from the live site.
 draft: false
 ---
@@ -141,6 +143,13 @@ Mai sunt trei lucruri de știut:
 
 Poți verifica dacă ai amenzi în [pagina BG TOLL pentru încălcări](https://check.bgtoll.bg/#/violation), unde le poți și plăti.
 
+## Ce povestesc șoferii
+
+- **Banii au plecat, vinieta nu a venit:** în septembrie 2025, un șofer care mergea la cumpărături la Ruse a plătit în aplicația BGTOLL cu Revolut. Banii au fost luați, dar tranzacția nu s-a finalizat. Seara îi primise înapoi și a cumpărat vinieta de pe site. Spune că pățise la fel și altă dată, iar atunci banii s-au întors după vreo două săptămâni ([Softpedia](https://forum.softpedia.com/topic/34026-cu-masina-spre-bulgaria/page__st__5328)).
+- **Podul plătit pe site-ul greșit:** în august 2026, un șofer a plătit online, pe site-ul românesc, și întoarcerea pe la Ruse. Acolo a aflat că plata era valabilă doar spre Bulgaria și a mai plătit o dată, la vamă ([Softpedia](https://forum.softpedia.com/topic/1008113-cu-masina-spre-grecia-prin-bulgaria/page__st__15516/)). Pentru întoarcere, plătești doar la vama bulgară sau pe site-urile ei.
+
+O plată pe extrasul de cont nu înseamnă că ai vinietă. Înainte să pleci, caută mașina în [pagina de verificare BG TOLL](https://web.bgtoll.bg/TollProduct). Dacă nu apare, nu intra pe drumurile cu taxă.
+
 ## Ce mai trebuie știut înainte de drum
 
 Între 15 noiembrie și 1 martie, Bulgaria cere anvelope de iarnă sau anvelope cu cel puțin 4 mm de profil. Detaliile, pe țări, sunt în [ghidul despre anvelopele de iarnă](/ghiduri/anvelope-de-iarna/).
@@ -168,5 +177,9 @@ Echipamentul obligatoriu și regulile din celelalte țări de pe traseu sunt în
 **Ce pățesc dacă am mers fără vinietă?** Plătești o taxă compensatorie de 46,50 € în 14 zile de la primirea procesului-verbal. Dacă nu o plătești, amenda e de 153,39 €. Vinieta cumpărată după ce te-au înregistrat camerele nu te scapă.
 
 **Cât costă podul de la Giurgiu–Ruse?** Spre Bulgaria nu mai plătești nimic din 1 octombrie 2026. La întoarcere, pe sensul Ruse–Giurgiu, plătești 2 € pentru un autoturism. Podul de la Calafat–Vidin costă 6 € pe fiecare sens.
+
+**Îmi trebuie vinietă dacă doar tranzitez Bulgaria spre Grecia sau Turcia?** Da, dacă mergi pe drumurile cu taxă, cum sunt cele de pe traseele obișnuite. Pentru un tranzit de cel mult 24 de ore ajunge cea de o zi.
+
+**Pot plăti vinieta pentru Bulgaria cash, cu cardul sau în criptomonede?** Online plătești cu cardul de debit sau de credit ori prin transfer bancar, care are nevoie de cel puțin trei zile lucrătoare. La ghișeele de la graniță și la partenerii BG TOLL poți plăti cash sau cu cardul, iar la terminale, doar cu cardul. Criptomonedele nu apar printre metodele de plată.
 
 **Cum verific dacă vinieta mea e valabilă?** Pe web.bgtoll.bg/TollProduct, după numărul de înmatriculare și țară. Verifică imediat după cumpărare, ca să prinzi la timp o greșeală la număr.
