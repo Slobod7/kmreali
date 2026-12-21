@@ -154,7 +154,7 @@ O plată pe extrasul de cont nu înseamnă că ai vinietă. Înainte să pleci, 
 
 Între 15 noiembrie și 1 martie, Bulgaria cere anvelope de iarnă sau anvelope cu cel puțin 4 mm de profil. Detaliile, pe țări, sunt în [ghidul despre anvelopele de iarnă](/ghiduri/anvelope-de-iarna/).
 
-Echipamentul obligatoriu și regulile din celelalte țări de pe traseu sunt în [checklistul pentru drum lung](/pregatire-drum-lung/), iar cât costă plinul vezi la [prețurile carburanților din Bulgaria](/preturi-carburanti-europa/bulgaria/). Dacă mergi spre vest, vezi și [ce vinietă iei pentru Ungaria](/ghiduri/vinieta-ungaria/), [pe cea pentru Austria](/ghiduri/vinieta-austria/) și [pe cea pentru Slovacia](/ghiduri/vinieta-slovacia/). Spre est, în Republica Moldova, regulile sunt altele: vezi [ce vinietă iei pentru Moldova](/ghiduri/vinieta-moldova/).
+Până la graniță ai nevoie și de rovinieta românească: vezi [cât costă după norma Euro și cum o verifici](/ghiduri/rovinieta/). Echipamentul obligatoriu și regulile din celelalte țări de pe traseu sunt în [checklistul pentru drum lung](/pregatire-drum-lung/), iar cât costă plinul vezi la [prețurile carburanților din Bulgaria](/preturi-carburanti-europa/bulgaria/). Dacă mergi spre vest, vezi și [ce vinietă iei pentru Ungaria](/ghiduri/vinieta-ungaria/), [pe cea pentru Austria](/ghiduri/vinieta-austria/) și [pe cea pentru Slovacia](/ghiduri/vinieta-slovacia/). Spre est, în Republica Moldova, regulile sunt altele: vezi [ce vinietă iei pentru Moldova](/ghiduri/vinieta-moldova/).
 
 ## Întrebări frecvente
 
