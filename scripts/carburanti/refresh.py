@@ -20,6 +20,17 @@ def get(url):
    if attempt==2 or (isinstance(e,urllib.error.HTTPError) and e.code<500 and e.code!=429):raise
    time.sleep(30*(attempt+1))
 def die(s): raise ValueError(s)
+def day(v):
+ """A workbook date cell as YYYY-MM-DD, or None. The Commission's files hold a real date or, since the 14 Dec 2026
+ bulletin, the same date as text ('2026-12-14'). Anything else, such as 'Notes:' or '14/12/2026', is not read as a date."""
+ if isinstance(v,dt.datetime):return v.date().isoformat()
+ if isinstance(v,dt.date):return v.isoformat()
+ if isinstance(v,str):
+  m=re.fullmatch(r'\s*(\d{4}-\d{2}-\d{2})(?:[ T]00:00(?::00)?)?\s*',v)
+  if m:
+   try:return dt.date.fromisoformat(m.group(1)).isoformat()
+   except ValueError:return None
+ return None
 def main():
  online='--download' in sys.argv
  if online:
@@ -40,7 +51,9 @@ def main():
  def latest(key):
   rows=list(openpyxl.load_workbook(RAW/(key+'.xlsx'),read_only=True,data_only=True).active.values)
   assert rows[0][0]=='in EUR' and 'Euro-super 95' in rows[0][1] and 'Automotive gas oil' in rows[0][2] and rows[1][1:3]==('1000 l','1000 l')
-  date=rows[1][0].date().isoformat(); out={}
+  date=day(rows[1][0])
+  if not date: die('Data ediției nu poate fi citită în '+key+'.xlsx: '+repr(rows[1][0]))
+  out={}
   for row in rows[2:]:
    name=row[0]
    if name not in [v[0] for v in C.values()]: continue
@@ -75,8 +88,8 @@ def main():
     indices[code,fuel]=matches[0]
   data={}
   for row in rows:
-   if not isinstance(row[0],dt.datetime):continue
-   date=row[0].date().isoformat()
+   date=day(row[0])
+   if not date:continue # notes and blank rows under the table
    if date>week or date<(dt.date.fromisoformat(week)-dt.timedelta(days=380)).isoformat():continue
    if date in data:die('Săptămână duplicată '+date)
    data[date]={(c,f):row[i] if isinstance(row[i],(int,float)) and row[i]>0 else None for (c,f),i in indices.items()}
