@@ -64,8 +64,8 @@ export const countries: Country[] = [
   {
     id: 'ro', name: 'România', code: 'RO', rules: rules('romania'),
     taxTitle: 'Taxe de drum',
-    tax: 'Verifică rovinieta și taxele de pod de pe traseu, inclusiv la întoarcere.',
-    taxLink: { label: 'CNAIR · e-rovinieta', url: 'https://www.erovinieta.ro/' },
+    tax: 'Verifică rovinieta: prețul depinde de norma Euro din talon. Taxele de pod de pe Dunăre nu se mai plătesc din 1 octombrie 2026, dar la întoarcerea de la Ruse partea bulgară încă încasează.',
+    taxLink: { label: 'CNAIR · verificare rovinietă', url: 'https://portal.etoll.ro/web/guest/verificare-rovinieta' },
     gear: 'Trusă medicală, două triunghiuri reflectorizante și stingător, omologate. Verifică starea și data de expirare.',
     gearLink: sources.ro,
     tip: 'Anvelopele de iarnă sunt obligatorii pe drumurile acoperite cu zăpadă, gheață sau polei.',

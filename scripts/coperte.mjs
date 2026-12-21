@@ -662,6 +662,41 @@ coperte['martori-bord-dacia'] = {
   },
 };
 
+// Guide: the same road at home, a red DN1 sign and the four yearly prices by Euro class; Euro 6 on the highlighter.
+coperte['rovinieta'] = {
+  fisier: 'coperta-rovinieta.webp',
+  html: () => {
+    const sol = 700;
+    const etichete = [
+      { x: 60, pret: '228', norma: 'electric' },
+      { x: 330, pret: '254', norma: 'Euro 6', activ: true },
+      { x: 600, pret: '292', norma: 'Euro 4–5' },
+      { x: 870, pret: '330', norma: 'Euro 0–3' },
+    ];
+    const w = 250;
+    return pagina(
+      c.hartie,
+      `
+      <rect x="0" y="${sol}" width="1600" height="${900 - sol}" fill="${c.carbune}"/>
+      ${[0, 1, 2, 3, 4, 5, 6, 7].map((i) => `<rect x="${40 + i * 200}" y="${sol + 92}" width="110" height="14" fill="${c.hartie}"/>`).join('')}
+      <rect x="1348" y="300" width="24" height="${sol - 300}" fill="${c.gri}"/>
+      <rect x="1200" y="110" width="320" height="200" rx="18" fill="${c.rosu}"/>
+      <rect x="1214" y="124" width="292" height="172" rx="12" fill="none" stroke="${c.alb}" stroke-width="8"/>
+      ${text(1360, 262, 150, 'DN1', { anchor: 'middle', culoare: c.alb })}
+      ${etichete
+        .map(
+          ({ x, pret, norma, activ }) => `<rect x="${x}" y="100" width="${w}" height="190" fill="${activ ? c.evidentiator : c.nisip}"/>
+          ${text(x + w / 2, 210, 120, pret, { anchor: 'middle', culoare: activ ? c.carbune : c.gri })}
+          ${text(x + w / 2, 268, 48, norma, { anchor: 'middle', weight: 700, culoare: activ ? c.carbune : c.gri })}`,
+        )
+        .join('')}
+      ${text(60, 360, 56, 'lei pe un an', { weight: 700, culoare: c.gri })}
+      ${masina({ tip: 'hatch', x: 200, sol, w: 760, culoare: c.rosu })}
+    `,
+    );
+  },
+};
+
 // ---------- Render ----------
 
 const tmp = mkdtempSync(join(tmpdir(), 'coperte-'));
