@@ -193,6 +193,8 @@ Ce să verifici înainte să dai banii:
 - Rotițele de pe volan și pilotul automat adaptiv (ACC): verifică dacă funcționează.
 - Kilometrajul: compară-l cu istoricul de service și cu inspecțiile ITP. La o mașină second hand, kilometrii reali contează mai mult decât anul.
 
+Ca să notezi ce ai verificat și cât te-ar costa lucrările rămase, folosește [checklistul de cumpărare pentru o mașină second hand](/verificare-masina-sh/). Are și puncte pentru Superb-ul 2.0 TSI de 272 CP din 2019–2020.
+
 ## Verdict
 
 Da, l-aș cumpăra din nou. Superb 2.0 TSI 4x4 e pentru cine vrea viteză, confort și mult spațiu la un preț bun și face des drumuri lungi. Nu e alegerea potrivită dacă vrei un consum mic sau dacă nu ai un mecanic de încredere, pentru că la dealer întreținerea devine scumpă.
