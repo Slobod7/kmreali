@@ -143,7 +143,7 @@ Mai sunt două lucruri de știut dacă ai numere românești:
 
 ## Ce mai trebuie știut înainte de drum
 
-Cehia nu se învecinează cu România. Pe drumul obișnuit, prin Budapesta și Bratislava, îți trebuie și [vinieta pentru Ungaria](/ghiduri/vinieta-ungaria/), și [cea pentru Slovacia](/ghiduri/vinieta-slovacia/). Dacă o iei prin Viena, în locul celei slovace îți trebuie [cea pentru Austria](/ghiduri/vinieta-austria/).
+Cehia nu se învecinează cu România. Pe drumul obișnuit, prin Budapesta și Bratislava, îți trebuie și [vinieta pentru Ungaria](/ghiduri/vinieta-ungaria/), și [cea pentru Slovacia](/ghiduri/vinieta-slovacia/). Dacă o iei prin Viena, în locul celei slovace îți trebuie [cea pentru Austria](/ghiduri/vinieta-austria/). Până ieși din țară, ai nevoie și de [rovinieta din România](/ghiduri/rovinieta/).
 
 Între 1 noiembrie și 31 martie, anvelopele de iarnă sunt obligatorii pe toate roțile când drumul e acoperit cu zăpadă sau gheață ori când vremea arată că te poți aștepta la asta. Profilul trebuie să aibă cel puțin 4 mm ([Legea 361/2000](https://www.zakonyprolidi.cz/cs/2000-361), articolul 40a). Cum stau lucrurile în celelalte țări de pe traseu vezi în [ghidul despre anvelopele de iarnă](/ghiduri/anvelope-de-iarna/).
 

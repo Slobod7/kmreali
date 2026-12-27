@@ -178,6 +178,8 @@ Așa compar eu două mașini concrete: diferența de preț cerut plus cheltuieli
 8. **Uită-te la jante și anvelope:** pe 19", caută tăieturi și umflături pe flancuri și verifică dacă cele patru anvelope sunt la fel, mai ales la 4x4.
 9. **CarPlay wireless:** în lista germană apare standard din 2021. Pe Superb-urile din anul-model 2020, ca al meu, CarPlay merge doar prin cablu, indiferent de echipare.
 
+Pentru acte, istoricul de service și proba de drum, folosește [checklistul de cumpărare SH](/verificare-masina-sh/). Punctele lui pentru Superb sunt pentru motorul 2.0 TSI de 272 CP, 2019–2020.
+
 ## Verdict
 
 **L&K** merită dacă stai mult în mașină și găsești un exemplar cu ventilație și cu DCC în stare bună. Pentru mine, scaunele ventilate și suspensia sunt cele mai importante dotări ale L&K-ului. Caută-l pe 18" dacă vrei confort maxim.

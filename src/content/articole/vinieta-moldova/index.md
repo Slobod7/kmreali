@@ -139,7 +139,7 @@ Pentru mașină, adică ulei, anvelope, frâne și acte, bifează [checklistul p
 
 **Cât costă vinieta pentru Moldova în 2026 și 2027?** Pentru un autoturism: 4 € pe 7 zile, 8 € pe 15 zile, 16 € pe 30 de zile, 45 € pe 90 de zile și 85 € pe 180 de zile. Pe 14 decembrie 2026 nu era anunțată nicio schimbare de preț pentru 2027.
 
-**Rovinieta sau vigneta pentru Moldova e același lucru cu vinieta?** Da. Cuvântul se scrie și „vignetă”, iar mulți îi spun „rovinietă”, ca taxei de drum de la noi. În Moldova, numele oficial e „taxa pentru folosirea drumurilor Republicii Moldova de către autovehiculele neînmatriculate în Republica Moldova”, iar operatorul o vinde ca e-Vinieta. Rovinieta din România nu e valabilă în Moldova.
+**Rovinieta sau vigneta pentru Moldova e același lucru cu vinieta?** Da. Cuvântul se scrie și „vignetă”, iar mulți îi spun „rovinietă”, ca taxei de drum de la noi. În Moldova, numele oficial e „taxa pentru folosirea drumurilor Republicii Moldova de către autovehiculele neînmatriculate în Republica Moldova”, iar operatorul o vinde ca e-Vinieta. [Rovinieta din România](/ghiduri/rovinieta/) nu e valabilă în Moldova.
 
 **Există vinietă de o zi pentru Moldova?** Nu, pentru autoturisme. Cea mai scurtă e de 7 zile și costă 4 €, chiar dacă stai doar câteva ore. Vinieta de o zi există doar pentru camioane și autobuze.
 

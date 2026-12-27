@@ -186,6 +186,7 @@ Tabelul culorilor e același pentru toți, dar manualele nu spun peste tot acela
 2. **Caută martorul în manualul mașinii.** Manualul e de obicei în torpedo; dacă nu-l ai, îl găsești pe site-ul producătorului, la secțiunea pentru proprietari, după model și an.
 3. **Folosește [căutătorul de martori](/martori-bord/).** Ai 28 de modele de la 22 de mărci, fiecare cu explicația din manualul lui și cu pagina citată.
 4. **Pentru Škoda,** ai [ghidul complet al martorilor Škoda](/ghiduri/martori-bord-skoda/), cu toți martorii din manualul în română.
+5. **Pentru Dacia,** ai [ghidul martorilor de bord Dacia](/ghiduri/martori-bord-dacia/), cu Logan, Sandero și Duster, după manualele oficiale în română.
 
 Un martor stins nu înseamnă că problema s-a rezolvat. Unele defecțiuni rămân memorate în calculator și le vede service-ul la diagnoză.
 
