@@ -3,6 +3,7 @@ import type { ImageMetadata } from 'astro';
 import { getImage } from 'astro:assets';
 import Header from '../components/Header.astro';
 import Footer from '../components/Footer.astro';
+import Cookieuri from '../components/Cookieuri.astro';
 import shareImage from '../assets/brand/kmreali-share.png';
 import { site, url } from '../site';
 import '../styles/global.css';
@@ -20,6 +21,8 @@ interface Props {
   modified?: Date;
   /** true: "noindex, nofollow". 'follow': kept out of Google, but its links still count. */
   noindex?: boolean | 'follow';
+  /** false: no Google Analytics and no cookie banner. For the chart that other sites put in an iframe. */
+  google?: boolean;
   jsonLd?: Record<string, unknown>[];
 }
 
@@ -33,6 +36,7 @@ const {
   published,
   modified,
   noindex = false,
+  google = true,
   jsonLd = [],
 } = Astro.props;
 
@@ -43,7 +47,7 @@ const ogImageUrl = new URL(ogImage.src, Astro.site);
 // Keep test copies (github.io) out of Google; only kmreali.ro gets indexed.
 const isLiveDomain = Astro.site?.hostname === site.domain;
 const analyticsToken = import.meta.env.PROD && isLiveDomain ? site.cloudflareAnalyticsToken : '';
-const googleTagId = import.meta.env.PROD && isLiveDomain ? site.googleTagId : '';
+const cuGoogle = google && import.meta.env.PROD && isLiveDomain && site.googleTagId !== '';
 ---
 
 <!doctype html>
@@ -51,16 +55,6 @@ const googleTagId = import.meta.env.PROD && isLiveDomain ? site.googleTagId : ''
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
-    {googleTagId && <script is:inline async src={`https://www.googletagmanager.com/gtm.js?id=${googleTagId}`} />}
-    {
-      googleTagId && (
-        <script is:inline>
-          window.dataLayer = window.dataLayer || [];
-          function gtag(){dataLayer.push(arguments);}
-          gtag('js', new Date());
-        </script>
-      )
-    }
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
@@ -90,11 +84,12 @@ const googleTagId = import.meta.env.PROD && isLiveDomain ? site.googleTagId : ''
   </head>
   <body>
     <a class="sari-la-continut" href="#continut">Sari la conținut</a>
+    {cuGoogle && <Cookieuri />}
     <Header />
     <main id="continut">
       <slot />
     </main>
-    <Footer />
+    <Footer cookieuri={cuGoogle} />
     {
       analyticsToken && (
         <script

@@ -19,9 +19,10 @@ export const site = {
   // Cloudflare Web Analytics token. Leave empty to load no analytics.
   // The beacon only renders in production builds on the live domain (see src/layouts/Base.astro).
   cloudflareAnalyticsToken: '002124604d5b487e9bd062b8f06f11e7',
-  // Google Tag Manager container; it feeds Google Analytics (G-2CT489W53Y). Leave empty to load no Google tag.
-  // Same rule as above: only in production builds on the live domain.
+  // Google tag container and the Analytics property it feeds. Leave the tag empty to load neither it nor the cookie banner.
+  // It loads only after the reader accepts (src/components/Cookieuri.astro), and only in production builds on the live domain.
   googleTagId: 'GTM-MT452RSZ',
+  googleAnalyticsId: 'G-2CT489W53Y',
 };
 
 export const categories = {
