@@ -4,6 +4,7 @@ seoTitle: "Rovinieta 2027: preț după norma Euro, verificare și amendă"
 # Shown in Google results and on the article card. Aim for 140–160 characters.
 description: "Cât costă rovinieta după norma Euro a mașinii, cum o verifici pe etoll.ro, de unde o cumperi de la 1 octombrie 2026 și cât e amenda dacă circuli fără ea."
 date: 2026-12-21
+updated: 2026-12-29
 category: ghiduri
 # Drawn by scripts/coperte.mjs: node scripts/coperte.mjs rovinieta
 cover: ./coperta-rovinieta.webp
@@ -12,7 +13,8 @@ coverAlt: "Ilustrație: o mașină pe un drum național, lângă un indicator DN
 # Rules and fine: Law 226/2023, consolidated to 30 September 2026, PDF on etoll.ro (legislatie.just.ro was down on 21 Dec).
 # Research notes, with sources and what is not verified: docs/rovinieta.md
 # Every January: prices are indexed with inflation from 1 January. Replace both tables, the fine examples, „Pe scurt”, the FAQ and add `updated:`.
-# 2027 prices were not published on 21 December 2026: recheck in early January 2027.
+# 2027 prices: draft order of 23 December 2026, open for comments until 29 December (alba24.ro, economedia.ro). All 20 car prices match the
+# October table × 1.0608, fractions dropped. When the final order is in Monitorul Oficial: make it the main table and redo the fine examples.
 # Can be added any time, from Bogdan:
 #   a registration certificate with fields V.9 and P.3 visible, everything else covered ("Ce normă Euro are mașina ta")
 #   the result of a check on etoll.ro, with the plate and VIN covered ("Cum verifici rovinieta")
@@ -25,7 +27,7 @@ Din 1 octombrie 2026, rovinieta nu mai costă la fel pentru toate mașinile. Pre
 **Pe scurt**
 
 - **Cât costă:** pentru un autoturism Euro 6, 22 de lei pe o zi, 30 de lei pe 10 zile, 48 de lei pe 30 de zile și 254 de lei pe un an. O mașină Euro 4 sau 5 plătește 292 de lei pe an, una Euro 3 sau mai veche, 330. O mașină electrică, 228.
-- **Din 1 ianuarie 2027,** prețurile cresc cu inflația. CNAIR nu publicase noile sume pe 21 decembrie 2026. Le trecem aici când apar.
+- **Din 1 ianuarie 2027,** prețurile cresc cu 6,08%, după un proiect de ordin al Ministerului Transporturilor: 269 de lei pe an pentru Euro 6 și între 241 și 350 de lei pentru celelalte. Pe 29 decembrie 2026, ordinul final nu apăruse încă.
 - **Cum o verifici:** în formularul [Verificare rovinietă](https://portal.etoll.ro/web/guest/verificare-rovinieta) de pe etoll.ro, cu numărul de înmatriculare, seria de șasiu și seria certificatului de înmatriculare.
 - **Ai uitat să o iei:** cu număr românesc, poți plăti rovinieta pentru ziua în care ai circulat până la miezul nopții de a doua zi.
 - **De unde o cumperi:** de pe etoll.ro, din aplicația TollRo, de la ghișeele CNAIR sau de la distribuitorii autorizați. Un transfer bancar în contul CNAIR nu e rovinietă.
@@ -49,7 +51,19 @@ Prețul pe un an e cel mai ieftin dacă ieși din oraș pe drumuri naționale ap
 
 ## Din 1 ianuarie 2027, prețurile cresc
 
-Ordinul cere ca prețurile să fie actualizate în fiecare an cu inflația, socotită din octombrie anul trecut până în septembrie anul acesta, și aplicate de la 1 ianuarie. Pe 21 decembrie 2026, CNAIR nu publicase încă tabelul pentru 2027. Pe internet circulă estimări. Prețurile oficiale le trecem aici când apar.
+Ordinul cere ca prețurile să fie actualizate în fiecare an cu inflația, socotită din octombrie anul trecut până în septembrie anul acesta, și aplicate de la 1 ianuarie. Pentru 2027, inflația luată în calcul e de 6,08%. Ministerul Transporturilor a publicat pe 23 decembrie 2026 un proiect de ordin cu noile sume, în consultare publică până pe 29 decembrie ([Alba24](https://alba24.ro/cat-costa-rovinieta-in-2027-noile-tarife-propuse-de-ministerul-transporturilor-in-functie-de-norma-de-poluare-ce-se-schimba-1174532.html), [Economedia](https://economedia.ro/rovinieta-pentru-masinile-euro-vii-ar-urma-sa-fie-la-fel-ca-la-euro-vi-dar-mai-mare-decat-la-electrice-proiectul-propus-de-ministerul-transporturilor.html)).
+
+Prețurile **din proiect** pentru autoturisme, în lei:
+
+| Perioada | Electrică | Euro 6 sau 7 | Euro 4 sau 5 | Euro 0 – 3 |
+| --- | --- | --- | --- | --- |
+| 1 zi | 21 | 23 | 27 | 30 |
+| 10 zile | 28 | 31 | 37 | 41 |
+| 30 de zile | 45 | 50 | 58 | 65 |
+| 60 de zile | 72 | 80 | 92 | 105 |
+| 12 luni | 241 | 269 | 309 | 350 |
+
+Am refăcut calculul: toate cele 20 de sume sunt prețurile din octombrie plus 6,08%, cu fracțiile de leu tăiate. Mașinile Euro 7 ar plăti cât cele Euro 6. Prețurile devin sigure abia când ordinul apare în Monitorul Oficial. Până atunci se plătesc cele din octombrie.
 
 Rovinieta cumpărată înainte de 1 ianuarie rămâne valabilă toată perioada pentru care ai plătit-o. Poți plăti o rovinietă cu cel mult 30 de zile înainte de ziua în care începe.
 
@@ -141,7 +155,7 @@ Dacă pleci din țară, vezi și [cât costă vinieta pentru Ungaria](/ghiduri/v
 
 **Cât costă rovinieta în 2026?** Pentru un autoturism Euro 6: 22 de lei pe o zi, 30 de lei pe 10 zile, 48 de lei pe 30 de zile, 76 de lei pe 60 de zile și 254 de lei pe un an. O mașină Euro 4 sau 5 plătește 292 de lei pe an, una Euro 0–3, 330 de lei, iar una electrică, 228 de lei.
 
-**Cât costă rovinieta în 2027?** Prețurile cresc din 1 ianuarie 2027 cu inflația, dar CNAIR nu publicase noile sume pe 21 decembrie 2026. Până atunci se aplică prețurile din octombrie 2026.
+**Cât costă rovinieta în 2027?** După proiectul de ordin din 23 decembrie 2026, un autoturism Euro 6 sau Euro 7 ar plăti 269 de lei pe an, unul Euro 4 sau 5, 309 lei, unul Euro 0–3, 350 de lei, iar unul electric, 241 de lei. Pe 29 decembrie 2026, ordinul final nu era încă publicat.
 
 **Cum verific rovinieta?** Pe etoll.ro, la Verificare rovinietă. Ai nevoie de numărul de înmatriculare, de seria de șasiu (VIN) și de seria certificatului de înmatriculare.
 
