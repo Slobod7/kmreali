@@ -726,6 +726,37 @@ coperte['pret-rca'] = {
   },
 };
 
+// Guide: a red SUV up on a two-post lift, next to its 6–7-year defect rate and the average for that age.
+coperte['dacia-tuv'] = {
+  fisier: 'coperta-dacia-tuv.webp',
+  html: () => {
+    const sol = 790;
+    const bare = [
+      { x: 1060, h: 560, procent: '24,9%', nume: 'Duster', fond: c.evidentiator },
+      { x: 1320, h: 297, procent: '13,2%', nume: 'media', fond: c.nisip },
+    ];
+    return pagina(
+      c.hartie,
+      `
+      <rect x="0" y="${sol}" width="1600" height="${900 - sol}" fill="${c.grafit}"/>
+      <rect x="70" y="150" width="56" height="${sol - 150}" fill="${c.gri}"/>
+      <rect x="884" y="150" width="56" height="${sol - 150}" fill="${c.gri}"/>
+      ${masina({ tip: 'suv', x: 150, sol: 560, w: 710, culoare: c.rosu })}
+      <rect x="110" y="512" width="300" height="26" fill="${c.carbune}"/>
+      <rect x="600" y="512" width="300" height="26" fill="${c.carbune}"/>
+      ${bare
+        .map(
+          ({ x, h, procent, nume, fond }) => `<rect x="${x}" y="${sol - h}" width="230" height="${h}" fill="${fond}"/>
+          ${text(x + 115, sol - h + 96, 92, procent, { anchor: 'middle' })}
+          ${text(x + 115, sol - h + 156, 54, nume, { anchor: 'middle', weight: 700 })}`,
+        )
+        .join('')}
+      ${text(1060, 160, 60, 'TÜV, la 6–7 ani', { weight: 700, culoare: c.gri })}
+    `,
+    );
+  },
+};
+
 // ---------- Render ----------
 
 const tmp = mkdtempSync(join(tmpdir(), 'coperte-'));
