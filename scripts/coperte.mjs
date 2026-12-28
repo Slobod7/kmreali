@@ -697,6 +697,35 @@ coperte['rovinieta'] = {
   },
 };
 
+// Guide: RCA as three price steps, from half price at B8 (highlighter) to 180% at M8, over a red hatchback.
+coperte['pret-rca'] = {
+  fisier: 'coperta-pret-rca.webp',
+  html: () => {
+    const sol = 760;
+    const trepte = [
+      { x: 860, h: 170, procent: '50%', clasa: 'B8', fond: c.evidentiator, culoare: c.carbune },
+      { x: 1090, h: 340, procent: '100%', clasa: 'B0', fond: c.nisip, culoare: c.carbune },
+      { x: 1320, h: 612, procent: '180%', clasa: 'M8', fond: c.carbune, culoare: c.alb },
+    ];
+    return pagina(
+      c.hartie,
+      `
+      <rect x="0" y="${sol}" width="1600" height="${900 - sol}" fill="${c.grafit}"/>
+      ${text(70, 300, 270, 'RCA', { culoare: c.carbune })}
+      ${text(76, 380, 62, 'cât plătești, pe clase', { weight: 700, culoare: c.gri })}
+      ${trepte
+        .map(
+          ({ x, h, procent, clasa, fond, culoare }) => `<rect x="${x}" y="${sol - h}" width="210" height="${h}" fill="${fond}"/>
+          ${text(x + 105, sol - h + 88, 88, procent, { anchor: 'middle', culoare })}
+          ${text(x + 105, sol - h + 144, 50, clasa, { anchor: 'middle', weight: 700, culoare })}`,
+        )
+        .join('')}
+      ${masina({ tip: 'hatch', x: 60, sol, w: 740, culoare: c.rosu })}
+    `,
+    );
+  },
+};
+
 // ---------- Render ----------
 
 const tmp = mkdtempSync(join(tmpdir(), 'coperte-'));
