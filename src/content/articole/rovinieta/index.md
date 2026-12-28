@@ -135,7 +135,7 @@ Citește cu atenție procesul-verbal: scrie acolo cât ai de plătit, în ce ter
 - **Vehiculele istorice nu mai sunt scutite.** Scutirea lor a încetat odată cu noua lege, iar CNAIR le-a scos din baza de date a mașinilor scutite.
 - **Vechiul site, erovinieta.ro,** nu mai e canalul oficial de plată. Folosește etoll.ro sau aplicația TollRo.
 
-Dacă pleci din țară, vezi și [cât costă vinieta pentru Ungaria](/ghiduri/vinieta-ungaria/) și [ce plătești în Bulgaria, inclusiv la podul de la Ruse](/ghiduri/vinieta-bulgaria/). Restul pregătirilor, de la echipamentul obligatoriu la regulile din fiecare țară, sunt în [checklistul pentru drum lung](/pregatire-drum-lung/), iar prețul plinului pe drum îl vezi la [prețurile carburanților din România](/preturi-carburanti-europa/romania/).
+Dacă pleci din țară, vezi și [cât costă vinieta pentru Ungaria](/ghiduri/vinieta-ungaria/) și [ce plătești în Bulgaria, inclusiv la podul de la Ruse](/ghiduri/vinieta-bulgaria/). Restul pregătirilor, de la echipamentul obligatoriu la regulile din fiecare țară, sunt în [checklistul pentru drum lung](/pregatire-drum-lung/), iar prețul plinului pe drum îl vezi la [prețurile carburanților din România](/preturi-carburanti-europa/romania/). Pentru cealaltă plată obligatorie a anului, vezi [cât costă RCA-ul, pe putere, vârstă și zonă](/ghiduri/pret-rca/).
 
 ## Întrebări frecvente
 

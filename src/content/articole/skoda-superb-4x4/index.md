@@ -148,7 +148,7 @@ Sumele în MDL sunt la cursul de circa 20 MDL pentru 1 €. Detaliile despre ule
 
 Sfatul meu: nu sări peste uleiul de la Haldex, chiar dacă cineva din service îți spune că nu e nevoie. E în planul de întreținere Škoda, iar cuplajul are o sită la pompă care se poate înfunda. Un service din Irlanda a găsit sita „destul de înfundată” la un Skoda Kodiaq 4x4 după doar 20.000 de mile, cam 32.000 km ([autobiz.ie](https://autobiz.ie/home/koda-kodiaq---haldex-mesh-filter)). Când sita se înfundă, pompa nu mai primește ulei, iar puntea spate nu mai e cuplată. Mașina merge mai departe, dar ca una cu tracțiune față. Când faci schimbul, cere să se curețe și sita.
 
-Pentru impozit nu contează: din 2026, impozitul auto se calculează după capacitatea cilindrică și norma de poluare, nu după tracțiune ([Codul fiscal, art. 470](https://legislatie.just.ro/Public/DetaliiDocumentAfis/305296)). Nu am găsit nicio dovadă că asigurătorii cer mai mult la RCA doar pentru 4x4.
+Pentru impozit nu contează: din 2026, impozitul auto se calculează după capacitatea cilindrică și norma de poluare, nu după tracțiune ([Codul fiscal, art. 470](https://legislatie.just.ro/Public/DetaliiDocumentAfis/305296)). Nu am găsit nicio dovadă că asigurătorii cer mai mult la RCA doar pentru 4x4. Tabelul de referință al ASF ține cont de [putere, vârstă și zonă](/ghiduri/pret-rca/), iar tracțiunea nu apare în el.
 
 ## Probleme cunoscute
 
