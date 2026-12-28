@@ -125,7 +125,7 @@ ASF estimează că măsurile, toate la un loc, ar scădea prima medie cu aproxim
 
 ## Ce pățești fără RCA
 
-Legea prevede o amendă între 1.000 și 2.000 de lei și reținerea certificatului de înmatriculare până prezinți polița ([Alba24](https://alba24.ro/soferii-nu-trebuie-sa-prezinte-rca-pe-hartie-la-controlul-politiei-cum-poate-fi-dovedita-asigurarea-si-ce-amenzi-risca-cei-fara-1164021.html)). Poți verifica dacă o mașină are RCA valabil în [baza de date AIDA](https://www.aida.info.ro/polite-rca).
+Legea prevede o amendă între 1.000 și 2.000 de lei și reținerea certificatului de înmatriculare până prezinți polița ([Alba24](https://alba24.ro/soferii-nu-trebuie-sa-prezinte-rca-pe-hartie-la-controlul-politiei-cum-poate-fi-dovedita-asigurarea-si-ce-amenzi-risca-cei-fara-1164021.html)). Poți verifica dacă o mașină are RCA valabil în [baza de date AIDA](https://www.aida.info.ro/polite-rca). Ca să nu uiți când expiră, pune-ți [un memento în calendarul telefonului](/memento-rca-itp-rovinieta/).
 
 Când pui la socoteală cât te costă mașina pe an, adaugă și [rovinieta, care depinde acum de norma Euro](/ghiduri/rovinieta/). Dacă ești în căutarea unei mașini, [checklistul pentru mașini second hand](/verificare-masina-sh/) te duce pas cu pas prin acte și prin proba de drum.
 

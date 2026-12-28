@@ -92,7 +92,7 @@ Verificarea oficială e pe portalul CNAIR, la [Verificare rovinietă](https://po
 - **seria certificatului de înmatriculare**, adică a talonului;
 - **codul de securitate** din imagine.
 
-Poți alege și perioada: implicit, formularul arată toate rovinietele mașinii.
+Poți alege și perioada: implicit, formularul arată toate rovinietele mașinii. Reține ultima zi și pune-ți [un memento în calendarul telefonului](/memento-rca-itp-rovinieta/).
 
 Verifică mai ales în trei situații:
 

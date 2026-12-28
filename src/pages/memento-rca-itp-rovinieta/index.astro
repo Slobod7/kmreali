@@ -1,0 +1,76 @@
+---
+// Page 1: enter expiry dates for RCA, ITP and rovinietă.
+// Help text and official verification links live directly in the HTML, readable without JavaScript.
+import Base from '../../layouts/Base.astro';
+import { docList } from '../../memento/date.ts';
+import { url } from '../../site';
+import '../../styles/memento.css';
+---
+
+<Base
+  title="Memento RCA, ITP și rovinietă în calendarul telefonului"
+  description="Pune în calendarul telefonului ziua în care expiră RCA, ITP și rovinieta. Primești două mementouri pentru fiecare, fără cont și fără aplicație."
+>
+  <div class="container mm" data-memento-page="form">
+    <header class="mm-hero">
+      <a class="categorie" href={url('ghiduri/')}>GHIDURI / ACTELE MAȘINII</a>
+      <h1>Trei date de ținut minte.<br /><span class="evidentiat">Lasă-le calendarului.</span></h1>
+      <p class="mm-intro">
+        Scrie ultima zi de valabilitate pentru RCA, ITP și rovinietă. Calendarul te anunță cu 14 zile înainte și încă o dată în ziua dinainte.
+      </p>
+      <p class="mm-privacy">
+        Datele rămân în browserul tău. Ajung în contul Google doar dacă alegi Google Calendar.
+      </p>
+    </header>
+
+    <form class="mm-form" data-memento-form data-next-url={url('memento-rca-itp-rovinieta/gata/')} novalidate>
+      <div class="mm-grid">
+        {docList.map((doc) => (
+          <section class="mm-card" data-doc-card={doc.id} aria-labelledby={`mm-titlu-${doc.id}`}>
+            <div class="mm-card-head">
+              <h2 id={`mm-titlu-${doc.id}`}>{doc.name}</h2>
+              <span class="mm-optional">opțional</span>
+            </div>
+
+            <div class="mm-field">
+              <label for={`mm-data-${doc.id}`}>Ultima zi de valabilitate</label>
+              <input
+                id={`mm-data-${doc.id}`}
+                type="date"
+                data-date-input={doc.id}
+                aria-describedby={`mm-msg-${doc.id} mm-help-${doc.id}`}
+              />
+            </div>
+
+            <p class="mm-field-msg" id={`mm-msg-${doc.id}`} data-field-msg={doc.id} role="status" aria-live="polite" hidden></p>
+
+            <div class="mm-help" id={`mm-help-${doc.id}`}>
+              <p>{doc.help}</p>
+              {doc.link && (
+                <a href={doc.link.url} target="_blank" rel="noopener">
+                  {doc.link.label} ↗<span class="sr-only"> (filă nouă)</span>
+                </a>
+              )}
+            </div>
+          </section>
+        ))}
+      </div>
+
+      <div class="mm-submit-bar">
+        <p class="mm-form-msg" data-form-msg role="alert" aria-live="assertive" hidden></p>
+        <button class="mm-btn mm-btn-primary" type="submit">Pregătește mementourile</button>
+      </div>
+    </form>
+
+    <noscript>
+      <p class="mm-notice">
+        Cu JavaScript activat poți genera mementourile pentru calendarul telefonului. Linkurile de verificare de mai sus funcționează și fără el.
+      </p>
+    </noscript>
+  </div>
+</Base>
+
+<script>
+  import { initMementoForm } from '../../scripts/memento';
+  document.querySelectorAll<HTMLElement>('[data-memento-page="form"]').forEach(initMementoForm);
+</script>

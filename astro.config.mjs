@@ -24,12 +24,14 @@ export default defineConfig({
       // The fuel chart for other sites' iframes is not a page of its own.
       // The Superb review's old address only redirects (src/pages/skoda-superb-2020-pareri-proprietar.astro).
       // Fuel pages for countries nobody searches for stay out of Google (src/carburanti/indexare.ts).
+      // The calendar reminders confirmation page only works after filling Page 1 and stays out of Google.
       filter: (page) => {
         const path = new URL(page).pathname.slice((process.env.BASE_PATH ?? '').length);
         return (
           (site.contactEmail !== '' || path !== '/contact/') &&
           path !== '/preturi-carburanti-europa/embed/' &&
           path !== '/skoda-superb-2020-pareri-proprietar/' &&
+          path !== '/memento-rca-itp-rovinieta/gata/' &&
           !paginaTaraNeindexata(path)
         );
       },
