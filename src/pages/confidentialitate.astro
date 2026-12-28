@@ -1,0 +1,131 @@
+---
+// What the site collects and who gets it. Change it together with src/components/Cookieuri.astro and src/site.ts.
+// Sources, read 28 December 2026: Google Analytics Help (cookies 11397207, retention 7667196, IP addresses 12017362),
+// policies.google.com/privacy/frameworks, cloudflare.com/web-analytics, GitHub Pages docs.
+import Base from '../layouts/Base.astro';
+import { site, url } from '../site';
+
+const email = site.contactEmail;
+const cuGoogle = import.meta.env.PROD && Astro.site?.hostname === site.domain && site.googleTagId !== '';
+const cookieuri = [
+  { nume: '_ga', rol: 'deosebește un vizitator de altul', durata: '2 ani' },
+  { nume: `_ga_${site.googleAnalyticsId.replace('G-', '')}`, rol: 'ține minte vizita în curs', durata: '2 ani' },
+];
+---
+
+<Base
+  title="Confidențialitate și cookie-uri"
+  description="Ce date colectează KM Reali, cine le primește și cum oprești Google Analytics. Pornește doar dacă accepți."
+>
+  <div class="container pagina">
+    <h1>Confidențialitate și cookie-uri</h1>
+    <p class="intro">
+      Poți citi tot site-ul fără să accepți ceva. Google Analytics pornește{' '}
+      <span class="evidentiat">doar dacă apeși „Accept”</span> și îl poți opri oricând.
+    </p>
+
+    <h2>Cine răspunde de date</h2>
+    <p>
+      Eu, {site.author.name}, autorul KM Reali. {
+        email ? (
+          <Fragment>Pentru orice întrebare despre datele tale, scrie-mi la <a href={`mailto:${email}`}>{email}</a>.</Fragment>
+        ) : (
+          'Adresa de contact apare aici în curând.'
+        )
+      }
+    </p>
+
+    <h2>Google Analytics, cu acordul tău</h2>
+    <p>Îl folosesc ca să văd ce pagini sunt citite și de unde vin cititorii. Dacă accepți:</p>
+    <ul>
+      <li>
+        <strong>Ce ajunge la Google:</strong> paginile deschise, cât stai pe ele și cât derulezi, linkurile spre alte site-uri și
+        fișierele pe care apeși, dacă ai început un formular (fără ce scrii în el), site-ul de pe care ai venit, tipul de
+        dispozitiv și de browser, orașul aproximativ.
+      </li>
+      <li>
+        <strong>Adresa IP:</strong> pentru vizitatorii din UE, Elveția și Marea Britanie, Google o folosește doar ca să afle
+        orașul, apoi o șterge (<a href="https://support.google.com/analytics/answer/12017362?hl=ro" target="_blank" rel="noopener">Google</a>).
+      </li>
+      <li><strong>Reclame:</strong> folosirea datelor pentru reclame rămâne oprită, chiar dacă accepți statisticile.</li>
+      <li>
+        <strong>Cât se păstrează:</strong> datele legate de cookie-uri se șterg din Analytics după cel mult 14 luni. Rămân
+        totalurile, de exemplu câte vizite a avut o pagină.
+      </li>
+      <li>
+        <strong>Unde:</strong> Google prelucrează datele în numele meu, inclusiv în Statele Unite, pe baza <a
+          href="https://policies.google.com/privacy/frameworks?hl=ro" target="_blank" rel="noopener">acordului UE–SUA privind protecția datelor</a>.
+      </li>
+    </ul>
+    <div class="tabel">
+      <table>
+        <thead><tr><th scope="col">Cookie</th><th scope="col">Ce face</th><th scope="col">Cât ține</th></tr></thead>
+        <tbody>
+          {cookieuri.map(({ nume, rol, durata }) => <tr><td><code>{nume}</code></td><td>{rol}</td><td>{durata}</td></tr>)}
+        </tbody>
+      </table>
+    </div>
+
+    <h2 id="razgandeste-te">Cum te răzgândești</h2>
+    <p>
+      Apasă butonul de mai jos sau „Setări cookie-uri” din subsolul oricărei pagini. Dacă alegi „Refuz”, Analytics se oprește
+      și cookie-urile lui se șterg din browser. Răspunsul tău e valabil șase luni, apoi te întreb din nou.
+    </p>
+    {cuGoogle && <p><button type="button" class="buton" data-cookieuri>Schimbă răspunsul</button></p>}
+
+    <h2>Ce funcționează fără cookie-uri</h2>
+    <ul>
+      <li>
+        <strong>Cloudflare Web Analytics:</strong> numără vizitele fără cookie-uri și fără să te recunoască de la o vizită la alta
+        (<a href="https://www.cloudflare.com/web-analytics/" target="_blank" rel="noopener">Cloudflare</a>).
+      </li>
+      <li>
+        <strong>Găzduirea:</strong> paginile vin direct de la GitHub, care păstrează adresele IP ale vizitatorilor din motive
+        de securitate (<a
+          href="https://docs.github.com/en/pages/getting-started-with-github-pages/what-is-github-pages" target="_blank" rel="noopener">GitHub</a>).
+      </li>
+      <li>
+        <strong>Listele de verificare:</strong> bifele și notițele din <a href={url('verificare-masina-sh/')}>fișa de cumpărare</a> și
+        din <a href={url('pregatire-drum-lung/')}>lista de drum lung</a> se salvează doar în browserul tău. Tot acolo stă și
+        răspunsul despre cookie-uri.
+      </li>
+    </ul>
+    <p>Pentru statistica fără cookie-uri și pentru găzduire mă bazez pe interesul legitim de a ține site-ul pornit și sigur.</p>
+
+    <h2>Drepturile tale</h2>
+    <p>
+      Poți cere să vezi datele tale, să le corectez, să le șterg sau să le limitez folosirea, te poți opune folosirii lor și
+      îți poți retrage oricând acordul. Dacă crezi că am greșit, poți face plângere la <a
+        href="https://www.dataprotection.ro/" target="_blank" rel="noopener">Autoritatea Națională de Supraveghere a Prelucrării Datelor</a>.
+    </p>
+    <p class="actualizat">Actualizat pe 28 decembrie 2026.</p>
+  </div>
+</Base>
+
+<style>
+  .pagina { max-width: calc(var(--latime-text) + 2 * var(--margine)); padding-top: clamp(2.5rem, 6vw, 4.5rem); }
+  .pagina > * + * { margin-top: 1.25rem; }
+  .pagina > * + h2 { margin-top: 2.75rem; font-size: clamp(1.6rem, 1.4rem + 0.9vw, 2.1rem); }
+  .intro { font-size: var(--text-mare); line-height: 1.45; color: var(--grafit); }
+  ul { padding-left: 1.2rem; display: grid; gap: 0.6rem; }
+  li::marker { color: var(--rosu); }
+  a { text-decoration-color: var(--rosu); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+  .tabel { overflow-x: auto; }
+  table { width: 100%; border-collapse: collapse; font-size: var(--text-mic); }
+  th, td { padding: 0.6rem 0.75rem 0.6rem 0; border-bottom: 1px solid var(--nisip); text-align: left; vertical-align: top; }
+  th { border-bottom: 3px solid var(--carbune); }
+  .buton {
+    padding: 0.6rem 1.25rem 0.65rem;
+    background: var(--evidentiator);
+    color: var(--carbune);
+    border: 3px solid var(--carbune);
+    border-radius: 4px;
+    font-family: var(--font-titlu);
+    font-weight: 700;
+    font-size: 1.25rem;
+    letter-spacing: 0.02em;
+    cursor: pointer;
+  }
+  .buton:hover { background: var(--carbune); color: var(--evidentiator); }
+  .pagina > * + .actualizat { margin-top: 2.5rem; font-size: var(--text-mic); color: var(--gri); }
+</style>

@@ -1,0 +1,165 @@
+---
+// Cookie banner. Nothing loads from Google until the reader presses „Accept”; „Refuz” weighs the same and keeps it off.
+// The answer stays in this browser for six months, then the banner asks again.
+// Any button with [data-cookieuri] (footer, /confidentialitate/) reopens it, so changing your mind is as easy as answering.
+import { site, url } from '../site';
+---
+
+<section
+  class="cookieuri"
+  aria-labelledby="cookieuri-titlu"
+  tabindex="-1"
+  hidden
+  data-nosnippet
+  data-tag={site.googleTagId}
+  data-masurare={site.googleAnalyticsId}
+>
+  <h2 id="cookieuri-titlu">Accepți cookie-uri de statistică?</h2>
+  <p>
+    Google Analytics îmi arată ce pagini sunt citite și de unde vin cititorii. Folosește două cookie-uri și pornește doar
+    dacă accepți. <a href={url('confidentialitate/')}>Vezi detaliile</a>
+  </p>
+  <div class="cookieuri__butoane">
+    <button type="button" data-raspuns="nu">Refuz</button>
+    <button type="button" data-raspuns="da">Accept</button>
+  </div>
+</section>
+
+<script>
+  declare global {
+    interface Window {
+      dataLayer?: unknown[];
+      gtag?: (...args: unknown[]) => void;
+    }
+  }
+
+  const cheie = 'kmreali-cookieuri-v1';
+  const valabilitate = 183 * 24 * 60 * 60 * 1000;
+  const banner = document.querySelector<HTMLElement>('.cookieuri');
+
+  if (banner) {
+    const { tag, masurare } = banner.dataset;
+    let incarcat = false;
+    let deschisDin: HTMLElement | null = null;
+
+    /** true: accepted, false: refused, null: not asked yet, or the answer is older than six months. */
+    function raspuns(): boolean | null {
+      try {
+        const { analytics, data } = JSON.parse(localStorage.getItem(cheie) ?? '{}');
+        const varsta = Date.now() - Date.parse(data);
+        return typeof analytics === 'boolean' && varsta >= 0 && varsta < valabilitate ? analytics : null;
+      } catch {
+        return null;
+      }
+    }
+
+    function porneste() {
+      Reflect.set(window, `ga-disable-${masurare}`, false);
+      if (incarcat) return;
+      incarcat = true;
+      const dataLayer = (window.dataLayer ??= []);
+      // Google reads the arguments object itself, so this can't be an arrow function with a rest array.
+      window.gtag = function () {
+        dataLayer.push(arguments);
+      };
+      // The reader agreed to statistics, never to ads.
+      window.gtag('consent', 'default', {
+        analytics_storage: 'granted',
+        ad_storage: 'denied',
+        ad_user_data: 'denied',
+        ad_personalization: 'denied',
+      });
+      window.gtag('js', new Date());
+      const script = document.createElement('script');
+      script.async = true;
+      script.src = `https://www.googletagmanager.com/gtm.js?id=${tag}`;
+      document.head.append(script);
+    }
+
+    function opreste() {
+      Reflect.set(window, `ga-disable-${masurare}`, true);
+      // Analytics writes its cookies on the widest domain it can (.kmreali.ro), so try every level.
+      const parti = location.hostname.split('.');
+      const domenii = ['', ...parti.map((_, i) => `; domain=.${parti.slice(i).join('.')}`)];
+      for (const cookie of document.cookie.split('; ')) {
+        const nume = cookie.split('=')[0];
+        if (!/^_ga(_|$)/.test(nume)) continue;
+        for (const domeniu of domenii) document.cookie = `${nume}=; path=/; max-age=0${domeniu}`;
+      }
+    }
+
+    function aplica(alegere: boolean | null) {
+      if (alegere) porneste();
+      else opreste();
+      banner!.hidden = alegere !== null;
+    }
+
+    banner.addEventListener('click', (event) => {
+      const buton = (event.target as HTMLElement).closest<HTMLElement>('[data-raspuns]');
+      if (!buton) return;
+      const analytics = buton.dataset.raspuns === 'da';
+      try {
+        localStorage.setItem(cheie, JSON.stringify({ analytics, data: new Date().toISOString() }));
+      } catch {
+        // Storage is blocked: the answer holds for this page only.
+      }
+      aplica(analytics);
+      deschisDin?.focus();
+      deschisDin = null;
+    });
+
+    document.addEventListener('click', (event) => {
+      const buton = (event.target as HTMLElement).closest<HTMLElement>('[data-cookieuri]');
+      if (!buton) return;
+      deschisDin = buton;
+      banner.hidden = false;
+      banner.focus();
+    });
+
+    // Another tab answered, or the browser brought this page back from its cache.
+    addEventListener('storage', (event) => event.key === cheie && aplica(raspuns()));
+    addEventListener('pageshow', (event) => event.persisted && aplica(raspuns()));
+
+    aplica(raspuns());
+  }
+</script>
+
+<style>
+  .cookieuri {
+    position: fixed;
+    left: var(--margine);
+    bottom: 1.5rem;
+    z-index: 8;
+    width: min(26rem, 100vw - 2 * var(--margine));
+    max-height: calc(100vh - 3rem);
+    overflow: auto;
+    padding: 1.1rem 1.25rem 1.25rem;
+    background: var(--alb);
+    border: 3px solid var(--carbune);
+    border-top: 8px solid var(--rosu);
+    border-radius: 4px;
+    box-shadow: 0 8px 28px rgb(0 0 0 / 0.22);
+    font-size: var(--text-mic);
+    line-height: 1.5;
+  }
+  .cookieuri:focus { outline: none; }
+  h2 { font-size: var(--text-mare); }
+  p { margin-top: 0.4rem; }
+  a { text-decoration-color: var(--rosu); text-decoration-thickness: 2px; text-underline-offset: 3px; }
+  .cookieuri__butoane { display: grid; grid-template-columns: 1fr 1fr; gap: 0.75rem; margin-top: 0.9rem; }
+  /* Same look for both answers: neither gets the highlighter, which marks the main action elsewhere on the site. */
+  button {
+    padding: 0.5rem 1rem 0.55rem;
+    background: var(--hartie);
+    color: var(--carbune);
+    border: 3px solid var(--carbune);
+    border-radius: 4px;
+    font-family: var(--font-titlu);
+    font-weight: 700;
+    font-size: 1.2rem;
+    letter-spacing: 0.02em;
+    cursor: pointer;
+  }
+  button:hover { background: var(--carbune); color: var(--alb); }
+  @media print { .cookieuri { display: none; } }
+</style>
