@@ -43,6 +43,7 @@ const ogImageUrl = new URL(ogImage.src, Astro.site);
 // Keep test copies (github.io) out of Google; only kmreali.ro gets indexed.
 const isLiveDomain = Astro.site?.hostname === site.domain;
 const analyticsToken = import.meta.env.PROD && isLiveDomain ? site.cloudflareAnalyticsToken : '';
+const googleTagId = import.meta.env.PROD && isLiveDomain ? site.googleTagId : '';
 ---
 
 <!doctype html>
@@ -50,6 +51,16 @@ const analyticsToken = import.meta.env.PROD && isLiveDomain ? site.cloudflareAna
   <head>
     <meta charset="utf-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1" />
+    {googleTagId && <script is:inline async src={`https://www.googletagmanager.com/gtm.js?id=${googleTagId}`} />}
+    {
+      googleTagId && (
+        <script is:inline>
+          window.dataLayer = window.dataLayer || [];
+          function gtag(){dataLayer.push(arguments);}
+          gtag('js', new Date());
+        </script>
+      )
+    }
     <title>{fullTitle}</title>
     <meta name="description" content={description} />
     <link rel="canonical" href={canonical} />
