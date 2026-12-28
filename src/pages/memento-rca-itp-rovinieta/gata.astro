@@ -1,0 +1,57 @@
+---
+// Page 2: shows the prepared reminders and the two calendar options (.ics file and Google Calendar links).
+// Kept out of search (noindex, follow) and the sitemap; visits here measure use of the tool.
+import Base from '../../layouts/Base.astro';
+import { url } from '../../site';
+import '../../styles/memento.css';
+---
+
+<Base
+  title="Mementourile tale sunt gata"
+  description="Mementourile pentru RCA, ITP și rovinietă sunt pregătite pentru calendarul telefonului."
+  noindex="follow"
+>
+  <div class="container mm" data-memento-page="ready">
+    <header class="mm-hero">
+      <a class="categorie" href={url('ghiduri/')}>GHIDURI / ACTELE MAȘINII</a>
+      <h1>Mementourile sunt gata.<br /><span class="evidentiat">Pune-le în calendar.</span></h1>
+    </header>
+
+    <section class="mm-empty" data-empty-state>
+      <div class="mm-empty-urgent" data-empty-urgent hidden></div>
+      <p>Aici apar mementourile după ce completezi datele.</p>
+      <a class="mm-btn mm-btn-primary" href={url('memento-rca-itp-rovinieta/')}>Completează datele</a>
+    </section>
+
+    <div data-ready-state hidden>
+      <section class="mm-summary" aria-label="Mementourile pregătite">
+        <ul class="mm-summary-list" data-reminder-list></ul>
+      </section>
+
+      <div class="mm-actions" data-actions>
+        <section class="mm-option mm-option-primary" data-option="ics" aria-label="Fișier calendar">
+          <a class="mm-btn mm-btn-primary" data-ics-link href="#">Adaugă în calendar</a>
+          <p class="mm-option-note">Pentru iPhone, Mac și Outlook</p>
+        </section>
+
+        <section class="mm-option" data-option="google" aria-label="Google Calendar">
+          <div class="mm-google-links" data-google-links></div>
+          <p class="mm-option-note">Apasă Salvează la fiecare</p>
+        </section>
+      </div>
+
+      <div class="mm-after">
+        <p class="mm-after-help">
+          Nu se deschide nimic? Dacă ai ajuns aici din Facebook sau Instagram, deschide pagina în Safari sau Chrome.
+        </p>
+        <p>Când le reînnoiești, întoarce-te și pune datele noi.</p>
+        <a class="mm-back-link" href={url('memento-rca-itp-rovinieta/')}>← Modifică datele</a>
+      </div>
+    </div>
+  </div>
+</Base>
+
+<script>
+  import { initMementoReady } from '../../scripts/memento';
+  document.querySelectorAll<HTMLElement>('[data-memento-page="ready"]').forEach(initMementoReady);
+</script>

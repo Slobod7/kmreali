@@ -1,0 +1,19 @@
+---
+// The card that sends readers from Ghiduri to the RCA, ITP and rovinietă calendar reminders tool.
+import { url } from '../site';
+---
+
+<a class="memento-reco" href={url('memento-rca-itp-rovinieta/')}>
+  <span>MEMENTO ACTE AUTO</span>
+  <strong>Nu uita când expiră RCA, ITP și rovinieta</strong>
+  <span>Scrii ultima zi de valabilitate și pui mementourile în calendarul telefonului, cu 14 zile înainte și în ziua dinainte. Fără cont și fără aplicație. →</span>
+</a>
+
+<style>
+  .memento-reco { display: grid; gap: .4rem; background: var(--carbune); color: var(--hartie); padding: 1.5rem; border-radius: 8px; text-decoration: none; border-left: 4px solid var(--rosu); }
+  .memento-reco > span { font-size: .9375rem; }
+  .memento-reco > span:first-child { color: var(--evidentiator); font-family: var(--font-titlu); letter-spacing: .06em; }
+  .memento-reco strong { font-family: var(--font-titlu); font-size: var(--text-xl); line-height: 1.2; }
+  .memento-reco:hover { color: var(--alb); }
+  .memento-reco:hover strong { text-decoration: underline; text-decoration-color: var(--evidentiator); text-underline-offset: .15em; }
+</style>
