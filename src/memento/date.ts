@@ -69,6 +69,7 @@ export const docList: readonly DocSpec[] = docIds.map((id) => docs[id]);
 
 export const messages = {
   empty: 'Completează cel puțin o dată.',
+  incomplete: 'Data nu e completă. Scrie ziua, luna și anul.',
   past: 'Data asta a trecut. Verifică anul.',
   tooFar: 'Verifică anul: data e peste mai mult de cinci ani.',
   soon: 'E aproape, așa că primești un singur memento, în ziua dinainte.',

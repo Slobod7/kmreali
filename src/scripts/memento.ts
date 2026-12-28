@@ -16,11 +16,17 @@ import {
 import { docIds, docs, messages, type DocId } from '../memento/date.ts';
 
 function readState(): { state: MementoState; storageWorks: boolean } {
+  let raw: string | null;
   try {
-    const raw = localStorage.getItem(storageKey);
-    return { state: clean(JSON.parse(raw ?? 'null')), storageWorks: true };
+    raw = localStorage.getItem(storageKey);
   } catch {
     return { state: initial(), storageWorks: false };
+  }
+  try {
+    return { state: clean(JSON.parse(raw ?? 'null')), storageWorks: true };
+  } catch {
+    // Storage works, but what was saved is damaged: start fresh.
+    return { state: initial(), storageWorks: true };
   }
 }
 
@@ -75,6 +81,18 @@ export function initMementoForm(root: HTMLElement) {
     if (card) card.dataset.status = evaluation.status;
   }
 
+  /** A half-typed date reads as empty, so without this check it would be dropped in silence. */
+  function showIfIncomplete(id: DocId): boolean {
+    const input = inputs.get(id);
+    const msg = fieldMsgs.get(id);
+    if (!input || !msg || !input.validity.badInput) return false;
+    msg.textContent = messages.incomplete;
+    msg.hidden = false;
+    msg.dataset.tone = 'error';
+    input.setAttribute('aria-invalid', 'true');
+    return true;
+  }
+
   function readFormState(): MementoState {
     const state = initial();
     for (const id of docIds) {
@@ -119,6 +137,12 @@ export function initMementoForm(root: HTMLElement) {
 
     for (const evaluation of plan.documents) {
       renderFieldFeedback(evaluation.docId, evaluation);
+    }
+
+    const incomplete = docIds.filter(showIfIncomplete);
+    if (incomplete.length > 0) {
+      inputs.get(incomplete[0])?.focus();
+      return;
     }
 
     if (plan.filledCount === 0) {
@@ -258,6 +282,11 @@ export function initMementoReady(root: HTMLElement) {
     googleButtons.push(link);
   }
   googleList.replaceChildren(...googleButtons);
+  // These links carry the document and its date. Google Analytics logs the address of every outbound link
+  // from a listener on the document, so the click must not get that far. The link itself still opens.
+  for (const type of ['click', 'auxclick']) {
+    googleList.addEventListener(type, (event) => event.stopPropagation());
+  }
 
   // Always show both options: Google first on Android, .ics file first everywhere else.
   if (android) {
