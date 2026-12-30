@@ -10,11 +10,11 @@ Nu avem volume Ahrefs pentru subiect. L-am ales pentru că paginile Dacia despre
 
 | Ce | Sursa | Starea |
 | --- | --- | --- |
-| Procentele și locurile Duster și Sandero | [tabelul public TÜV-Verband](https://www.tuev-verband.de/presse/publikationen/reporte/tuev-report-autobild) | verificate pe 21 decembrie 2026; site-ul nu a răspuns pe 28 decembrie |
-| Ultimele locuri pe vârste | [ADAC](https://www.adac.de/news/tuev-report-2027/), [Auto Bild](https://www.autobild.de/artikel/tuev-report-2027-3188099-28910237.html) | confirmate pe 28 decembrie |
+| Procentele și locurile Duster și Sandero | [tabelul public TÜV-Verband](https://www.tuev-verband.de/presse/publikationen/reporte/tuev-report-autobild) | verificate pe 21 decembrie 2026; site-ul nu a răspuns pe 28 și 30 decembrie |
+| Ultimele locuri pe vârste | [ADAC](https://www.adac.de/news/tuev-report-2027/), [Auto Bild](https://www.autobild.de/artikel/tuev-report-2027-3188099-28910237.html) | confirmate din nou pe 30 decembrie |
 | Mediile pe vârste | TÜV-Report 2027 prin [echo24](https://www.echo24.de/leben/verbraucher/tuev-report-2027-mazda-cx-60-siegt-jedes-auto-faellt-durch-zr-94597591.html) | gebrauchtwagenberater.de dă aceleași cifre decalate cu o grupă de vârstă; ale noastre se potrivesc cu mediile ediției 2026 (13,6% și 18,3%) |
-| Piesele care cad la Duster | [Auto Bild, 19 decembrie 2026](https://www.autobild.de/artikel/dacia-duster-tuev-report-2026-28126757.html) | citit pe 28 decembrie |
-| Piesele care cad la Sandero | [Auto Bild, 21 mai 2026](https://www.autobild.de/artikel/dacia-sandero-gebraucht-schwachstellen-maengel-staerken-28115371.html) | citit pe 28 decembrie; ediția 2026 a raportului |
+| Piesele care cad la Duster | [Auto Bild, 19 decembrie 2026](https://www.autobild.de/artikel/tuev-report-2027-dacia-duster-237bebd-28126757.html) | citit pe 28 și 30 decembrie |
+| Piesele care cad la Sandero | [Auto Bild, 21 mai 2026](https://www.autobild.de/artikel/dacia-sandero-tuev-report-2026-28115371.html) | citit pe 28 și 30 decembrie; ediția 2026 a raportului |
 | What Car?, Duster 95,0% (2025) | [What Car?](https://www.whatcar.com/news/reliability-survey-most-reliable-small-suvs/n26154) | din T-024 și din `masini-fiabile/date.json` |
 
 Calculate de noi: raportul față de medie (24,9 ÷ 13,2 = 1,9; 34,5 ÷ 26,8 = 1,3).

@@ -3,12 +3,12 @@ title: "Dacia la TÜV 2027 – de ce Duster și Sandero ies printre ultimele și
 seoTitle: "Dacia Duster și Sandero la TÜV 2027: ce se strică"
 # Shown in Google results and on the article card. Aim for 140–160 characters.
 description: "Duster și Sandero sunt la coada TÜV-Report 2027. Ce se strică de fapt, la ce vârstă, cât de mare e diferența față de medie și ce verifici înainte să cumperi."
-date: 2026-12-28
+date: 2026-12-30
 category: ghiduri
 # Drawn by scripts/coperte.mjs: node scripts/coperte.mjs dacia-tuv
 cover: ./coperta-dacia-tuv.webp
 coverAlt: "Ilustrație: un SUV roșu ridicat pe elevator, lângă două bare: 24,9% pentru Duster și 13,2% media, la 6–7 ani"
-# TÜV-Report 2027 rates and ranks: TÜV-Verband's public table, checked on 21 December 2026 (tuev-verband.de did not answer on 28 December).
+# TÜV-Report 2027 rates and ranks: TÜV-Verband's public table, checked on 21 December 2026 (tuev-verband.de did not answer on 28 or 30 December). Last places confirmed again on 30 December at ADAC and Auto Bild.
 # Averages by age: TÜV-Report 2027 via echo24.de. gebrauchtwagenberater.de prints the same numbers one age group off; ours fit last year's averages.
 # Weak points: Auto Bild, Duster page updated 19 December 2026, Sandero page 21 May 2026.
 # Research notes, with sources and what is not verified: docs/dacia-tuv.md
@@ -50,7 +50,7 @@ Față de ediția trecută, Duster stă puțin mai bine la 8–9 ani (de la 29,8
 
 ## Ce se strică la Duster
 
-[Auto Bild](https://www.autobild.de/artikel/dacia-duster-tuev-report-2026-28126757.html), revista care publică raportul împreună cu TÜV, și-a actualizat pe 19 decembrie 2026 analiza defectelor pe componente.
+[Auto Bild](https://www.autobild.de/artikel/tuev-report-2027-dacia-duster-237bebd-28126757.html), revista care publică raportul împreună cu TÜV, și-a actualizat pe 19 decembrie 2026 analiza defectelor pe componente.
 
 | Piesa | Generația și vârsta | Duster | Media |
 | --- | --- | --- | --- |
@@ -58,13 +58,13 @@ Față de ediția trecută, Duster stă puțin mai bine la 8–9 ani (de la 29,8
 | Arcuri | Duster 1, 10–11 ani | 4,4% | 1,7% |
 | Claxon | Duster 1, 10–11 ani | 2,4% | 0,1% |
 
-- **Duster 2 (2018–2024):** pe lângă capetele de bară, uzate mai ales în stânga față, inspectorii găsesc conducte de frână corodate, mai ales în spate, spre mijlocul mașinii.
+- **Duster 2 (2018–2024):** pe lângă capetele de bară, uzate mai ales în stânga față, inspectorii găsesc conducte de frână corodate, mai ales în spate, spre mijlocul mașinii. Suspensia și arcurile ridică puține probleme.
 - **Duster 1 (2010–2017):** se rup arcuri, în spate dreapta la 8–9 ani și în față stânga la 10–11 ani. Reglajul manual al farurilor nu mai merge pe dreapta la 3,8% dintre mașinile de 8–9 ani. Pivoții au și ei joc mai des.
 - **Ambele generații:** pierderi de ulei și teste de emisii picate mai des decât media. La evacuare, doar cele mai tinere Duster 2 scapă de critici.
 
 ## Ce se strică la Sandero
 
-Tot [Auto Bild](https://www.autobild.de/artikel/dacia-sandero-gebraucht-schwachstellen-maengel-staerken-28115371.html), în analiza din mai 2026, desparte clar generațiile:
+Tot [Auto Bild](https://www.autobild.de/artikel/dacia-sandero-tuev-report-2026-28115371.html), în analiza din mai 2026, desparte clar generațiile:
 
 - **Sandero 1 și 2:** la 8–9 ani, defectele de suspensie sunt de peste trei ori mai dese decât media. La Sandero 2 cad mai ales arcurile și amortizoarele, la Sandero 1, articulațiile direcției.
 - **Sandero 2 și 3:** faza scurtă și luminile din spate au probleme mai des decât la alte mașini.
@@ -103,7 +103,7 @@ Dacă găsești doar capete de bară uzate sau un arc rupt, cere un deviz și ne
 
 ## Întrebări frecvente
 
-**Dacia Duster e o mașină fiabilă?** Când e nouă, da: are 95,0% la What Car? 2025, la mașini de cel mult cinci ani. După șase ani, pică inspecția TÜV mult mai des decât media, mai ales din cauza direcției, suspensiei și luminilor.
+**Dacia Duster e o mașină fiabilă?** Când e nouă, da: are 95,0% la What Car? 2025, la mașini de cel mult cinci ani. După șase ani, pică inspecția TÜV mult mai des decât media, mai ales din cauza direcției și a luminilor, iar la Duster 1 și din cauza arcurilor.
 
 **Ce se strică cel mai des la Duster 2?** La inspecția TÜV, capetele de bară: 8,2% dintre mașinile de 6–7 ani, față de o medie de 0,8% (Auto Bild, decembrie 2026).
 
