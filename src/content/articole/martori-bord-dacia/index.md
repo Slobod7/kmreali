@@ -47,7 +47,7 @@ Am citit capitolele despre martori din manualele oficiale în limba română pe 
 
 Toate sunt linkate de pe [pagina de manuale a Dacia România](https://www.dacia.ro/manuale-utilizator.html), în afară de cel pentru Logan II, care e pe același server Dacia. Pentru Duster II după facelift există și ediția din septembrie 2023 (NU 1271-12): la martorii de aici spune același lucru. Pagina Sandero III din căutător folosește ediția din 2021 a manualului comun Sandero–Logan.
 
-Manualele spun la fiecare capitol că martorii depind de echipare și de țară. Dacă pe bordul tău apare un simbol care nu e aici, caută-l în manualul din torpedou.
+Manualele spun la fiecare capitol că martorii depind de echipare și de țară. Dacă pe bordul tău apare un simbol care nu e aici, caută-l în manualul din torpedou. Pentru ce se uzează pe dedesubt, unde nu te avertizează niciun martor, vezi [ce cade la inspecția TÜV la Duster și Sandero](/ghiduri/dacia-tuv/).
 
 ## STOP și cheia: cum citești bordul unei Dacii
 

@@ -230,7 +230,7 @@ Surse: [Toyota](https://www.toyota.ro/new-cars), [Skoda](https://www.skoda.ro/mo
 
 ## Mașini populare care nu ies bine
 
-- **Dacia Duster și Sandero după 6 ani:** la TÜV, Duster e ultimul din 95 de modele la 6–7 ani (23,5% picate), penultimul la 8–9 ani (29,8%) și ultimul din 84 la 10–11 ani (34,2%). Sandero e printre ultimele trei la 8–9 și 12–13 ani. Nu înseamnă neapărat că se strică motorul: TÜV numără ce pică inspecția (frâne, suspensie, direcție, lumini). Dar înseamnă mai multe reparații la fiecare ITP. Și în sondajul Driver Power, Dacia e a patra cea mai puțin fiabilă marcă.
+- **Dacia Duster și Sandero după 6 ani:** la TÜV, Duster e ultimul din 95 de modele la 6–7 ani (23,5% picate), penultimul la 8–9 ani (29,8%) și ultimul din 84 la 10–11 ani (34,2%). Sandero e printre ultimele trei la 8–9 și 12–13 ani. Nu înseamnă neapărat că se strică motorul: TÜV numără ce pică inspecția (frâne, suspensie, direcție, lumini). Dar înseamnă mai multe reparații la fiecare ITP. Cifrele din ediția 2027 și piesele care cad cel mai des sunt în [ghidul despre Dacia la TÜV](/ghiduri/dacia-tuv/). Și în sondajul Driver Power, Dacia e a patra cea mai puțin fiabilă marcă.
 - **Kia Sportage 2016–2021:** 72,9% la What Car? 2025, deși generația următoare are 96,5%.
 - **Ford Focus:** printre ultimele 5 la TÜV la 8–9 ani, iar generația 2018–2026 are 85,6% la What Car? 2026.
 - **Hyundai i30 și Kia Ceed de dinainte de 2018:** printre ultimele 10 la TÜV la 10–11 ani; i30 și la 12–13 ani.
