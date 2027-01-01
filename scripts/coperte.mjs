@@ -668,10 +668,10 @@ coperte['rovinieta'] = {
   html: () => {
     const sol = 700;
     const etichete = [
-      { x: 60, pret: '228', norma: 'electric' },
-      { x: 330, pret: '254', norma: 'Euro 6', activ: true },
-      { x: 600, pret: '292', norma: 'Euro 4–5' },
-      { x: 870, pret: '330', norma: 'Euro 0–3' },
+      { x: 60, pret: '241', norma: 'electric' },
+      { x: 330, pret: '269', norma: 'Euro 6–7', activ: true },
+      { x: 600, pret: '309', norma: 'Euro 4–5' },
+      { x: 870, pret: '350', norma: 'Euro 0–3' },
     ];
     const w = 250;
     return pagina(
