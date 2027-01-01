@@ -47,3 +47,11 @@ Acesta e un dosar de lucru, nu articolul. Toate paginile au fost citite pe 14 de
 - **Primele zile din ianuarie 2027:** recitit condițiile de plată și magazinul, apoi actualizate tabelul, „Ce se schimbă”, exemplul, FAQ-ul și `updated:`. Rândul „De o zi, până pe 31 decembrie 2026” iese din tabel.
 - **Mai 2027:** o nouă verificare înainte de vară.
 - Checklistul pentru drum lung nu are fișă pentru Cehia.
+
+## Actualizare, 1 ianuarie 2027: vinieta de 24 de ore
+
+- **Condițiile de plată noi** ([PDF](https://edalnice.gov.cz/files/CZ_Podminky_uhrady.pdf)) sunt în vigoare de la 1 ianuarie 2027 (art. 17.1). Articolele citate în ghid au rămas la aceleași numere: 3.1 (remorca nu se adună), 4.3 (combustibilul la mașini străine), 9.5–9.9 (corecturi, 15 minute la punctul de vânzare), 15.12–15.13 (75 Kč, trei ani).
+- **24 de ore:** se alege ziua, ora și minutul (art. 4.7). Exemplul oficial: de la 1 aprilie 2027, 14:36, până la 2 aprilie, 14:35:59 (art. 4.9). Notificare înainte de expirare nu se poate seta la ea (art. 4.10).
+- **Cumpărată în decembrie 2026:** ține după regulile vechi, până la miezul nopții, chiar dacă începe în ianuarie ([CENDIS, 17 decembrie 2026](https://www.cendis.cz/2026/12/17/od-ledna-bude-jednodenni-dalnicni-znamka-platit-plnych-24-hodin-za-stejnou-cenu-nabidne-ridicum-vetsi-flexibilitu/)). Contează data plății.
+- **Prețurile** sunt aceleași (CENDIS). Lista de pe eDalnice era încă datată 1 ianuarie 2026 și scria „1denní”.
+- **În februarie 2027:** rândul din tabel și mențiunile despre vinieta de o zi cumpărată în decembrie ies din ghid. Ultima poate începe pe 30 ianuarie.

@@ -1,20 +1,21 @@
 ---
-title: "Vinietă Cehia 2027 – prețuri, ce tip alegi și ce se schimbă la cea de o zi"
+title: "Vinietă Cehia 2027 – prețuri, ce tip alegi și cum merge cea de 24 de ore"
 seoTitle: "Vinieta Cehia 2027 (vigneta): prețuri, tipuri și amenzi"
 # Shown in Google results and on the article card. Aim for 140–160 characters.
-description: "Cât costă vinieta pentru Cehia în 2027, de ce cea de o zi ține 24 de ore din ianuarie, de unde o iei fără taxe în plus și cât e amenda dacă nu o ai."
+description: "Cât costă vinieta pentru Cehia în 2027, cum merge cea nouă de 24 de ore, de unde o iei fără taxe în plus și cât e amenda dacă nu o ai."
 date: 2026-12-14
+updated: 2027-01-01
 category: ghiduri
 # Drawn by scripts/coperte.mjs: node scripts/coperte.mjs vinieta-cehia
 cover: ./coperta-vinieta-cehia.webp
 coverAlt: "Ilustrație: o mașină pe malul Vltavei, lângă Podul Carol din Praga, cu un indicator D1 și patru tipuri de vinietă: 24 de ore, 10 zile, 30 de zile, 1 an"
-# Prices: edalnice.gov.cz price list (valid from 1 January 2026) and Act 221/2026, which writes the same prices into the road act from 1 January 2027.
-# Validity, buying and corrections: the official terms (Podmínky úhrady, 1 July 2025) and the edalnice.gov.cz FAQ.
+# Prices: edalnice.gov.cz price list, Act 221/2026 (same prices, written into the road act from 1 January 2027) and the CENDIS notice of 17 December 2026.
+# Validity, buying and corrections: the official terms (Podmínky úhrady, in force from 1 January 2027) and the edalnice.gov.cz FAQ, read on 1 January 2027.
 # Fines, deposits and letters to other EU countries: Act 13/1997, sections 42a, 43a, 43b and 43d. Roads: Decree 480/2020, the version for 2027. All read on 14 December 2026.
 # Winter tyres: Act 361/2000, section 40a. Lights, alcohol and gear: Your Europe, Czechia (last checked by the EU on 18 September 2024).
 # Lei and euro: BNR rates of 14 December 2026, 1 CZK = 0,2184 lei, 1 EUR = 5,3487 lei.
 # Research notes, with sources and what is not verified: docs/vinieta-cehia.md
-# Recheck: first days of January 2027 (how the shop sells the 24-hour vignette, and the new terms), then May 2027.
+# Recheck: in February 2027, take out the row and the lines about one-day vignettes bought in December (the last can start on 30 January). Then May 2027.
 # Any change: update the tables, „Pe scurt”, the FAQ and `updated:`.
 # Can be added any time, from Bogdan:
 #   the confirmation e-mail of a vignette bought on edalnice.gov.cz, with the plate and the authorisation code covered („De unde o cumperi”)
@@ -23,42 +24,45 @@ coverAlt: "Ilustrație: o mașină pe malul Vltavei, lângă Podul Carol din Pra
 draft: false
 ---
 
-Din 1 ianuarie 2027, cea mai scurtă vinietă din Cehia nu mai expiră la miezul nopții: ține 24 de ore. Prețurile rămân cele din 2026, pentru că o lege nouă le-a fixat și a oprit scumpirea automată din fiecare an. Am citit legea publicată în noiembrie, condițiile oficiale de plată și lista tronsoanelor cu taxă, apoi am făcut socotelile pentru drumurile pe care le fac cei mai mulți: un weekend la Praga, tranzitul spre Germania și un dus-întors.
+Din 1 ianuarie 2027, cea mai scurtă vinietă din Cehia ține 24 de ore, de la ora pe care o alegi. Prețurile rămân cele din 2026, pentru că o lege nouă le-a fixat și a oprit scumpirea automată din fiecare an. Am citit legea publicată în noiembrie, condițiile oficiale de plată intrate în vigoare la 1 ianuarie și lista tronsoanelor cu taxă, apoi am făcut socotelile pentru drumurile pe care le fac cei mai mulți: un weekend la Praga, tranzitul spre Germania și un dus-întors.
 
 **Pe scurt**
 
 - **Cât costă:** pentru o mașină de cel mult 3,5 t plătești 230 de coroane pe 24 de ore, 300 pe 10 zile, 480 pe 30 de zile și 2.570 pe un an. Cea de 10 zile înseamnă cam 66 de lei.
 - **2027:** prețurile rămân aceleași. Sunt scrise acum direct în lege.
-- **Ce se schimbă:** până pe 31 decembrie 2026, vinieta de o zi ține doar până la miezul nopții. Din 1 ianuarie 2027 ține 24 de ore.
-- **Ziua de început se numără:** la celelalte, una de 10 zile începută pe 20 decembrie ține până pe 29 decembrie, la miezul nopții.
+- **Ce s-a schimbat:** vinieta de o zi a devenit de 24 de ore, iar la cumpărare alegi ziua, ora și minutul.
+- **Ai luat-o în decembrie:** una de o zi cumpărată în decembrie 2026 ține doar până la miezul nopții, chiar dacă începe în ianuarie.
+- **Ziua de început se numără:** la celelalte, una de 10 zile începută pe 15 ianuarie ține până pe 24 ianuarie, la miezul nopții.
 - **Cumpăr-o de pe edalnice.gov.cz:** e magazinul statului ceh. Site-urile care îl imită pun taxe peste preț.
 - **Fără vinietă:** poliția sau vama te poate amenda pe loc cu până la 5.000 de coroane (≈ 1.092 de lei). Dacă se deschide o procedură, amenda ajunge până la 20.000 (≈ 4.368 de lei).
 - **Și vinietele de pe drum:** până în Cehia treci prin Ungaria și prin Slovacia sau Austria, iar fiecare are vinieta ei.
 
-## Cât costă vinieta în Cehia în 2026 și 2027
+## Cât costă vinieta în Cehia în 2027
 
 Cehia are viniete electronice din 2021: nu lipești nimic pe parbriz, vinieta e legată de numărul de înmatriculare. Pentru o mașină pe benzină, motorină sau GPL, de cel mult 3,5 t:
 
 | Vinieta | Cât e valabilă | Preț |
 | --- | --- | --- |
-| De o zi, până pe 31 decembrie 2026 | ziua aleasă, până la miezul nopții | 230 Kč (≈ 50 de lei) |
-| De 24 de ore, din 1 ianuarie 2027 | 24 de ore de la plată sau de la începutul ales | 230 Kč (≈ 50 de lei) |
-| De 10 zile | 10 zile, cu ziua de început, de exemplu 20 – 29 decembrie | 300 Kč (≈ 66 de lei) |
-| De 30 de zile | 30 de zile, cu ziua de început, de exemplu 20 decembrie – 18 ianuarie | 480 Kč (≈ 105 lei) |
+| De 24 de ore | 24 de ore de la plată sau de la ora aleasă | 230 Kč (≈ 50 de lei) |
+| De o zi, cumpărată până pe 31 decembrie 2026 | ziua aleasă, până la miezul nopții | 230 Kč (≈ 50 de lei) |
+| De 10 zile | 10 zile, cu ziua de început, de exemplu 15 – 24 ianuarie | 300 Kč (≈ 66 de lei) |
+| De 30 de zile | 30 de zile, cu ziua de început, de exemplu 15 ianuarie – 13 februarie | 480 Kč (≈ 105 lei) |
 | Anuală | un an, cu ziua de început, de exemplu 15 ianuarie 2027 – 14 ianuarie 2028 | 2.570 Kč (≈ 561 de lei) |
 
-Prețurile din 2026 sunt din [lista oficială](https://edalnice.gov.cz/cs/cenik), iar cele din 2027, din [Legea 221/2026](https://www.epravo.cz/_dataPublic/sbirky/2026/Sb_2026_221_PZZ.pdf). Valabilitatea e cea din [condițiile oficiale de plată](https://edalnice.gov.cz/files/CZ_Podminky_uhrady.pdf), articolul 4. Echivalentul în lei e la cursul BNR din 14 decembrie 2026 (1 coroană = 0,2184 lei). În euro, cea de 10 zile înseamnă cam 12 €, iar anuala, cam 105 €.
+Prețurile sunt din [lista oficială](https://edalnice.gov.cz/cs/cenik) și din [Legea 221/2026](https://www.epravo.cz/_dataPublic/sbirky/2026/Sb_2026_221_PZZ.pdf), iar [CENDIS](https://www.cendis.cz/2026/12/17/od-ledna-bude-jednodenni-dalnicni-znamka-platit-plnych-24-hodin-za-stejnou-cenu-nabidne-ridicum-vetsi-flexibilitu/), compania de stat care operează sistemul, le-a confirmat pentru 2027. Valabilitatea e cea din [condițiile oficiale de plată](https://edalnice.gov.cz/files/CZ_Podminky_uhrady.pdf), articolul 4. Echivalentul în lei e la cursul BNR din 14 decembrie 2026 (1 coroană = 0,2184 lei). În euro, cea de 10 zile înseamnă cam 12 €, iar anuala, cam 105 €.
 
 Anuala nu e legată de anul calendaristic: o poți începe în ziua plății sau în oricare dintre următoarele 30 de zile. La fel și celelalte ([eDalnice](https://edalnice.gov.cz/cs/otazky-a-odpovedi)).
 
-### Ce se schimbă din 1 ianuarie 2027
+### Ce s-a schimbat la 1 ianuarie 2027
 
-Legea 221/2026, publicată pe 19 noiembrie, aduce două schimbări ([textul legii](https://www.epravo.cz/_dataPublic/sbirky/2026/Sb_2026_221_PZZ.pdf)):
+Legea 221/2026, publicată pe 19 noiembrie 2026, a adus două schimbări ([textul legii](https://www.epravo.cz/_dataPublic/sbirky/2026/Sb_2026_221_PZZ.pdf)):
 
-- **Vinieta de o zi devine de 24 de ore:** costă tot 230 de coroane, dar nu mai contează miezul nopții. Dacă începe vineri la 20:00, ține până sâmbătă la 20:00.
+- **Vinieta de o zi a devenit de 24 de ore:** costă tot 230 de coroane și trece peste miezul nopții. Dacă începe vineri la 20:00, ține până sâmbătă la 20:00.
 - **Prețurile nu mai cresc singure:** până acum se recalculau în fiecare an, după inflație și după lungimea autostrăzilor. Acum sunt trecute în lege, deci se schimbă doar dacă se schimbă legea.
 
-Pe 14 decembrie 2026, eDalnice nu explica încă ce se întâmplă cu o vinietă de o zi cumpărată în decembrie, dar începută în ianuarie. Dacă ai nevoie de cea de 24 de ore, cumpăr-o după 1 ianuarie. Dacă treci prin Cehia chiar în noaptea de Anul Nou, cea de 10 zile te scapă de grijă.
+La cumpărare alegi ziua, ora și minutul de început, cu cel mult 30 de zile înainte. Dacă o iei cu începere imediată, cele 24 de ore curg de la plată ([condițiile de plată](https://edalnice.gov.cz/files/CZ_Podminky_uhrady.pdf), articolele 4.7 și 4.9). Notează-ți ora la care expiră: la cea de 24 de ore, magazinul nu trimite mesaj de reamintire.
+
+**Dacă ai cumpărat-o în decembrie:** contează ziua plății. O vinietă de o zi plătită în decembrie 2026 ține doar până la miezul nopții, și dacă ai ales o zi din ianuarie ([CENDIS](https://www.cendis.cz/2026/12/17/od-ledna-bude-jednodenni-dalnicni-znamka-platit-plnych-24-hodin-za-stejnou-cenu-nabidne-ridicum-vetsi-flexibilitu/)). Cele 24 de ore le ai doar la una cumpărată din 1 ianuarie 2027.
 
 ### Mașini electrice, hibride plug-in și pe gaz
 
@@ -81,7 +85,7 @@ La o mașină din România, tu alegi combustibilul în formular și tu răspunzi
 | O ședere de 11–30 de zile, cu drumuri pe autostradă între timp | una de 30 de zile | 480 Kč |
 | Treci de multe ori pe an | una anuală | 2.570 Kč |
 
-Un exemplu: pleci spre Dresda și intri în Cehia vineri seara, la 21:00, pe la Lanžhot. Ajungi în Germania sâmbătă, la 2 noaptea. În decembrie 2026, vinieta de o zi nu-ți ajunge, pentru că expiră la miezul nopții, și iei una de 10 zile, cu 300 de coroane. Din ianuarie, una de 24 de ore acoperă tot drumul, cu 230.
+Un exemplu: pleci spre Dresda și intri în Cehia vineri seara, la 21:00, pe la Lanžhot. Ajungi în Germania sâmbătă, la 2 noaptea. O vinietă de 24 de ore, începută vineri la 21:00, acoperă tot drumul, cu 230 de coroane. Până în decembrie îți trebuia una de 10 zile, cu 300, pentru că cea de o zi expira la miezul nopții.
 
 Anuala merită de la 12 treceri de câte 24 de ore pe an, adică șase drumuri dus-întors: 12 × 230 înseamnă 2.760 de coroane. Cu viniete de 10 zile, merită de la a noua (2.700 de coroane).
 
@@ -118,7 +122,7 @@ Când cauți „vinieta Cehia”, printre primele rezultate sunt și revânzăto
 
 - **Numărul de înmatriculare și țara:** exact ca pe plăcuță, cu România la țară.
 - **Combustibilul:** varianta standard pentru benzină, motorină, GPL și hibridele care nu se încarcă la priză.
-- **Data de început:** ziua plății sau oricare dintre următoarele 30 de zile. La vinieta de o zi din decembrie, chiar ziua în care treci prin Cehia.
+- **Data de început:** ziua plății sau oricare dintre următoarele 30 de zile. La cea de 24 de ore alegi și ora: pune-o cu puțin înainte de graniță.
 - **Confirmarea:** vine pe e-mail. Păstreaz-o, pentru că are codul cu care corectezi greșelile.
 
 Dacă ai greșit, intri cu acel cod la „Správa známky”, adică administrarea vinietei. Înainte să înceapă, poți schimba o dată numărul, țara sau data de început. După ce a început, mai poți corecta o singură dată, fie cel mult două caractere din număr, fie țara. La un punct de vânzare, o vinietă începută pe loc se corectează în 15 minute ([condițiile de plată](https://edalnice.gov.cz/files/CZ_Podminky_uhrady.pdf), articolul 9). Dacă ai cumpărat-o pentru un număr care nu există, poți cere banii înapoi în trei ani, minus o taxă de cel puțin 75 de coroane ([eDalnice](https://edalnice.gov.cz/cs/moznosti-vraceni-zakoupene-dalnicni-znamky)).
@@ -151,7 +155,7 @@ Limita de alcool e zero, luminile se țin aprinse și ziua, iar în mașină tre
 
 ## Întrebări frecvente
 
-**Cât costă vinieta pentru Cehia în 2026 și 2027?** Pentru o mașină de cel mult 3,5 t: 230 de coroane pe o zi (24 de ore din 2027), 300 pe 10 zile, 480 pe 30 de zile și 2.570 pe un an. Prețurile sunt aceleași în ambii ani.
+**Cât costă vinieta pentru Cehia în 2027?** Pentru o mașină de cel mult 3,5 t: 230 de coroane pe 24 de ore, 300 pe 10 zile, 480 pe 30 de zile și 2.570 pe un an. Prețurile sunt aceleași ca în 2026.
 
 **Cât costă vinieta de 10 zile pentru Cehia?** 300 de coroane, adică aproximativ 66 de lei sau 12 €. E valabilă 10 zile, cu ziua de început inclusă.
 
@@ -159,7 +163,7 @@ Limita de alcool e zero, luminile se țin aprinse și ziua, iar în mașină tre
 
 **Cât e amenda fără vinietă în Cehia?** Până la 5.000 de coroane pe loc (≈ 1.092 de lei) și până la 20.000 de coroane prin procedură (≈ 4.368 de lei). O primește șoferul.
 
-**Vinieta de o zi din Cehia ține 24 de ore?** Din 1 ianuarie 2027, da. Până pe 31 decembrie 2026 ține doar ziua calendaristică aleasă, până la miezul nopții.
+**Vinieta de o zi din Cehia ține 24 de ore?** Da, dacă ai cumpărat-o din 1 ianuarie 2027. Una cumpărată în decembrie 2026 ține doar ziua aleasă, până la miezul nopții, chiar dacă începe în ianuarie.
 
 **Rovinieta sau vigneta pentru Cehia e același lucru cu vinieta?** Da. Cuvântul se scrie și „vignetă”, iar mulți îi spun „rovinietă”, ca taxei de drum de la noi. În Cehia se numește „dálniční známka”: e o singură vinietă electronică, legată de numărul de înmatriculare.
 
@@ -167,7 +171,7 @@ Limita de alcool e zero, luminile se țin aprinse și ziua, iar în mașină tre
 
 **Pot plăti vinieta din Cehia în euro?** Prețul e stabilit în coroane. Dacă plătești cu un card în lei sau în euro, banca face conversia la cursul ei, deci suma finală poate fi puțin diferită de cea din tabel.
 
-**Îmi trebuie vinietă dacă doar tranzitez Cehia?** Da, dacă mergi pe tronsoanele cu taxă. Din 1 ianuarie 2027, pentru un tranzit de cel mult 24 de ore ajunge cea de 24 de ore, cu 230 de coroane.
+**Îmi trebuie vinietă dacă doar tranzitez Cehia?** Da, dacă mergi pe tronsoanele cu taxă. Pentru un tranzit de cel mult 24 de ore ajunge cea de 24 de ore, cu 230 de coroane.
 
 **Pot plăti vinieta pentru Cehia cash, cu cardul sau în criptomonede?** Online plătești cu cardul, cu Apple Pay, cu Google Pay sau prin transfer bancar. Cash poți plăti la Poșta cehă și la benzinăriile EuroOil și RoBiN OIL, iar la automatele de la graniță, doar cu cardul. Criptomonedele nu apar printre metodele de plată.
 

@@ -92,3 +92,11 @@ Rubrica V.9 din certificatul de înmatriculare e norma de poluare (Directiva 199
 - Indicele e 106,08%. Toate cele 20 de prețuri pentru autoturisme ies din tabelul din octombrie × 1,0608, fără fracțiunile de leu.
 - **De făcut când apare ordinul final în Monitorul Oficial:** tabelul din proiect devine tabelul principal, iar exemplele de amendă, „Pe scurt” și întrebările frecvente se refac.
 - **Reverificat pe 29 decembrie 2026, noaptea:** ordinul final nu e publicat. Pagina „Acte normative” de pe etoll.ro are doar Ordinul 888/2026, iar presa vorbește tot despre proiect (Adevărul, Antena 3, Financiarul, Wall-Street). Tabelul din Alba24 se potrivește cu calculul nostru, la toate cele 20 de prețuri.
+
+## Actualizare, 1 ianuarie 2027: ordinul final
+
+- **Ordinul MTI 1.369 din 30 decembrie 2026**, publicat în Monitorul Oficial, Partea I, nr. 1076 din 31 decembrie 2026, modifică anexa Ordinului 888/2026. Titlul și numărul: [Ghidul Legal](https://ghidullegal.ro/post/ce-acte-normative-au-fost-publicate-azi-31-decembrie-2026/). Numărul 1076 apare și în calendarul e-Monitor la 31 decembrie.
+- **Prețurile pentru autoturisme:** toate cele 20 sunt în [Obiectiv](https://obiectiv-online.ro/rovinieta-2027-noile-tarife-1-ianuarie-norma-euro/) (1 ianuarie 2027) și sunt identice cu proiectul din 23 decembrie și cu tabelul din octombrie × 1,0608, fără fracțiunile de leu. [DC Business](https://www.dcbusiness.ro/rovinieta-s-a-scumpit-pentru-masinile-poluante-cat-platesc-soferii-de-la-1-ianuarie-2027_704430.html) confirmă 27 și 37 de lei (Euro 5, o zi și 10 zile) și 350 pe an (Euro 0–3).
+- **Categoria B, Euro 6–7:** 614 lei pe an, din DC Business. 55 de lei pe o zi și 73 pe 10 zile sunt din tabelul proiectului (Alba24) și ies la fel din calcul; nu le-am găsit separat în articolele despre ordinul final.
+- **Amenda:** aceeași regulă (de două până la patru ori rovinieta pe 12 luni), recalculată: electric 482–964; Euro 6–7 538–1.076; Euro 4–5 618–1.236; Euro 0–3 700–1.400.
+- **Necitit la sursă:** PDF-ul din Monitorul Oficial se deschide doar din calendarul e-Monitor (31 decembrie → Partea I → 1076, pagina 12). Pe etoll.ro, „Acte normative” avea tot numai Ordinul 888/2026. De schimbat linkurile din presă cu cel oficial când CNAIR publică ordinul.
