@@ -52,14 +52,14 @@ Prețul pe un an e cel mai ieftin dacă ieși din oraș pe drumuri naționale ap
 
 ## Cu cât s-a scumpit față de 2026
 
-Prețurile se actualizează în fiecare an cu inflația, socotită din octombrie până în septembrie, și se aplică de la 1 ianuarie. Pentru 2027, creșterea e de 6,08% ([Alba24](https://alba24.ro/cat-costa-rovinieta-in-2027-noile-tarife-propuse-de-ministerul-transporturilor-in-functie-de-norma-de-poluare-ce-se-schimba-1174532.html)). Pentru rovinieta pe 12 luni a unui autoturism:
+Prețurile se actualizează în fiecare an cu inflația, socotită din octombrie până în septembrie, și se aplică de la 1 ianuarie. Pentru 2027, creșterea e de 6,08% ([Alba24](https://alba24.ro/cat-costa-rovinieta-in-2027-noile-tarife-propuse-de-ministerul-transporturilor-in-functie-de-norma-de-poluare-ce-se-schimba-1174532.html)). Pentru rovinieta pe 12 luni a unui autoturism, în lei:
 
-| Mașina | Octombrie – decembrie 2026 | 2027 | Diferența |
+| Mașina | Oct. – dec. 2026 | 2027 | Diferența |
 | --- | --- | --- | --- |
-| Electrică | 228 lei | 241 lei | +13 lei |
-| Euro 6 | 254 lei | 269 lei | +15 lei |
-| Euro 4 sau 5 | 292 lei | 309 lei | +17 lei |
-| Euro 0 – 3 | 330 lei | 350 lei | +20 lei |
+| Electrică | 228 | 241 | +13 |
+| Euro 6 | 254 | 269 | +15 |
+| Euro 4 sau 5 | 292 | 309 | +17 |
+| Euro 0 – 3 | 330 | 350 | +20 |
 
 Am refăcut calculul: toate cele 20 de prețuri din 2027 sunt cele din octombrie plus 6,08%, cu fracțiile de leu tăiate. Ordinul nou trece și mașinile Euro 7, la același preț cu cele Euro 6.
 
